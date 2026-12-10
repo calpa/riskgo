@@ -1,0 +1,17 @@
+Long-tail Solana portfolios can look valuable on paper while being difficult to exit. Portfolio trackers answer what you hold. RiskGo answers a different question: if liquidity disappears, how much of that paper value can actually be recovered?
+
+This is the production RiskGo app. I'll scan a real Solana wallet containing a mix of Raydium, compassSOL, SOL, long-tail tokens, LP remnants, dust, and unsupported mints. RiskGo does not custody funds or sign transactions; it reads public wallet state and market evidence.
+
+While the scan runs, the worker paginates CoinGecko Solana wallet balances, enriches token mints with pool and market data, and checks executable route evidence through Jupiter. Missing coverage is not hidden. It becomes verification-risk evidence.
+
+Here is the result. The wallet is worth about thirty-two dollars on paper. RiskGo assigns a moderate risk score, shows that the top position is more than forty percent of measured value, and estimates a thirty-six percent loss in the default stress scenario. Ten assets are independently priced; twenty-six are unverified. That mix is exactly the long-tail problem.
+
+The dashboard groups positions instead of overwhelming the user. Core positions stay visible. Long-tail assets, dust, LP remnants, and unsupported tokens remain in the model even when they are collapsed visually.
+
+Opening Raydium or compassSOL reveals the evidence behind the score: pool liquidity, volume, reserve composition, token account count, coverage status, and executable exit impact. Where Jupiter returns a route, RiskGo uses executable impact as primary evidence. Where no route exists, the asset is explicitly flagged rather than being treated as safely liquid.
+
+The stress panel is interactive. I can increase market drawdown, contract liquidity, or model a stablecoin depeg. The numeric result is deterministic. It is not an AI-generated prediction. Committee reviewers cross-check the evidence and explain concentration, verification gaps, no-route risk, and stress contributors.
+
+Every conclusion links back to evidence. The registry shows CoinGecko wallet balances, token enrichment, executable quotes, and the deterministic engine version, with timestamps and payload digests. The report can be downloaded as JSON and independently inspected.
+
+RiskGo is not another trading bot. It is financial infrastructure for the long tail: a verifiable risk layer for wallet users, funds, researchers, and risk operators before liquidity disappears.

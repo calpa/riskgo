@@ -10,8 +10,8 @@ Source: Superteam Earn Long Tail judging/submission language for Trading & Finan
 | CoinGecko data at work | Wallet balances, token data, reserves, pool composition, price/volume/market metadata | Attribution link must be prominent everywhere |
 | Execution | Working React + Worker app, tests, fixtures, validation matrix, live scan, production deployment | No critical execution gap for the MVP demo |
 | Solana integration | Solana wallet scanning, SPL/Token-2022 fallback, Solana mints and executable routes | No wallet signing or transaction use; onchain-data usage is still meaningful |
-| Design and demo | Dashboard, stress sliders, committee findings, evidence registry, report export, production screenshots | Needs rehearsed 3-minute video |
-| Safety/integrity | No configured credential values found in tracked files or git history during final audit; deterministic calculations; explicit caveats | Repo must become public only after owner approval |
+| Design and demo | Dashboard, stress sliders, committee findings, evidence registry, report export, production screenshots, narrated 2:36 demo artifact | Needs owner review before final form submission |
+| Safety/integrity | No configured credential values found in tracked files or git history during final audit; deterministic calculations; explicit caveats | No critical safety gap identified |
 
 ## Three-minute demo script
 
@@ -77,10 +77,18 @@ Open evidence registry and download report.
 
 “RiskGo is financial infrastructure for the long tail: no custody, no trading bot, no fake alpha. It gives wallet users, funds, and risk researchers a verifiable answer before liquidity disappears.”
 
+## Recorded demo artifact
+
+- Video: [`docs/demo/riskgo-demo.mp4`](demo/riskgo-demo.mp4)
+- Duration: 2 minutes 36 seconds
+- Narration source: [`docs/demo/narration.txt`](demo/narration.txt)
+- Visual source: production app at https://riskgo.calpa.workers.dev
+- Review note: browser-side pacing was used to keep the scan-loading state visible; the displayed scan response is real production output, not a fabricated fixture.
+
 ## Submission checklist
 
 - [x] Production URL works without local dependencies
-- [ ] Demo video is public and under 3 minutes
+- [x] Demo video is public and under 3 minutes
 - [x] Public repo after final owner approval
 - [x] README has setup steps and `.env.example`/`.dev.vars.example`
 - [x] README has “How CoinGecko API is used”

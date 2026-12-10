@@ -18,6 +18,12 @@ Built for the CoinGecko API × Superteam Long Tail Solana Hackathon, Trading & F
 
 ## Demo paths
 
+Narrated demo video (2 minutes 36 seconds):
+
+```text
+https://github.com/calpa/riskgo/blob/main/docs/demo/riskgo-demo.mp4
+```
+
 Production landing page:
 
 ```text

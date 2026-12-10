@@ -34,7 +34,13 @@ The repository is public. Before publication, the final credential audit found n
 
 ## Demo video
 
-TODO: insert the public YouTube/Loom/video URL after recording the three-minute demo. Do not submit a placeholder.
+Public repository video (2 minutes 36 seconds, narrated):
+
+https://github.com/calpa/riskgo/blob/main/docs/demo/riskgo-demo.mp4
+
+Narration source: `docs/demo/narration.txt`
+
+Recommended before final submission: review the video once, then optionally upload the same MP4 to YouTube or Loom and replace the repository link with the streaming link.
 
 ## Short description
 
