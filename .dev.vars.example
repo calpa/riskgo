@@ -1,0 +1,7 @@
+# Copy to .dev.vars for local development. Never commit .dev.vars.
+COINGECKO_API_KEY=your_analyst_or_pro_api_key
+# Optional override; defaults to https://pro-api.coingecko.com/api/v3
+COINGECKO_BASE_URL=https://pro-api.coingecko.com/api/v3
+# Strongly recommended for live scans: use your own Helius/QuickNode/Alchemy/etc endpoint.
+# Public Solana RPC endpoints can block serverless egress with HTTP 403/429.
+# SOLANA_RPC_URL=https://your-private-solana-rpc-endpoint
