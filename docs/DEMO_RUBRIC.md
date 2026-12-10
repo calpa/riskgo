@@ -8,10 +8,10 @@ Source: Superteam Earn Long Tail judging/submission language for Trading & Finan
 |---|---|---|
 | Usefulness | Answers recoverable-value/liquidity risk for long-tail Solana wallets | Needs real user feedback |
 | CoinGecko data at work | Wallet balances, token data, reserves, pool composition, price/volume/market metadata | Attribution link must be prominent everywhere |
-| Execution | Working React + Worker app, tests, fixtures, validation matrix, live scan | Production deployment still required |
+| Execution | Working React + Worker app, tests, fixtures, validation matrix, live scan, production deployment | No critical execution gap for the MVP demo |
 | Solana integration | Solana wallet scanning, SPL/Token-2022 fallback, Solana mints and executable routes | No wallet signing or transaction use; onchain-data usage is still meaningful |
-| Design and demo | Dashboard, stress sliders, committee findings, evidence registry, report export | Needs rehearsed 3-minute video and screenshots |
-| Safety/integrity | No keys committed; deterministic calculations; explicit caveats | Repo must become public only after final secret/history review |
+| Design and demo | Dashboard, stress sliders, committee findings, evidence registry, report export, production screenshots | Needs rehearsed 3-minute video |
+| Safety/integrity | No configured credential values found in tracked files or git history during final audit; deterministic calculations; explicit caveats | Repo must become public only after owner approval |
 
 ## Three-minute demo script
 
@@ -79,14 +79,14 @@ Open evidence registry and download report.
 
 ## Submission checklist
 
-- [ ] Production URL works without local dependencies
+- [x] Production URL works without local dependencies
 - [ ] Demo video is public and under 3 minutes
-- [ ] Public repo after final secret/history review
-- [ ] README has setup steps and `.env.example`/`.dev.vars.example`
-- [ ] README has “How CoinGecko API is used”
-- [ ] README has “How Solana is used”
-- [ ] 2–4 screenshots or GIFs
-- [ ] CoinGecko attribution links to the official API page wherever data is shown
-- [ ] No leaked API keys
-- [ ] No fabricated results
-- [ ] One project, one track: Trading & Financial Markets
+- [ ] Public repo after final owner approval
+- [x] README has setup steps and `.env.example`/`.dev.vars.example`
+- [x] README has “How CoinGecko API is used”
+- [x] README has “How Solana is used”
+- [x] 2–4 screenshots or GIFs
+- [x] CoinGecko attribution links to the official API page wherever data is shown
+- [x] No leaked configured credential values found in tracked files or git history
+- [x] No fabricated results in the documented validation matrix
+- [x] One project, one track: Trading & Financial Markets

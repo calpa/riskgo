@@ -14,6 +14,8 @@ Built for the CoinGecko API × Superteam Long Tail Solana Hackathon, Trading & F
 
 ![RiskGo live scan](docs/screenshots/live-scan.png)
 
+![RiskGo landing page](docs/screenshots/landing.png)
+
 ## Demo paths
 
 Production landing page:
@@ -167,6 +169,7 @@ curl -X POST https://riskgo.calpa.workers.dev/api/analyze \
 - [CoinGecko Solana coverage matrix](docs/COVERAGE_MATRIX.md)
 - [Competitive positioning](docs/COMPETITIVE_POSITIONING.md)
 - [Demo rubric and three-minute script](docs/DEMO_RUBRIC.md)
+- [Submission copy](docs/SUBMISSION.md)
 - [Post-hackathon product wedge](docs/PRODUCT_WEDGE.md)
 - [Committee review architecture](docs/COMMITTEE_REVIEW.md)
 - [Production hardening](docs/PRODUCTION_HARDENING.md)
