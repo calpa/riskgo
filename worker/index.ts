@@ -331,7 +331,7 @@ function sanitizeStress(value: unknown): StressInput | undefined {
   };
 }
 
-async function analyzeWallet(env: Env, wallet: string, stressInput?: StressInput) {
+export async function analyzeWallet(env: Env, wallet: string, stressInput?: StressInput) {
   if (!env.COINGECKO_API_KEY) throw new Error("COINGECKO_API_KEY is not configured. Add your hackathon Analyst API key to .dev.vars locally or as a Worker secret in production.");
   const observedAt = new Date().toISOString();
   const warnings: string[] = [];
@@ -487,7 +487,7 @@ async function analyzeWallet(env: Env, wallet: string, stressInput?: StressInput
     truncated,
     evidence,
     warnings,
-    stressInput,
+    stressInput: sanitizeStress(stressInput),
   });
 }
 
