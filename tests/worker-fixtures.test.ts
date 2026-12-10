@@ -1,5 +1,5 @@
-import { afterEach, describe, expect, it, vi } from "vitest";
-import { analyzeWallet } from "../worker/index";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { analyzeWallet, clearUpstreamCacheForTests } from "../worker/index";
 import walletFixture from "./fixtures/coingecko-wallet-4kg8.json";
 import tokenFixture from "./fixtures/coingecko-tokens-4kg8.json";
 
@@ -10,6 +10,7 @@ function fixtureResponse(payload: unknown): Response {
 }
 
 describe("recorded CoinGecko fixture regression", () => {
+  beforeEach(() => clearUpstreamCacheForTests());
   afterEach(() => vi.unstubAllGlobals());
 
   it("reconstructs the live sample-wallet analysis without network access", async () => {
@@ -36,6 +37,21 @@ describe("recorded CoinGecko fixture regression", () => {
     expect(analysis.assets[0]?.symbol).toBe("RAY");
     expect(analysis.evidence.map((record) => record.id)).toEqual(["coingecko-wallet-balances", "coingecko-token-batch", "riskgo-engine"]);
     expect(analysis.findings.length).toBeGreaterThanOrEqual(3);
+  });
+
+  it("reuses short-lived upstream cache entries across repeated scans", async () => {
+    const upstreamCalls: string[] = [];
+    vi.stubGlobal("fetch", vi.fn(async (input: RequestInfo | URL) => {
+      const url = String(input);
+      upstreamCalls.push(url);
+      if (url.includes("/onchain/wallets/")) return fixtureResponse(walletFixture);
+      if (url.includes("/tokens/multi/")) return fixtureResponse(tokenFixture);
+      throw new Error(`Unexpected upstream call in fixture test: ${url}`);
+    }));
+
+    await analyzeWallet({ COINGECKO_API_KEY: "fixture-key", JUPITER_QUOTE_ENABLED: "false" }, WALLET);
+    await analyzeWallet({ COINGECKO_API_KEY: "fixture-key", JUPITER_QUOTE_ENABLED: "false" }, WALLET);
+    expect(upstreamCalls).toHaveLength(2);
   });
 
   it("sanitizes hostile stress input into bounded numeric ranges", async () => {

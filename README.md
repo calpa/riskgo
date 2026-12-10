@@ -145,6 +145,8 @@ node scripts/run-validation-matrix.mjs https://riskgo.calpa.workers.dev docs/WAL
 - [Competitive positioning](docs/COMPETITIVE_POSITIONING.md)
 - [Demo rubric and three-minute script](docs/DEMO_RUBRIC.md)
 - [Post-hackathon product wedge](docs/PRODUCT_WEDGE.md)
+- [Committee review architecture](docs/COMMITTEE_REVIEW.md)
+- [Production hardening](docs/PRODUCTION_HARDENING.md)
 
 ## Important caveats
 

@@ -320,8 +320,8 @@ function Dashboard({ analysis, onReset }: { analysis: PortfolioAnalysis; onReset
           <section className="panel">
             <div className="section-heading compact">
               <div>
-                <span className="eyebrow">AI risk committee</span>
-                <h2>Independent lenses</h2>
+                <span className="eyebrow">Risk committee</span>
+                <h2>Independent evidence lenses</h2>
               </div>
             </div>
             <div className="findings">

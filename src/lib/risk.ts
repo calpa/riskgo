@@ -197,6 +197,52 @@ function formatUsd(value: number): string {
   return `$${value.toFixed(2)}`;
 }
 
+function reviewCommitteeFindings(
+  draft: CommitteeFinding[],
+  assets: AssetPosition[],
+  assetRisks: AssetRisk[],
+  evidence: PortfolioAnalysis["evidence"],
+): CommitteeFinding[] {
+  const reviewed = draft.map((finding) => {
+    if ((finding.severity === "warning" || finding.severity === "critical") && finding.evidenceIds.length === 0) {
+      return {
+        ...finding,
+        severity: "watch" as const,
+        detail: `${finding.detail} Committee review downgraded this finding because direct evidence linkage was incomplete.`,
+      };
+    }
+    return finding;
+  });
+
+  const noRouteAssets = assets.filter((asset) => asset.executionTradable === false && (asset.valueUsd ?? 0) >= 0.01);
+  const hasLiquidityFinding = reviewed.some((finding) => finding.agent === "liquidity-auditor");
+  if (noRouteAssets.length > 0 && !hasLiquidityFinding) {
+    reviewed.push({
+      id: "liquidity-no-route-review",
+      agent: "liquidity-auditor",
+      severity: noRouteAssets.length >= 3 ? "warning" : "watch",
+      title: `${noRouteAssets.length} priced asset${noRouteAssets.length === 1 ? "" : "s"} lack executable Jupiter routes`,
+      detail: "Committee review found valued positions without an executable Jupiter route at observation time. This does not prove the assets can never trade, but it weakens the evidence that paper value can be realized through the primary Solana routing venue.",
+      evidenceIds: evidence.filter((record) => record.id.includes("jupiter") || record.id.includes("token-batch")).map((record) => record.id).slice(0, 4),
+    });
+  }
+
+  const unverifiedCount = assets.filter((asset) => !asset.verified || asset.priceUsd === undefined).length;
+  const severeCount = reviewed.filter((finding) => finding.severity === "warning" || finding.severity === "critical").length;
+  if (unverifiedCount > 0 || severeCount > 0) {
+    reviewed.push({
+      id: "committee-cross-check",
+      agent: "market-data-verifier",
+      severity: "info",
+      title: "Committee cross-check completed",
+      detail: `${reviewed.length} draft findings were checked for evidence linkage and contradictory severity. Numeric outputs remain deterministic; this review layer is adversarial about evidence quality rather than a second source of invented numbers.`,
+      evidenceIds: evidence.map((record) => record.id).slice(0, 5),
+    });
+  }
+
+  return reviewed.slice(0, 7);
+}
+
 export function analyzePortfolio(input: {
   wallet: string;
   assets: AssetPosition[];
@@ -315,7 +361,7 @@ export function analyzePortfolio(input: {
     },
     assets,
     assetRisks,
-    findings,
+    findings: reviewCommitteeFindings(findings, assets, assetRisks, input.evidence),
     stress,
     evidence: input.evidence,
     warnings: input.warnings ?? [],

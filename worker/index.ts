@@ -36,6 +36,64 @@ function error(status: number, message: string, detail?: string): Response {
   return json({ error: message, detail }, { status });
 }
 
+type CachedPayload = { payload: any; expiresAt: number; staleUntil: number };
+const upstreamCache = new Map<string, CachedPayload>();
+
+async function fetchJsonWithPolicy(options: {
+  url: string;
+  headers: Record<string, string>;
+  timeoutMs: number;
+  cacheKey?: string;
+  cacheTtlMs?: number;
+  staleTtlMs?: number;
+  retries?: number;
+}): Promise<any> {
+  const now = Date.now();
+  const cacheKey = options.cacheKey ?? options.url;
+  const cached = upstreamCache.get(cacheKey);
+  if (cached && cached.expiresAt > now) return cached.payload;
+
+  const retries = options.retries ?? 1;
+  let lastError: Error | undefined;
+  for (let attempt = 0; attempt <= retries; attempt += 1) {
+    try {
+      const response = await fetch(options.url, {
+        headers: options.headers,
+        signal: AbortSignal.timeout(options.timeoutMs),
+      });
+      if (!response.ok) {
+        const body = await response.text().catch(() => "");
+        const retryable = response.status === 429 || response.status >= 500;
+        lastError = new Error(`HTTP ${response.status}${body ? `: ${body.slice(0, 180)}` : ""}`);
+        if (retryable && attempt < retries) {
+          await sleep(250 * (attempt + 1));
+          continue;
+        }
+        break;
+      }
+      const payload = (await response.json()) as any;
+      if (options.cacheTtlMs) {
+        upstreamCache.set(cacheKey, {
+          payload,
+          expiresAt: now + options.cacheTtlMs,
+          staleUntil: now + (options.staleTtlMs ?? options.cacheTtlMs * 4),
+        });
+      }
+      return payload;
+    } catch (cause) {
+      lastError = cause instanceof Error ? cause : new Error(String(cause));
+      if (attempt < retries) await sleep(250 * (attempt + 1));
+    }
+  }
+
+  if (cached && cached.staleUntil > now) return cached.payload;
+  throw lastError ?? new Error("Upstream JSON request failed");
+}
+
+export function clearUpstreamCacheForTests() {
+  upstreamCache.clear();
+}
+
 function parseNumber(value: unknown): number | undefined {
   if (typeof value === "number" && Number.isFinite(value)) return value;
   if (typeof value === "string" && value !== "") {
@@ -184,15 +242,19 @@ async function fetchCoinGeckoTokenBatch(env: Env, mints: string[]): Promise<any>
   if (!apiKey) throw new Error("COINGECKO_API_KEY is not configured");
   const baseUrl = (env.COINGECKO_BASE_URL ?? "https://pro-api.coingecko.com/api/v3").replace(/\/$/, "");
   const endpoint = `${baseUrl}/onchain/networks/solana/tokens/multi/${mints.join(",")}?include=top_pools&include_composition=true`;
-  const response = await fetch(endpoint, {
-    headers: { accept: "application/json", "x-cg-pro-api-key": apiKey },
-    signal: AbortSignal.timeout(15_000),
-  });
-  if (!response.ok) {
-    const body = await response.text().catch(() => "");
-    throw new Error(`CoinGecko returned HTTP ${response.status}${body ? `: ${body.slice(0, 180)}` : ""}`);
+  try {
+    return await fetchJsonWithPolicy({
+      url: endpoint,
+      headers: { accept: "application/json", "x-cg-pro-api-key": apiKey },
+      timeoutMs: 15_000,
+      cacheKey: `cg-token-batch:${mints.join(",")}`,
+      cacheTtlMs: 30_000,
+      staleTtlMs: 5 * 60_000,
+      retries: 1,
+    });
+  } catch (cause) {
+    throw new Error(`CoinGecko returned ${cause instanceof Error ? cause.message : String(cause)}`);
   }
-  return (await response.json()) as any;
 }
 
 async function fetchCoinGeckoTokens(env: Env, mints: string[]): Promise<{ payload: any; endpoint: string; batches: number }> {
@@ -231,15 +293,20 @@ async function fetchCoinGeckoWalletBalances(env: Env, wallet: string): Promise<{
 
   for (let page = 1; page <= maxPages; page += 1) {
     const endpoint = `${baseUrl}/onchain/wallets/${wallet}/balances?networks=solana&per_page=${perPage}&page=${page}&sort=value_usd_desc`;
-    const response = await fetch(endpoint, {
-      headers: { accept: "application/json", "x-cg-pro-api-key": apiKey },
-      signal: AbortSignal.timeout(15_000),
-    });
-    if (!response.ok) {
-      const body = await response.text().catch(() => "");
-      throw new Error(`CoinGecko wallet balances returned HTTP ${response.status}${body ? `: ${body.slice(0, 180)}` : ""}`);
+    let payload: any;
+    try {
+      payload = await fetchJsonWithPolicy({
+        url: endpoint,
+        headers: { accept: "application/json", "x-cg-pro-api-key": apiKey },
+        timeoutMs: 15_000,
+        cacheKey: `cg-wallet:${wallet}:${page}`,
+        cacheTtlMs: 20_000,
+        staleTtlMs: 5 * 60_000,
+        retries: 1,
+      });
+    } catch (cause) {
+      throw new Error(`CoinGecko wallet balances returned ${cause instanceof Error ? cause.message : String(cause)}`);
     }
-    const payload = (await response.json()) as any;
     firstPayload ??= payload;
     rawPages.push(payload);
     const attributes = payload?.data?.attributes ?? {};
@@ -366,12 +433,23 @@ async function fetchJupiterQuote(asset: AssetPosition): Promise<JupiterExecution
   const params = new URLSearchParams({ inputMint: asset.mint, outputMint: USDC_MINT, amount, slippageBps: "50" });
   const endpoint = `${JUPITER_QUOTE_URL}?${params}`;
   try {
+    const cached = upstreamCache.get(endpoint);
+    if (cached && cached.expiresAt > Date.now()) {
+      const impact = parseNumber(cached.payload?.priceImpactPct);
+      return {
+        executionImpactPct: impact,
+        executionTradable: true,
+        executionRouteLabels: Array.isArray(cached.payload?.routePlan) ? cached.payload.routePlan.map((route: any) => route?.swapInfo?.label).filter(Boolean).slice(0, 4) : [],
+        status: "quoted-cache",
+      };
+    }
     const response = await fetch(endpoint, { headers: { accept: "application/json" }, signal: AbortSignal.timeout(7_000) });
     if (!response.ok) {
       const body = await response.text().catch(() => "");
       return { executionTradable: response.status === 400 ? false : undefined, status: `HTTP ${response.status}${body.includes("TOKEN_NOT_TRADABLE") ? " token-not-tradable" : ""}` };
     }
     const payload = (await response.json()) as any;
+    upstreamCache.set(endpoint, { payload, expiresAt: Date.now() + 20_000, staleUntil: Date.now() + 5 * 60_000 });
     const impact = parseNumber(payload?.priceImpactPct);
     return {
       executionImpactPct: impact,
@@ -406,7 +484,7 @@ async function enrichWithJupiterExecution(env: Env, assets: AssetPosition[], obs
     };
   });
   const summary = [...executions.entries()].map(([mint, execution]) => ({ mint, ...execution }));
-  const quoted = summary.filter((execution) => execution.status === "quoted").length;
+  const quoted = summary.filter((execution) => execution.status.startsWith("quoted")).length;
   const untradable = summary.filter((execution) => execution.executionTradable === false).length;
   return {
     assets: enriched,
