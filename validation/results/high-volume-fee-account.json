@@ -1,0 +1,4892 @@
+{
+  "summary": {
+    "wallet": "F7p3dFrjRTbtRp8FRF6qHLomXbKRBzpvBLjtQcfcgmNe",
+    "analyzedAt": "2026-12-10T13:35:43.112Z",
+    "totalValueUsd": 3876562.253298178,
+    "reportedTotalValueUsd": 3882430.13946697,
+    "measuredCoveragePct": 99.84886048279034,
+    "solBalance": 4777.620248518,
+    "tokenAccounts": 2177,
+    "pricedAssets": 100,
+    "unpricedAssets": 0,
+    "truncated": true,
+    "riskScore": 44,
+    "riskBand": "moderate",
+    "topAssetSharePct": 50.60957804207516,
+    "herfindahlIndex": 0.3163080529528433
+  },
+  "assets": [
+    {
+      "id": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC",
+      "name": "USD Coin",
+      "decimals": 6,
+      "amount": 1964015.297418,
+      "priceUsd": 0.9989289806,
+      "valueUsd": 1961911.7989325686,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+      "marketCapUsd": 69772915470.7363,
+      "fdvUsd": 8188827924.55639,
+      "liquidityUsd": 295484848.3620418,
+      "volume24hUsd": 574331264.777523,
+      "priceChange24h": -0.4,
+      "coingeckoCoinId": "usd-coin",
+      "assetClass": "stablecoin",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+          "address": "6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+          "name": "MONERO / USDC",
+          "reserveUsd": 5909048424.2365,
+          "volume24hUsd": 1273576.3849133,
+          "tokenBalance": 20184.604433,
+          "tokenSide": "quote",
+          "priceChange24h": -0.4
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+      "mint": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+      "symbol": "USDG",
+      "name": "Global Dollar",
+      "decimals": 6,
+      "amount": 708021.219708,
+      "priceUsd": 0.997565199,
+      "valueUsd": 706297.3289342336,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/51281/large/GDN_USDG_Token_200x200.png?1730484111",
+      "marketCapUsd": 2515448759.97367,
+      "fdvUsd": 362177488.356059,
+      "liquidityUsd": 16151834.482138716,
+      "volume24hUsd": 20001100.6427537,
+      "priceChange24h": -0.335,
+      "coingeckoCoinId": "global-dollar",
+      "assetClass": "major",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_9RqDTfwCx2SgxsvKpspQHc38HUo3B6hRd3oR9JR966Ps",
+          "address": "9RqDTfwCx2SgxsvKpspQHc38HUo3B6hRd3oR9JR966Ps",
+          "name": "USDG / USDC",
+          "reserveUsd": 17118018.8878,
+          "volume24hUsd": 3449559.39013745,
+          "tokenBalance": 7805090.188202,
+          "tokenSide": "base",
+          "priceChange24h": -0.335
+        }
+      ],
+      "tokenAccountCount": 1,
+      "executionImpactPct": 0.0001896550943718067,
+      "executionTradable": true,
+      "executionRouteLabels": [
+        "Whirlpool",
+        "Whirlpool",
+        "Whirlpool"
+      ]
+    },
+    {
+      "id": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "symbol": "USDT",
+      "name": "USDT",
+      "decimals": 6,
+      "amount": 516439.744137,
+      "priceUsd": 1.0012842134,
+      "valueUsd": 517102.96297671326,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
+      "marketCapUsd": 172114063690.641,
+      "fdvUsd": 3844833809.28755,
+      "liquidityUsd": 91210581.71095082,
+      "volume24hUsd": 39360616.0815904,
+      "priceChange24h": -0.095,
+      "coingeckoCoinId": "tether",
+      "assetClass": "stablecoin",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_23XoPQqGw9WMsLoqTu8HMzJLD6RnXsufbKyWPLJywsCT",
+          "address": "23XoPQqGw9WMsLoqTu8HMzJLD6RnXsufbKyWPLJywsCT",
+          "name": "USDT / USDC",
+          "reserveUsd": 1089722.5836,
+          "volume24hUsd": 23190454.1306362,
+          "tokenBalance": 884640.647435,
+          "tokenSide": "base",
+          "priceChange24h": -0.095
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "So11111111111111111111111111111111111111112",
+      "mint": "So11111111111111111111111111111111111111112",
+      "symbol": "SOL",
+      "name": "Wrapped SOL",
+      "decimals": 9,
+      "amount": 4777.620248518,
+      "priceUsd": 59.9649756041,
+      "valueUsd": 286489.88164803607,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+      "marketCapUsd": 838613511.504109,
+      "fdvUsd": 839266404.97877,
+      "liquidityUsd": 16055411368.819149,
+      "volume24hUsd": 2171717975.80473,
+      "priceChange24h": -3.13,
+      "coingeckoCoinId": "wrapped-solana",
+      "assetClass": "sol",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_7Bqxw8DRkHJc1iGcxbXJFqH9NPtJABetRSFQJsPEYaJp",
+          "address": "7Bqxw8DRkHJc1iGcxbXJFqH9NPtJABetRSFQJsPEYaJp",
+          "name": "MONERO / SOL",
+          "reserveUsd": 1756364923.6723,
+          "volume24hUsd": 3568675.48899706,
+          "tokenBalance": 3003.893527261,
+          "tokenSide": "quote",
+          "priceChange24h": -3.13
+        }
+      ],
+      "tokenAccountCount": 1,
+      "executionImpactPct": 0.000606385936865519,
+      "executionTradable": true,
+      "executionRouteLabels": [
+        "BisonFi",
+        "BisonFi",
+        "Scorch",
+        "GoonFi V2"
+      ]
+    },
+    {
+      "id": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+      "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+      "symbol": "PYUSD",
+      "name": "PayPal USD",
+      "decimals": 6,
+      "amount": 166819.819553,
+      "priceUsd": 0.9973944906,
+      "valueUsd": 166385.16894504835,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788",
+      "marketCapUsd": 2469199843.66769,
+      "fdvUsd": 684944172.231686,
+      "liquidityUsd": 15596784.113548625,
+      "volume24hUsd": 14850766.3401971,
+      "priceChange24h": -0.419,
+      "coingeckoCoinId": "paypal-usd",
+      "assetClass": "major",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
+          "address": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
+          "name": "PYUSD / USDC",
+          "reserveUsd": 15841706.8607,
+          "volume24hUsd": 6701465.0115227,
+          "tokenBalance": 8182366.426774,
+          "tokenSide": "base",
+          "priceChange24h": -0.419
+        }
+      ],
+      "tokenAccountCount": 1,
+      "executionImpactPct": 0.00028033586271037915,
+      "executionTradable": true,
+      "executionRouteLabels": [
+        "Whirlpool",
+        "Stableswap"
+      ]
+    },
+    {
+      "id": "ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB",
+      "mint": "ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB",
+      "symbol": "OUSD",
+      "name": "OpenUSD",
+      "decimals": 6,
+      "amount": 146688.09731,
+      "priceUsd": 1.0019146234,
+      "valueUsd": 146968.9497736112,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102174264/large/open_standard.png?1782864430",
+      "marketCapUsd": 1510475862.74521,
+      "fdvUsd": 213866550.472748,
+      "liquidityUsd": 6668141.878822275,
+      "volume24hUsd": 17045.2678805272,
+      "priceChange24h": -0.077,
+      "coingeckoCoinId": "open-usd",
+      "assetClass": "major",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_BqCfmajD8Z67KrVE8i4XN43vyPS9hppFAt5dPZFFaMfu",
+          "address": "BqCfmajD8Z67KrVE8i4XN43vyPS9hppFAt5dPZFFaMfu",
+          "name": "OUSD / USDC",
+          "reserveUsd": 15828568.9239,
+          "volume24hUsd": 17045.2678805272,
+          "tokenBalance": 6655707.828011,
+          "tokenSide": "base",
+          "priceChange24h": -0.077
+        }
+      ],
+      "tokenAccountCount": 1,
+      "executionImpactPct": 1,
+      "executionTradable": true,
+      "executionRouteLabels": [
+        "Whirlpool"
+      ]
+    },
+    {
+      "id": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+      "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+      "symbol": "CASH",
+      "name": "CASH",
+      "decimals": 6,
+      "amount": 81602.297818,
+      "priceUsd": 0.9984017712,
+      "valueUsd": 81471.8786754811,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/69679/large/cash.jpg?1759283906",
+      "marketCapUsd": 137276830.368108,
+      "fdvUsd": 137276830.36807,
+      "liquidityUsd": 232379.0917626223,
+      "volume24hUsd": 7675583.23160985,
+      "priceChange24h": -0.275,
+      "coingeckoCoinId": "cash-4",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
+          "address": "3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
+          "name": "CASH / USDC",
+          "reserveUsd": 2663151.4781,
+          "volume24hUsd": 3871489.18359128,
+          "tokenBalance": 193443.791191,
+          "tokenSide": "base",
+          "priceChange24h": -0.275
+        }
+      ],
+      "tokenAccountCount": 1,
+      "executionImpactPct": 0.00001749312118943699,
+      "executionTradable": true,
+      "executionRouteLabels": [
+        "Whirlpool"
+      ]
+    },
+    {
+      "id": "9Vv199SR7VKVqbJmM5LoT26ZtC9bzrmqqxE3b4dfrubX",
+      "mint": "9Vv199SR7VKVqbJmM5LoT26ZtC9bzrmqqxE3b4dfrubX",
+      "symbol": "DONALD",
+      "name": "Donald Pump",
+      "decimals": 9,
+      "amount": 100,
+      "priceUsd": 61.4302319707,
+      "valueUsd": 6143.02319707,
+      "imageUrl": "https://assets.geckoterminal.com/jw2igmvmq9t6rql8hehv3sv4j0ul",
+      "liquidityUsd": 22214.855970193956,
+      "volume24hUsd": 0.04843287168,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1,
+      "executionImpactPct": 0.16233632345568605,
+      "executionTradable": true,
+      "executionRouteLabels": [
+        "Raydium",
+        "BisonFi"
+      ]
+    },
+    {
+      "id": "EcLbZ6Zc3pJKpzsnpfXL7vnTFAybWR5BTQTCFdh7Uyn3",
+      "mint": "EcLbZ6Zc3pJKpzsnpfXL7vnTFAybWR5BTQTCFdh7Uyn3",
+      "symbol": "GTA6",
+      "name": "GTA VI",
+      "decimals": 6,
+      "amount": 241610.757392,
+      "priceUsd": 0.01203172903,
+      "valueUsd": 2906.9951636736137,
+      "fdvUsd": 12031665747.812,
+      "liquidityUsd": 11490.345049454163,
+      "volume24hUsd": 0,
+      "priceChange24h": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_8vaAceVtpAQR9oN17jSojjk4UT8rXzf87ukJ7amwLZiJ",
+          "address": "8vaAceVtpAQR9oN17jSojjk4UT8rXzf87ukJ7amwLZiJ",
+          "name": "GTA6 / USDC",
+          "reserveUsd": 48395905.1753,
+          "volume24hUsd": 0,
+          "tokenBalance": 4000000199.13296,
+          "tokenSide": "base",
+          "priceChange24h": 0
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "Dn4noZ5jgGfkntzcQSUZ8czkreiZ1ForXYoV2H8Dm7S1",
+      "mint": "Dn4noZ5jgGfkntzcQSUZ8czkreiZ1ForXYoV2H8Dm7S1",
+      "symbol": "USDT",
+      "name": "Tether USD (Wormhole)",
+      "decimals": 6,
+      "amount": 150.025328,
+      "priceUsd": 0.9978030098,
+      "valueUsd": 149.6957238246322,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/23025/large/USDTet_wh_small.png?1696522320",
+      "marketCapUsd": 0,
+      "fdvUsd": 451844.647435164,
+      "liquidityUsd": 599.4870763303669,
+      "volume24hUsd": 0.7506405522,
+      "priceChange24h": -0.303,
+      "coingeckoCoinId": "tether-usd-wormhole-from-ethereum",
+      "assetClass": "stablecoin",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_BNFMGftsKAn36v5uaNonJyWSbpXxWVsia3G53tczf8Jm",
+          "address": "BNFMGftsKAn36v5uaNonJyWSbpXxWVsia3G53tczf8Jm",
+          "name": "USDT / USDT 0.01%",
+          "reserveUsd": 11.4666,
+          "volume24hUsd": 0.7506405522,
+          "tokenBalance": 5.665544,
+          "tokenSide": "base",
+          "priceChange24h": -0.303
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "EN2nnxrg8uUi6x2sJkzNPd2eT6rB9rdSoQNNaENA4RZA",
+      "mint": "EN2nnxrg8uUi6x2sJkzNPd2eT6rB9rdSoQNNaENA4RZA",
+      "symbol": "SQUIRE",
+      "name": "Pod the Squire",
+      "decimals": 6,
+      "amount": 898452.705826,
+      "priceUsd": 0.0001172729985,
+      "valueUsd": 105.36424282265344,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102173114/large/etfp6n05zbfkhqs4izbpe4ckcdvw.?1777893106",
+      "marketCapUsd": 117251.159888426,
+      "fdvUsd": 117251.159888426,
+      "liquidityUsd": 62980.55445414987,
+      "volume24hUsd": 3466.404888133,
+      "priceChange24h": -1.942,
+      "coingeckoCoinId": "pod-the-squire",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_4CPVihvjKUUsXq3HFrS8wniUKffbpDqz2h6jHKjeXoYD",
+          "address": "4CPVihvjKUUsXq3HFrS8wniUKffbpDqz2h6jHKjeXoYD",
+          "name": "SQUIRE / SOL",
+          "reserveUsd": 38594.6568,
+          "volume24hUsd": 3338.1092110872,
+          "tokenBalance": 164564321.27801,
+          "tokenSide": "base",
+          "priceChange24h": -1.942
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+      "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+      "symbol": "PENGU",
+      "name": "Pudgy Penguins",
+      "decimals": 6,
+      "amount": 29326.97183,
+      "priceUsd": 0.003346034555,
+      "valueUsd": 98.12906113669158,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
+      "marketCapUsd": 210333057.463797,
+      "fdvUsd": 256717031.70117,
+      "liquidityUsd": 2270675.4874406382,
+      "volume24hUsd": 564423.398533953,
+      "priceChange24h": -0.238,
+      "coingeckoCoinId": "pudgy-penguins",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_FAqh648xeeaTqL7du49sztp9nfj5PjRQrfvaMccyd9cz",
+          "address": "FAqh648xeeaTqL7du49sztp9nfj5PjRQrfvaMccyd9cz",
+          "name": "PENGU / SOL",
+          "reserveUsd": 1848966.0768,
+          "volume24hUsd": 182273.40777184,
+          "tokenBalance": 399844293.307609,
+          "tokenSide": "base",
+          "priceChange24h": -0.238
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "Ab16ce5SDbibTbXevxHLpqUnUvu9tNkkpaJcSDvCpump",
+      "mint": "Ab16ce5SDbibTbXevxHLpqUnUvu9tNkkpaJcSDvCpump",
+      "symbol": "ZAPP",
+      "name": "⚡ ZAPP",
+      "decimals": 6,
+      "amount": 4059000,
+      "priceUsd": 0.00002210288574,
+      "valueUsd": 89.71561321866001,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102174324/large/IMG_5999.jpeg?1783666562",
+      "marketCapUsd": 22095.703938449,
+      "fdvUsd": 22095.703938449,
+      "liquidityUsd": 4939.782638258294,
+      "volume24hUsd": 429.7255796279,
+      "priceChange24h": 1.562,
+      "coingeckoCoinId": "zapp",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_GnnKAkwk2pxb4eKCsHRo2xSpJPDe6b1PzXbk2H6pqpGx",
+          "address": "GnnKAkwk2pxb4eKCsHRo2xSpJPDe6b1PzXbk2H6pqpGx",
+          "name": "ZAPP / SOL",
+          "reserveUsd": 9901.2915,
+          "volume24hUsd": 429.7255796279,
+          "tokenBalance": 224506328.043278,
+          "tokenSide": "base",
+          "priceChange24h": 1.562
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "symbol": "SPCX",
+      "name": "SpaceX - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.617962,
+      "priceUsd": 138.4662066024,
+      "valueUsd": 85.56685396443231,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102173747/large/HbrI04tM_400x400.jpg?1781237061",
+      "marketCapUsd": 14878363.5529363,
+      "fdvUsd": 14878086.6203847,
+      "liquidityUsd": 4068437.683773122,
+      "volume24hUsd": 13920677.205904,
+      "priceChange24h": 4.308,
+      "coingeckoCoinId": "spacex-backpack-securities",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+          "address": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+          "name": "SPCX / USDC",
+          "reserveUsd": 2491909.4541,
+          "volume24hUsd": 4121140.29290126,
+          "tokenBalance": 8944.527532,
+          "tokenSide": "base",
+          "priceChange24h": 4.308
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "decimals": 8,
+      "amount": 0.0548663,
+      "priceUsd": 790.710206776,
+      "valueUsd": 43.383343418034045,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/70472/large/zcash.png?1762156993",
+      "marketCapUsd": 83025309.4566263,
+      "fdvUsd": 83025421.8319892,
+      "liquidityUsd": 6508579.766238022,
+      "volume24hUsd": 24452679.5130325,
+      "priceChange24h": -0.966,
+      "coingeckoCoinId": "omnibridge-bridged-zcash-solana",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+          "address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+          "name": "ZEC / SOL",
+          "reserveUsd": 2933531.286,
+          "volume24hUsd": 10169558.0836206,
+          "tokenBalance": 1897.81300185,
+          "tokenSide": "base",
+          "priceChange24h": -0.966
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "3B1ijcocM5EDga6XxQ7JLW7weocQPWWjuhBYG8Vepump",
+      "mint": "3B1ijcocM5EDga6XxQ7JLW7weocQPWWjuhBYG8Vepump",
+      "symbol": "BP",
+      "name": "Barking Puppy",
+      "decimals": 6,
+      "amount": 16056,
+      "priceUsd": 0.002597538587,
+      "valueUsd": 41.706079552872005,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102171885/large/barkingpuppyicon.png?1770351629",
+      "marketCapUsd": 2529872.70681954,
+      "fdvUsd": 2529872.70681954,
+      "liquidityUsd": 133194.46778470962,
+      "volume24hUsd": 20639.0448101228,
+      "priceChange24h": -1.617,
+      "coingeckoCoinId": "barking-puppy",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_GYwaQP8Lb3vqG7q2c58ZGueVYfF8hYogg8BeSa1FNcpZ",
+          "address": "GYwaQP8Lb3vqG7q2c58ZGueVYfF8hYogg8BeSa1FNcpZ",
+          "name": "BP / SOL",
+          "reserveUsd": 251364.2871,
+          "volume24hUsd": 20320.4635756007,
+          "tokenBalance": 48010702.712552,
+          "tokenSide": "base",
+          "priceChange24h": -1.617
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "symbol": "NVDAx",
+      "name": "NVIDIA xStock",
+      "decimals": 8,
+      "amount": 0.28309205,
+      "priceUsd": 132.8707666559,
+      "valueUsd": 37.61465771769038,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/55633/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png?1746862704",
+      "marketCapUsd": 127371909.713718,
+      "fdvUsd": 78470690.6347104,
+      "liquidityUsd": 4098502.243396773,
+      "volume24hUsd": 18997044.9541963,
+      "priceChange24h": 0.551,
+      "coingeckoCoinId": "nvidia-xstock",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_49iMatQtoyabsYAQc8GafVq6aeBFVDxSRH44oiatyyw6",
+          "address": "49iMatQtoyabsYAQc8GafVq6aeBFVDxSRH44oiatyyw6",
+          "name": "NVDAx / USDC",
+          "reserveUsd": 2396824.1572,
+          "volume24hUsd": 8816781.77744265,
+          "tokenBalance": 14019.87992966,
+          "tokenSide": "base",
+          "priceChange24h": 0.551
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "EPRZgmvU4aTQ4UaC4bywgNvxJ5YmhuKqM1bx3gw4DRPY",
+      "mint": "EPRZgmvU4aTQ4UaC4bywgNvxJ5YmhuKqM1bx3gw4DRPY",
+      "symbol": "DRPY",
+      "name": "Drippy",
+      "decimals": 9,
+      "amount": 179370.959756293,
+      "priceUsd": 0.0001600612847,
+      "valueUsd": 28.71034625646426,
+      "imageUrl": "https://assets.geckoterminal.com/58xr92rxwfvha7umrlky4twji47s",
+      "fdvUsd": 160061.284740068,
+      "liquidityUsd": 10261.966861683375,
+      "volume24hUsd": 7.3629477369,
+      "priceChange24h": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_3oHcEHT4kCJkYSRTn4MysD2ZWgKWZ1cinUALVTCChQMz",
+          "address": "3oHcEHT4kCJkYSRTn4MysD2ZWgKWZ1cinUALVTCChQMz",
+          "name": "DRPY / SOL",
+          "reserveUsd": 19561.569,
+          "volume24hUsd": 7.3629477369,
+          "tokenBalance": 63665313.4869135,
+          "tokenSide": "base",
+          "priceChange24h": 0
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "mint": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "symbol": "TTWO",
+      "name": "Take-Two Interactive Software - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.114055,
+      "priceUsd": 238.0102343147,
+      "valueUsd": 27.14625727476311,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102175225/large/backpack_securities.png?1788858675",
+      "marketCapUsd": 3473113.38481806,
+      "fdvUsd": 3456951.83776005,
+      "liquidityUsd": 1316178.5276721837,
+      "volume24hUsd": 1862684.84647687,
+      "priceChange24h": 1.356,
+      "coingeckoCoinId": "take-two-interactive-software-backpack-securities",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL",
+          "address": "6PTm7MkUmtsLU7w6dWrMHJAt8PnzoCgcZdKyTKEhUAPL",
+          "name": "TTWO / USDC",
+          "reserveUsd": 227167.5018,
+          "volume24hUsd": 274042.201035023,
+          "tokenBalance": 83.290551,
+          "tokenSide": "base",
+          "priceChange24h": 1.356
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "symbol": "WBTC",
+      "name": "Wrapped BTC (Wormhole)",
+      "decimals": 8,
+      "amount": 0.00047079,
+      "priceUsd": 48049.6898033784,
+      "valueUsd": 22.62131346253252,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299",
+      "marketCapUsd": 0,
+      "fdvUsd": 125420587.492842,
+      "liquidityUsd": 4115915.6864425177,
+      "volume24hUsd": 63308697.7393539,
+      "priceChange24h": -3.49,
+      "coingeckoCoinId": "wrapped-btc-wormhole",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_4v8ufj8Hj7UvFgtofQJAtzUud5xomwZfEqfCTHZ4wM72",
+          "address": "4v8ufj8Hj7UvFgtofQJAtzUud5xomwZfEqfCTHZ4wM72",
+          "name": "cbBTC / WBTC",
+          "reserveUsd": 1005862.307,
+          "volume24hUsd": 12544172.2871163,
+          "tokenBalance": 7.87816829,
+          "tokenSide": "quote",
+          "priceChange24h": -3.49
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "VEcprrBw8fian85FFjo2bv9AD8LN99w9VwomWHmpump",
+      "mint": "VEcprrBw8fian85FFjo2bv9AD8LN99w9VwomWHmpump",
+      "symbol": "WOTF",
+      "name": "World Oil Trust Fund",
+      "decimals": 6,
+      "amount": 1892127.857859,
+      "priceUsd": 0.00000681633073,
+      "valueUsd": 12.897369262613374,
+      "fdvUsd": 6804.4509681609,
+      "liquidityUsd": 2788.757694102342,
+      "volume24hUsd": 0,
+      "priceChange24h": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_BrnPB471GnWSgVD641jwPvSKKx5HYB1EEfoUdx6mLpMd",
+          "address": "BrnPB471GnWSgVD641jwPvSKKx5HYB1EEfoUdx6mLpMd",
+          "name": "WOTF / SOL",
+          "reserveUsd": 4495.2877,
+          "volume24hUsd": 0,
+          "tokenBalance": 406107282.346096,
+          "tokenSide": "base",
+          "priceChange24h": 0
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "AdsLPtW1KvKAw3QQLDST3M9cm57TeXZpbAhiKS27xbt",
+      "mint": "AdsLPtW1KvKAw3QQLDST3M9cm57TeXZpbAhiKS27xbt",
+      "symbol": "XBT",
+      "name": "XBT",
+      "decimals": 6,
+      "amount": 15595,
+      "priceUsd": 0.00066889001,
+      "valueUsd": 10.43133970595,
+      "imageUrl": "https://assets.geckoterminal.com/see0igftn8vch3nryfepw79blv5q",
+      "fdvUsd": 668890.010043954,
+      "liquidityUsd": 175950.30966903697,
+      "volume24hUsd": 14.1863980855,
+      "priceChange24h": -0.066,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_HBsza3g1Gx5HMNCCTJYdAAeeCXFUTA9ttccW6ynKSXPw",
+          "address": "HBsza3g1Gx5HMNCCTJYdAAeeCXFUTA9ttccW6ynKSXPw",
+          "name": "XBT / SOL",
+          "reserveUsd": 342889.6643,
+          "volume24hUsd": 14.1863980855,
+          "tokenBalance": 254764066.988941,
+          "tokenSide": "base",
+          "priceChange24h": -0.066
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+      "mint": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+      "symbol": "GLDx",
+      "name": "Gold xStock",
+      "decimals": 8,
+      "amount": 0.02482157,
+      "priceUsd": 345.725098515,
+      "valueUsd": 8.581439733546969,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/66699/large/Ticker_GLD__Company_Name_Gold__size_200x200_2x.png?1750267259",
+      "marketCapUsd": 9692491.01443643,
+      "fdvUsd": 40195720.1721557,
+      "liquidityUsd": 957716.0894834646,
+      "volume24hUsd": 2038625.76498705,
+      "priceChange24h": 0.185,
+      "coingeckoCoinId": "gold-xstock",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_78ReVNMLGRWmjtf2HmBoHUe2pRcsctXTTbxJnbhchyze",
+          "address": "78ReVNMLGRWmjtf2HmBoHUe2pRcsctXTTbxJnbhchyze",
+          "name": "GLDx / USDC",
+          "reserveUsd": 609456.6842,
+          "volume24hUsd": 455589.117385807,
+          "tokenBalance": 1525.97874568,
+          "tokenSide": "base",
+          "priceChange24h": 0.185
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+      "symbol": "TSLAx",
+      "name": "Tesla xStock",
+      "decimals": 8,
+      "amount": 0.01932859,
+      "priceUsd": 349.8368483401,
+      "valueUsd": 6.761853008457973,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/55638/large/Ticker_TSLA__Company_Name_Tesla_Inc.__size_200x200_2x.png?1746863299",
+      "marketCapUsd": 56023217.8641391,
+      "fdvUsd": 80333959.0293912,
+      "liquidityUsd": 2016360.552769633,
+      "volume24hUsd": 2797823.24116266,
+      "priceChange24h": -3.026,
+      "coingeckoCoinId": "tesla-xstock",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF",
+          "address": "8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF",
+          "name": "TSLAx / USDC",
+          "reserveUsd": 1918576.044,
+          "volume24hUsd": 1945465.58880725,
+          "tokenBalance": 3807.4161076,
+          "tokenSide": "base",
+          "priceChange24h": -3.026
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "9CbCxChz9YYd1JP9i48jVjSSeSDoaGgoVAuSJAb2Av9Y",
+      "mint": "9CbCxChz9YYd1JP9i48jVjSSeSDoaGgoVAuSJAb2Av9Y",
+      "symbol": "XYZ",
+      "name": "XYZVerse",
+      "decimals": 6,
+      "amount": 170519.819363,
+      "priceUsd": 0.00003962647214,
+      "valueUsd": 6.757098871305751,
+      "imageUrl": "https://assets.geckoterminal.com/d9ex8n3ws98yoksdkdkf8cz6b0w6",
+      "fdvUsd": 3962546.57215992,
+      "liquidityUsd": 12.601133449258096,
+      "volume24hUsd": 1.1403679139,
+      "priceChange24h": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_BBLeRYBtcNYxRTw4SzvZ8CUbMQAn4EjPRQibdQn1823e",
+          "address": "BBLeRYBtcNYxRTw4SzvZ8CUbMQAn4EjPRQibdQn1823e",
+          "name": "XYZ / SOL",
+          "reserveUsd": 3827890.0559,
+          "volume24hUsd": 1.1403679139,
+          "tokenBalance": 97822272357.1253,
+          "tokenSide": "base",
+          "priceChange24h": 0
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "AMD8XwJXgQ9WV45Wyj9yFLejxzf2J6VM1PJY8bJEjeES",
+      "mint": "AMD8XwJXgQ9WV45Wyj9yFLejxzf2J6VM1PJY8bJEjeES",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.015192,
+      "priceUsd": 425.3973360707,
+      "valueUsd": 6.462636329586075,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102174772/large/amd.png?1784798714",
+      "marketCapUsd": 552718.651556533,
+      "fdvUsd": 552718.651556533,
+      "liquidityUsd": 177951.28780564258,
+      "volume24hUsd": 244571.195769729,
+      "priceChange24h": 2.566,
+      "coingeckoCoinId": "advanced-micro-devices-backpack-securities",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_ASvFi45yphKhx6ej9gJEDvTedXcXjhKjkhm3hRERuU2",
+          "address": "ASvFi45yphKhx6ej9gJEDvTedXcXjhKjkhm3hRERuU2",
+          "name": "AMD / USDC",
+          "reserveUsd": 99317.9198,
+          "volume24hUsd": 206335.759537754,
+          "tokenBalance": 161.029246,
+          "tokenSide": "base",
+          "priceChange24h": 2.566
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "symbol": "PUMP",
+      "name": "Pump",
+      "decimals": 6,
+      "amount": 2457.8278,
+      "priceUsd": 0.002529052444,
+      "valueUsd": 6.215975404521143,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
+      "marketCapUsd": 885076067.205009,
+      "fdvUsd": 2068291516.04839,
+      "liquidityUsd": 14243426.2959762,
+      "volume24hUsd": 12772410.0988879,
+      "priceChange24h": 2.032,
+      "coingeckoCoinId": "pump-fun",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+          "address": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+          "name": "PUMP / USDC",
+          "reserveUsd": 18165254.7559,
+          "volume24hUsd": 2330399.54929225,
+          "tokenBalance": 3598075437.24952,
+          "tokenSide": "base",
+          "priceChange24h": 2.032
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+      "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+      "symbol": "GOOGLx",
+      "name": "Alphabet xStock",
+      "decimals": 8,
+      "amount": 0.02207429,
+      "priceUsd": 280.2377932856,
+      "valueUsd": 6.186050317946387,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/55610/large/Ticker_GOOG__Company_Name_Alphabet_Inc.__size_200x200_2x.png?1746858803",
+      "marketCapUsd": 64143780.6343393,
+      "fdvUsd": 44950706.670362,
+      "liquidityUsd": 1379328.1872670876,
+      "volume24hUsd": 3289070.07976342,
+      "priceChange24h": -1.44,
+      "coingeckoCoinId": "alphabet-xstock",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_B8YAwjGYk6qidWzGBXMAxP7nYfG8g74EZ3Y4gFSsobRw",
+          "address": "B8YAwjGYk6qidWzGBXMAxP7nYfG8g74EZ3Y4gFSsobRw",
+          "name": "GOOGLx / USDC",
+          "reserveUsd": 1242199.1536,
+          "volume24hUsd": 661173.815951444,
+          "tokenBalance": 3742.43083477,
+          "tokenSide": "base",
+          "priceChange24h": -1.44
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+      "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+      "symbol": "SPYx",
+      "name": "SP500 xStock",
+      "decimals": 8,
+      "amount": 0.00794488,
+      "priceUsd": 722.8310978737,
+      "valueUsd": 5.742806332874801,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/66695/large/Ticker_SPX__Company_Name_SP500__size_200x200_2x.png?1750266819",
+      "marketCapUsd": 82271358.7980764,
+      "fdvUsd": 68835390.9402149,
+      "liquidityUsd": 2571223.7448608945,
+      "volume24hUsd": 10291291.0975471,
+      "priceChange24h": -0.956,
+      "coingeckoCoinId": "sp500-xstock",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_4pCZCVEiYyT4efNdXUdL2tJF8VGMgiMXrZWq6FiNXhRw",
+          "address": "4pCZCVEiYyT4efNdXUdL2tJF8VGMgiMXrZWq6FiNXhRw",
+          "name": "SPYx / USDC",
+          "reserveUsd": 269108.985,
+          "volume24hUsd": 6446280.98702944,
+          "tokenBalance": 332.92673748,
+          "tokenSide": "base",
+          "priceChange24h": -0.956
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "symbol": "CARDS",
+      "name": "Collector Crypt",
+      "decimals": 6,
+      "amount": 40.873339,
+      "priceUsd": 0.1348225483,
+      "valueUsd": 5.510647721509774,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/68728/large/cards-logo.jpeg?1756534539",
+      "marketCapUsd": 120862163.303184,
+      "fdvUsd": 265757417.291148,
+      "liquidityUsd": 3910354.8790028677,
+      "volume24hUsd": 1063184.37993926,
+      "priceChange24h": -1.656,
+      "coingeckoCoinId": "collector-crypt",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+          "address": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+          "name": "CARDS / USDC",
+          "reserveUsd": 2695106.231,
+          "volume24hUsd": 420579.905039903,
+          "tokenBalance": 13759999.502821,
+          "tokenSide": "base",
+          "priceChange24h": -1.656
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "HDG8Ng6YLpiYXzBASD1Zd5Wh7T8DHRYFcbf4YGuvpump",
+      "mint": "HDG8Ng6YLpiYXzBASD1Zd5Wh7T8DHRYFcbf4YGuvpump",
+      "symbol": "Octopus",
+      "name": "Octopus Coin",
+      "decimals": 6,
+      "amount": 1000000,
+      "priceUsd": 0.000005479886354,
+      "valueUsd": 5.4798863540000005,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102173084/large/178i48ad8az8cz5hl1ovz0jl09c2.?1777711568",
+      "marketCapUsd": 3699.1290290354,
+      "fdvUsd": 3699.129024952,
+      "liquidityUsd": 4584.823077419647,
+      "volume24hUsd": 0,
+      "priceChange24h": 0,
+      "coingeckoCoinId": "octopus-coin-2",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_5EwUpAnCX1Dv6YAZtzQu7L3e248p4trp9tFc7EncqgQ2",
+          "address": "5EwUpAnCX1Dv6YAZtzQu7L3e248p4trp9tFc7EncqgQ2",
+          "name": "Octopus / SOL",
+          "reserveUsd": 6378.6851,
+          "volume24hUsd": 0,
+          "tokenBalance": 575135629.220623,
+          "tokenSide": "base",
+          "priceChange24h": 0
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
+      "mint": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
+      "symbol": "MSFTx",
+      "name": "Microsoft xStock",
+      "decimals": 8,
+      "amount": 0.00944132,
+      "priceUsd": 456.6163299833,
+      "valueUsd": 4.31106088859793,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/55630/large/Ticker_MSFT__Company_Name_Microsoft_Inc.__size_200x200_2x.png?1746862508",
+      "marketCapUsd": 6971238.05359701,
+      "fdvUsd": 47930209.8661909,
+      "liquidityUsd": 640470.2114620483,
+      "volume24hUsd": 953564.505606522,
+      "priceChange24h": -2.434,
+      "coingeckoCoinId": "microsoft-xstock",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_D6bRhQUcR9B7bPbbqgxpE17MjyUjBtr8hHQCcJoHrrv1",
+          "address": "D6bRhQUcR9B7bPbbqgxpE17MjyUjBtr8hHQCcJoHrrv1",
+          "name": "MSFTx / USDC",
+          "reserveUsd": 332986.7758,
+          "volume24hUsd": 417991.310976256,
+          "tokenBalance": 464.3529662,
+          "tokenSide": "base",
+          "priceChange24h": -2.434
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+      "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+      "symbol": "METAx",
+      "name": "Meta xStock",
+      "decimals": 8,
+      "amount": 0.00621613,
+      "priceUsd": 660.0194282979,
+      "valueUsd": 4.102766568825426,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/55628/large/Ticker_META__Company_Name_Meta_Platforms_Inc.__size_200x200_2x.png?1746862467",
+      "marketCapUsd": 9109395.64448615,
+      "fdvUsd": 47769620.4364487,
+      "liquidityUsd": 768000.4652916032,
+      "volume24hUsd": 614248.912071009,
+      "priceChange24h": 0.357,
+      "coingeckoCoinId": "meta-xstock",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_3L7KbPVaAQA4UTecaGQYsm6UCq5F3sZM9zAYkxqYt63j",
+          "address": "3L7KbPVaAQA4UTecaGQYsm6UCq5F3sZM9zAYkxqYt63j",
+          "name": "METAx / USDC",
+          "reserveUsd": 910815.6115,
+          "volume24hUsd": 475273.402934243,
+          "tokenBalance": 759.60546466,
+          "tokenSide": "base",
+          "priceChange24h": 0.357
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "WENAZ2WyPbmgvUcKfQ8hyMDfBQP9bZ65hsZ5KTFrRGZ",
+      "mint": "WENAZ2WyPbmgvUcKfQ8hyMDfBQP9bZ65hsZ5KTFrRGZ",
+      "symbol": "WEN",
+      "name": "The Wendy's Company - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.373704,
+      "priceUsd": 9.2673270506,
+      "valueUsd": 3.4632371881174224,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102178402/large/WEN.png?1789482232",
+      "marketCapUsd": 109634.093756447,
+      "fdvUsd": 109634.093756447,
+      "liquidityUsd": 77813.45558553144,
+      "volume24hUsd": 61543.7059739479,
+      "priceChange24h": -1.155,
+      "coingeckoCoinId": "the-wendy-s-company-backpack-securities",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_6p7NkAXTiwBJJijzpPnhNqNULXv49uDLbeRj4h3DpJCt",
+          "address": "6p7NkAXTiwBJJijzpPnhNqNULXv49uDLbeRj4h3DpJCt",
+          "name": "WEN / USDC",
+          "reserveUsd": 72403.4802,
+          "volume24hUsd": 33284.7893171821,
+          "tokenBalance": 1126.422836,
+          "tokenSide": "base",
+          "priceChange24h": -1.155
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "symbol": "$WIF",
+      "name": "dogwifhat",
+      "decimals": 6,
+      "amount": 25.726867,
+      "priceUsd": 0.1190986739,
+      "valueUsd": 3.064035743301671,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428",
+      "marketCapUsd": 118970808.624367,
+      "fdvUsd": 118960070.11249,
+      "liquidityUsd": 2386463.664583238,
+      "volume24hUsd": 553775.995570051,
+      "priceChange24h": 2.539,
+      "coingeckoCoinId": "dogwifcoin",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+          "address": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+          "name": "$WIF / SOL",
+          "reserveUsd": 3385410.828,
+          "volume24hUsd": 428722.381991408,
+          "tokenBalance": 14230925.422309,
+          "tokenSide": "base",
+          "priceChange24h": 2.539
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "BMKdM4yUxX12moFqVk195k7coMbaybd4RUKCUdm7D1Sk",
+      "mint": "BMKdM4yUxX12moFqVk195k7coMbaybd4RUKCUdm7D1Sk",
+      "symbol": "IBM",
+      "name": "International Business Machines - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.010272,
+      "priceUsd": 283.446880801,
+      "valueUsd": 2.911566359587872,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102178276/large/ibm.png?1789233520",
+      "marketCapUsd": 126714.121655713,
+      "fdvUsd": 126714.121655713,
+      "liquidityUsd": 79650.42988695981,
+      "volume24hUsd": 35724.6096003646,
+      "priceChange24h": -0.486,
+      "coingeckoCoinId": "international-business-machines-backpack-securities",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_ABrbDSKbDZRvn4oByMksSTQLmc5JZZ7c7U2zx1Lkmq1w",
+          "address": "ABrbDSKbDZRvn4oByMksSTQLmc5JZZ7c7U2zx1Lkmq1w",
+          "name": "IBM / USDC",
+          "reserveUsd": 81571.7002,
+          "volume24hUsd": 29233.4954777555,
+          "tokenBalance": 148.102112,
+          "tokenSide": "base",
+          "priceChange24h": -0.486
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "N7Q5fYX7YRnDQksfdBKnoUb3awm92n7QNAD35X3Rq1X",
+      "mint": "N7Q5fYX7YRnDQksfdBKnoUb3awm92n7QNAD35X3Rq1X",
+      "symbol": "NOK",
+      "name": "Nokia Oyj - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.343632,
+      "priceUsd": 8.0510954173,
+      "valueUsd": 2.766614020437633,
+      "fdvUsd": 69783.7835703879,
+      "liquidityUsd": 54947.43274458008,
+      "volume24hUsd": 8193.842484842,
+      "priceChange24h": 1.028,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_CcMSgKaxyipMwfGWNxikSD9snwgraACtbJaULYh6y6EU",
+          "address": "CcMSgKaxyipMwfGWNxikSD9snwgraACtbJaULYh6y6EU",
+          "name": "NOK / USDC",
+          "reserveUsd": 50185.0928,
+          "volume24hUsd": 7882.0702231951,
+          "tokenBalance": 3741.518878,
+          "tokenSide": "base",
+          "priceChange24h": 1.028
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+      "mint": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+      "symbol": "SPX",
+      "name": "SPX6900 (Wormhole)",
+      "decimals": 8,
+      "amount": 9.9360381,
+      "priceUsd": 0.2548627899,
+      "valueUsd": 2.532326390718695,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/31401/large/centeredcoin_%281%29.png?1737048493",
+      "marketCapUsd": 237273989.56823,
+      "fdvUsd": 19694485.7355042,
+      "liquidityUsd": 2162576.2003493095,
+      "volume24hUsd": 262055.12821349,
+      "priceChange24h": -1.401,
+      "coingeckoCoinId": "spx6900",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_9t1H1uDJ558iMPNkEPSN1fqkpC4XSPQ6cqSf6uEsTfTR",
+          "address": "9t1H1uDJ558iMPNkEPSN1fqkpC4XSPQ6cqSf6uEsTfTR",
+          "name": "SPX / SOL",
+          "reserveUsd": 1345053.6679,
+          "volume24hUsd": 78129.0155216506,
+          "tokenBalance": 2628342.09521878,
+          "tokenSide": "base",
+          "priceChange24h": -1.401
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "8mgM8w9BDeZvL1pm86xPDvPw9XHL3vwXkFBqU693pump",
+      "mint": "8mgM8w9BDeZvL1pm86xPDvPw9XHL3vwXkFBqU693pump",
+      "symbol": "Rebirth",
+      "name": "Rebirth and New Hope",
+      "decimals": 6,
+      "amount": 128971.274411,
+      "priceUsd": 0.00001719171254,
+      "valueUsd": 2.21723707559137,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/71024/large/updated_logo.png?1796487050",
+      "marketCapUsd": 17043.9488492573,
+      "fdvUsd": 17043.9488492573,
+      "liquidityUsd": 4354.469556988189,
+      "volume24hUsd": 82.5495931853,
+      "priceChange24h": -1.015,
+      "coingeckoCoinId": "rebirth-and-new-hope",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_8eKkqRMcxvdqo9R5NGgSF6NQgAeamA4LBAaEos9uFCpf",
+          "address": "8eKkqRMcxvdqo9R5NGgSF6NQgAeamA4LBAaEos9uFCpf",
+          "name": "Rebirth / SOL",
+          "reserveUsd": 8762.2819,
+          "volume24hUsd": 82.5495931853,
+          "tokenBalance": 253571895.48207,
+          "tokenSide": "base",
+          "priceChange24h": -1.015
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "ETC3AFnupoJ7ziXQFLcwXYs2zXCAW8EN9LfyLvdDzAq8",
+      "mint": "ETC3AFnupoJ7ziXQFLcwXYs2zXCAW8EN9LfyLvdDzAq8",
+      "symbol": "ETC",
+      "name": "Ethereum Classic",
+      "decimals": 8,
+      "amount": 0.1655,
+      "priceUsd": 12.9909535559752,
+      "valueUsd": 2.1500028135138955,
+      "imageUrl": "https://assets.geckoterminal.com/04gzoun46d0xymhr53di5bnm6nwy",
+      "liquidityUsd": 8.433678642709166,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF",
+      "mint": "DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF",
+      "symbol": "DJT",
+      "name": "Trump Media &amp; Technology Group Corp. Common Stock - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.589874,
+      "priceUsd": 3.2422439816,
+      "valueUsd": 1.9125154264023185,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102178274/large/djt.png?1789233445",
+      "marketCapUsd": 688686.341267232,
+      "fdvUsd": 688686.341267232,
+      "liquidityUsd": 492086.26462811313,
+      "volume24hUsd": 989108.110665314,
+      "priceChange24h": -4.596,
+      "coingeckoCoinId": "trump-media-technology-group-corp-common-stock-backpack-securities",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_7gkB2D1SqhUYgKrSpDU5cma4tK9efijHouYituABdJcG",
+          "address": "7gkB2D1SqhUYgKrSpDU5cma4tK9efijHouYituABdJcG",
+          "name": "DJT / USDC",
+          "reserveUsd": 96963.5406,
+          "volume24hUsd": 245078.242699887,
+          "tokenBalance": 15944.806559,
+          "tokenSide": "base",
+          "priceChange24h": -4.596
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "DFvnifSbXT24zsrAhdmhH744Kzf79LM2deiyg8YVFTyv",
+      "mint": "DFvnifSbXT24zsrAhdmhH744Kzf79LM2deiyg8YVFTyv",
+      "symbol": "PAFT",
+      "name": "Paft Drunk",
+      "decimals": 9,
+      "amount": 133726,
+      "priceUsd": 0.00001421990995,
+      "valueUsd": 1.9015716779737002,
+      "imageUrl": "https://assets.geckoterminal.com/7nhhi5x81vb6vncm3h24is4gwexm",
+      "fdvUsd": 13194.6030242427,
+      "liquidityUsd": 6424.598528984382,
+      "volume24hUsd": 49.5442228205,
+      "priceChange24h": 0.943,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_CFMAM8tcWz6CuUkaJnnswt4tbPzbgZBKY9GfWKXiDVjK",
+          "address": "CFMAM8tcWz6CuUkaJnnswt4tbPzbgZBKY9GfWKXiDVjK",
+          "name": "PAFT / SOL",
+          "reserveUsd": 11430.1981,
+          "volume24hUsd": 47.5230525383,
+          "tokenBalance": 404800683.445188,
+          "tokenSide": "base",
+          "priceChange24h": 0.943
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "BABANGA4JE7Kkam4nTrALAwAVgsNJUuFJnnkF7S16BZp",
+      "mint": "BABANGA4JE7Kkam4nTrALAwAVgsNJUuFJnnkF7S16BZp",
+      "symbol": "BABA",
+      "name": "Alibaba Group Holding - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.02176,
+      "priceUsd": 87.2081545516,
+      "valueUsd": 1.8976494430428161,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102178270/large/BABA.png?1789233052",
+      "marketCapUsd": 200105.729107185,
+      "fdvUsd": 200105.729107185,
+      "liquidityUsd": 130067.55825197979,
+      "volume24hUsd": 56805.8773856949,
+      "priceChange24h": -0.453,
+      "coingeckoCoinId": "alibaba-group-holding-backpack-securities",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_6EVgUURuvprazVdpd717E9uqruHcqRPbhRKDm5Czdidu",
+          "address": "6EVgUURuvprazVdpd717E9uqruHcqRPbhRKDm5Czdidu",
+          "name": "BABA / USDC",
+          "reserveUsd": 100924.6173,
+          "volume24hUsd": 28951.2239523223,
+          "tokenBalance": 539.979572,
+          "tokenSide": "base",
+          "priceChange24h": -0.453
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "GRNDYDpqwpCm6jVxpbh4xT5AM4r3p391qYsKTHqgaET2",
+      "mint": "GRNDYDpqwpCm6jVxpbh4xT5AM4r3p391qYsKTHqgaET2",
+      "symbol": "GRND",
+      "name": "Grindr - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.11884,
+      "priceUsd": 15.677944026,
+      "valueUsd": 1.86316686804984,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102178395/large/GRND.png?1789474283",
+      "marketCapUsd": 130744.985038539,
+      "fdvUsd": 130744.985038539,
+      "liquidityUsd": 78441.42644252785,
+      "volume24hUsd": 4868.916572888,
+      "priceChange24h": 1.599,
+      "coingeckoCoinId": "grindr-backpack-securities",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_4biQrAVeb65DeoANENdcqvRDMp8QZ8qhHoazLj4t6Uxb",
+          "address": "4biQrAVeb65DeoANENdcqvRDMp8QZ8qhHoazLj4t6Uxb",
+          "name": "GRND / USDC",
+          "reserveUsd": 18757.7942,
+          "volume24hUsd": 4753.3486685642,
+          "tokenBalance": 334.950369,
+          "tokenSide": "base",
+          "priceChange24h": 1.599
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "9BEcn9aPEmhSPbPQeFGjidRiEKki46fVQDyPpSQXPA2D",
+      "mint": "9BEcn9aPEmhSPbPQeFGjidRiEKki46fVQDyPpSQXPA2D",
+      "symbol": "jlUSDC",
+      "name": "jupiter lend USDC",
+      "decimals": 6,
+      "amount": 1.735006,
+      "priceUsd": 1.073251994,
+      "valueUsd": 1.8620986491019642,
+      "imageUrl": "https://assets.geckoterminal.com/8wds3bryd8u1oqbhdo89pqaa2wcw",
+      "fdvUsd": 449703240.76601,
+      "liquidityUsd": 90391.76158518317,
+      "volume24hUsd": 9.11877720527849,
+      "priceChange24h": -0.278,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_EZafu8hT4X4STnVKJKmQKy98q2X8tz3JBzBzbP5xyK1D",
+          "address": "EZafu8hT4X4STnVKJKmQKy98q2X8tz3JBzBzbP5xyK1D",
+          "name": "jlUSDC / USDC",
+          "reserveUsd": 188.5609,
+          "volume24hUsd": 5.9020545877,
+          "tokenBalance": 64.982509,
+          "tokenSide": "base",
+          "priceChange24h": -0.278
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "43zUUxxZXsUdV1W4hjgaX7LnQ7n2D8jDwzYx9kyNwApi",
+      "mint": "43zUUxxZXsUdV1W4hjgaX7LnQ7n2D8jDwzYx9kyNwApi",
+      "symbol": "GRINCH",
+      "name": "Merry Grinchmas",
+      "decimals": 6,
+      "amount": 72500,
+      "priceUsd": 0.00002166750635,
+      "valueUsd": 1.5708942103749999,
+      "imageUrl": "https://assets.geckoterminal.com/qcbavh557dlzp7pfwbusq6qzck31",
+      "fdvUsd": 21585.3445594828,
+      "liquidityUsd": 10275.592924954635,
+      "volume24hUsd": 105.1873032868,
+      "priceChange24h": -4.945,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_6XUZ4UtDqHYZaiHz7CqkugtoyoVHc6EGL8yEHADmMC6k",
+          "address": "6XUZ4UtDqHYZaiHz7CqkugtoyoVHc6EGL8yEHADmMC6k",
+          "name": "GRINCH / SOL",
+          "reserveUsd": 20726.8923,
+          "volume24hUsd": 105.1873032868,
+          "tokenBalance": 474166418.872591,
+          "tokenSide": "base",
+          "priceChange24h": -4.945
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+      "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+      "symbol": "JitoSOL",
+      "name": "Jito Staked SOL",
+      "decimals": 9,
+      "amount": 0.01787322,
+      "priceUsd": 78.8268512432,
+      "valueUsd": 1.4088896541769869,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/28046/large/JitoSOL_Token_Logo_Green.png?1779807693",
+      "marketCapUsd": 601179967.326168,
+      "fdvUsd": 601179100.83741,
+      "liquidityUsd": 4764884.692313911,
+      "volume24hUsd": 3386400.13699917,
+      "priceChange24h": -3.861,
+      "coingeckoCoinId": "jito-staked-sol",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+          "address": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+          "name": "JitoSOL / SOL",
+          "reserveUsd": 2915991.777,
+          "volume24hUsd": 1539170.90164202,
+          "tokenBalance": 9862.953884609,
+          "tokenSide": "base",
+          "priceChange24h": -3.861
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg",
+      "mint": "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg",
+      "symbol": "HOODx",
+      "name": "Robinhood xStock",
+      "decimals": 8,
+      "amount": 0.01935419,
+      "priceUsd": 72.0837784786,
+      "valueUsd": 1.3951231445927352,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/55613/large/Ticker_HOOD__Company_Name_Robinhood__size_200x200_2x.png?1746858880",
+      "marketCapUsd": 8213474.3306183,
+      "fdvUsd": 43061960.91746,
+      "liquidityUsd": 851654.4735763333,
+      "volume24hUsd": 516008.9541958,
+      "priceChange24h": 2.633,
+      "coingeckoCoinId": "robinhood-xstock",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_DXWbip5LducMAbDSSpLYz9Xik3253EPeAYQufQtx7LXs",
+          "address": "DXWbip5LducMAbDSSpLYz9Xik3253EPeAYQufQtx7LXs",
+          "name": "HOODx / USDC",
+          "reserveUsd": 909997.5179,
+          "volume24hUsd": 223653.793255438,
+          "tokenBalance": 10198.69465494,
+          "tokenSide": "base",
+          "priceChange24h": 2.633
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "DNUTsCvKbKwu2RM72cUuW3TD9YpzArzACcqYQssjPLSk",
+      "mint": "DNUTsCvKbKwu2RM72cUuW3TD9YpzArzACcqYQssjPLSk",
+      "symbol": "DNUT",
+      "name": "Krispy Kreme, Inc. Common Stock - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.474557,
+      "priceUsd": 2.9343732906,
+      "valueUsd": 1.3925273856672642,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102178396/large/DNUT.png?1789474290",
+      "marketCapUsd": 63697.0142759505,
+      "fdvUsd": 63697.0142759505,
+      "liquidityUsd": 28561.02552702284,
+      "volume24hUsd": 214.2572341174,
+      "priceChange24h": -2.135,
+      "coingeckoCoinId": "krispy-kreme-inc-common-stock-backpack-securities",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_7SDxyyrK7xjZHF3ybVVUwWTFxYrC7AekyMDZ2UCx7t8o",
+          "address": "7SDxyyrK7xjZHF3ybVVUwWTFxYrC7AekyMDZ2UCx7t8o",
+          "name": "DNUT / USDC",
+          "reserveUsd": 31452.2365,
+          "volume24hUsd": 186.0623797352,
+          "tokenBalance": 9874.960139,
+          "tokenSide": "base",
+          "priceChange24h": -2.135
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "ondohH8Vssxiqcy5u6Efi4AYN17KZrzQtv2a91dnrgW",
+      "mint": "ondohH8Vssxiqcy5u6Efi4AYN17KZrzQtv2a91dnrgW",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "decimals": 8,
+      "amount": 5.76289087,
+      "priceUsd": 0.2287887199,
+      "valueUsd": 1.3184844250706973,
+      "imageUrl": "https://assets.geckoterminal.com/f1x5lt80tsvn2f6vdqtrcfrh9gkx",
+      "fdvUsd": 191791.156560622,
+      "liquidityUsd": 85504.05402842547,
+      "volume24hUsd": 13831.1117640682,
+      "priceChange24h": -3.187,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_DscQujJtYFBzJ15WitCrQPcJ3ezSqY7GiqHgWtt5Yt9",
+          "address": "DscQujJtYFBzJ15WitCrQPcJ3ezSqY7GiqHgWtt5Yt9",
+          "name": "ONDO / USDC",
+          "reserveUsd": 42930.4506,
+          "volume24hUsd": 10897.5504948788,
+          "tokenBalance": 134002.1012035,
+          "tokenSide": "base",
+          "priceChange24h": -3.187
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "4SGYyuhPszHHrKJYPk9PPwD3NVEdvmcFjjKLx4MHbZxU",
+      "mint": "4SGYyuhPszHHrKJYPk9PPwD3NVEdvmcFjjKLx4MHbZxU",
+      "symbol": "VIRTUAL",
+      "name": "Virtual Token",
+      "decimals": 9,
+      "amount": 1.073841,
+      "priceUsd": 1.1965807465916,
+      "valueUsd": 1.2849374655006705,
+      "imageUrl": "https://assets.geckoterminal.com/v1xwovbqv6ls4bci6qc7mezfjdkm",
+      "liquidityUsd": 23.880594415331608,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "9okxCGsu3qU4Jtqw5mFBThXQjK43Epi13ro7eCNpump",
+      "mint": "9okxCGsu3qU4Jtqw5mFBThXQjK43Epi13ro7eCNpump",
+      "symbol": "GTUSB",
+      "name": "GTUSB",
+      "decimals": 6,
+      "amount": 5000,
+      "priceUsd": 0.0002542986925,
+      "valueUsd": 1.2714934625,
+      "imageUrl": "https://assets.geckoterminal.com/2khja4w6ndew5o7fffvma6y09263",
+      "fdvUsd": 244991.152748751,
+      "liquidityUsd": 16500.502346458114,
+      "volume24hUsd": 39.4278884606,
+      "priceChange24h": -3.676,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_5DX2UBhwXECHFrS4bbAZXWYz3LXcoHZLvcEZ5JWHUUnU",
+          "address": "5DX2UBhwXECHFrS4bbAZXWYz3LXcoHZLvcEZ5JWHUUnU",
+          "name": "GTUSB / SOL",
+          "reserveUsd": 32215.0885,
+          "volume24hUsd": 39.4278884606,
+          "tokenBalance": 64884030.127798,
+          "tokenSide": "base",
+          "priceChange24h": -3.676
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "7GWNywR8Pp3Li9guL4HdpZyUjGzJvZHrHxHF574WKzBR",
+      "mint": "7GWNywR8Pp3Li9guL4HdpZyUjGzJvZHrHxHF574WKzBR",
+      "symbol": "BGOLD",
+      "name": "BLACKGOLD",
+      "decimals": 9,
+      "amount": 0.0065,
+      "priceUsd": 187.243579004589,
+      "valueUsd": 1.2170832635298285,
+      "imageUrl": "https://assets.geckoterminal.com/4t7w2lbquf3itmg0nemmr1y4z6nn",
+      "liquidityUsd": 1.5040668118439464,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "WwRjaN8gwQLnVvexdH21vR1gh92sFkRbP2eAzjSQfuT",
+      "mint": "WwRjaN8gwQLnVvexdH21vR1gh92sFkRbP2eAzjSQfuT",
+      "symbol": "WLFI",
+      "name": "WLFI",
+      "decimals": 6,
+      "amount": 21.570642,
+      "priceUsd": 0.05550654297,
+      "valueUsd": 1.1973117670634867,
+      "imageUrl": "https://assets.geckoterminal.com/tjbe8ldrpcjrexxvkyxhb0s4vg3c",
+      "fdvUsd": 55506542.9690147,
+      "liquidityUsd": 14.391642035066544,
+      "volume24hUsd": 0,
+      "priceChange24h": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_36xao4q1yuftAK9j4BF4hjocGYzQAxHDbH52UDqtQXrf",
+          "address": "36xao4q1yuftAK9j4BF4hjocGYzQAxHDbH52UDqtQXrf",
+          "name": "WLFI / USDC",
+          "reserveUsd": 58079864.6717,
+          "volume24hUsd": 0,
+          "tokenBalance": 997360054.087244,
+          "tokenSide": "base",
+          "priceChange24h": 0
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "TSM2Hiuf7Z9REcwZFQvsBEekBYCYziWBABfFnj6V6gQ",
+      "mint": "TSM2Hiuf7Z9REcwZFQvsBEekBYCYziWBABfFnj6V6gQ",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Company - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.003232,
+      "priceUsd": 337.6141410235,
+      "valueUsd": 1.091168903787952,
+      "fdvUsd": 67475.0362221204,
+      "liquidityUsd": 34697.987237938265,
+      "volume24hUsd": 7112.7184859867,
+      "priceChange24h": -2.091,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_G58weZ4Z6gWUbePy4c9XcgMNcwSEyXb2Z99jfEQunAXB",
+          "address": "G58weZ4Z6gWUbePy4c9XcgMNcwSEyXb2Z99jfEQunAXB",
+          "name": "TSM / USDC",
+          "reserveUsd": 57587.4323,
+          "volume24hUsd": 6603.4467861872,
+          "tokenBalance": 79.491459,
+          "tokenSide": "base",
+          "priceChange24h": -2.091
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "FqvtZ2UFR9we82Ni4LeacC1zyTiQ77usDo31DUokpump",
+      "mint": "FqvtZ2UFR9we82Ni4LeacC1zyTiQ77usDo31DUokpump",
+      "symbol": "$slop",
+      "name": "slop",
+      "decimals": 6,
+      "amount": 41880.150379,
+      "priceUsd": 0.00002578703453,
+      "valueUsd": 1.0799648839448655,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/50956/large/slop.jpg?1729587887",
+      "marketCapUsd": 25775.6163325034,
+      "fdvUsd": 25775.5713386861,
+      "liquidityUsd": 24920.975985444806,
+      "volume24hUsd": 0,
+      "priceChange24h": 0,
+      "coingeckoCoinId": "slop",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_6QVQKPE5JeWTwsSumYJkJHPHoukW23D8XeRLzk7oAnqg",
+          "address": "6QVQKPE5JeWTwsSumYJkJHPHoukW23D8XeRLzk7oAnqg",
+          "name": "$slop / SOL",
+          "reserveUsd": 31323.8033,
+          "volume24hUsd": 1.2345439632,
+          "tokenBalance": 588940504.749009,
+          "tokenSide": "base",
+          "priceChange24h": 0
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+      "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+      "symbol": "HYPE",
+      "name": "HYPE",
+      "decimals": 9,
+      "amount": 0.017006163,
+      "priceUsd": 63.1916263205,
+      "valueUsd": 1.0746470974415132,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/68481/large/hype.png?1755878697",
+      "marketCapUsd": 53492453.5416836,
+      "fdvUsd": 42328657.9650513,
+      "liquidityUsd": 2822654.1461202106,
+      "volume24hUsd": 10271573.7180611,
+      "priceChange24h": -1.836,
+      "coingeckoCoinId": "wormhole-bridged-hype",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_31KrYUDzgEQhEgr1JSNVfHAknWACcF97CtUaU8enKQsy",
+          "address": "31KrYUDzgEQhEgr1JSNVfHAknWACcF97CtUaU8enKQsy",
+          "name": "HYPE / SOL",
+          "reserveUsd": 2140698.0825,
+          "volume24hUsd": 1765561.49362568,
+          "tokenBalance": 3701.430060077,
+          "tokenSide": "base",
+          "priceChange24h": -1.836
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "8ru8EnAh6g8S2rQWji5xtvbGzh7p8v66hrtkAa85Cvxz",
+      "mint": "8ru8EnAh6g8S2rQWji5xtvbGzh7p8v66hrtkAa85Cvxz",
+      "symbol": "USDC",
+      "name": "USDC Token",
+      "decimals": 6,
+      "amount": 1,
+      "priceUsd": 1.0082183765,
+      "valueUsd": 1.0082183765,
+      "imageUrl": "https://assets.geckoterminal.com/u9kp0pnmugu7ghr9acyp38reow25",
+      "fdvUsd": 1008217903.94567,
+      "liquidityUsd": 28.46371061374808,
+      "volume24hUsd": 5.0817288684,
+      "priceChange24h": 0.138,
+      "assetClass": "stablecoin",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_3WHPRQR6WwitzqSC5z41txADoFFxA2atEoTpqvnAtDyY",
+          "address": "3WHPRQR6WwitzqSC5z41txADoFFxA2atEoTpqvnAtDyY",
+          "name": "USDC / USDC",
+          "reserveUsd": 777429883.4548,
+          "volume24hUsd": 1.8964313589,
+          "tokenBalance": 784342158.644648,
+          "tokenSide": "base",
+          "priceChange24h": 0.138
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "BoTx8y9ynfdxf5ZjWtCoBVkff52qKA82ysaLU8ZM6d8T",
+      "mint": "BoTx8y9ynfdxf5ZjWtCoBVkff52qKA82ysaLU8ZM6d8T",
+      "symbol": "BOT",
+      "name": "RoboStrategy - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.050632,
+      "priceUsd": 19.3647359755,
+      "valueUsd": 0.980475311911516,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102174238/large/rwY4c-Zc_400x400.jpg?1782650086",
+      "marketCapUsd": 794690.451943164,
+      "fdvUsd": 794690.451943164,
+      "liquidityUsd": 133476.7265505883,
+      "volume24hUsd": 60074.328165348,
+      "priceChange24h": -1.096,
+      "coingeckoCoinId": "robostrategy-backpack-securities",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_cPK91ascbHz3pXHVqLbhBbbQs3ztMvu1681w5EfoGyP",
+          "address": "cPK91ascbHz3pXHVqLbhBbbQs3ztMvu1681w5EfoGyP",
+          "name": "BOT / USDC",
+          "reserveUsd": 64872.7571,
+          "volume24hUsd": 46903.7802621049,
+          "tokenBalance": 3004.915963,
+          "tokenSide": "base",
+          "priceChange24h": -1.096
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "Ef8fGGTKKuYVWLTMTSnBpWtu4qWpRJuEuNyuFfFHbonk",
+      "mint": "Ef8fGGTKKuYVWLTMTSnBpWtu4qWpRJuEuNyuFfFHbonk",
+      "symbol": "Bonky",
+      "name": "First Dog Token on BONKFUN",
+      "decimals": 6,
+      "amount": 300000,
+      "priceUsd": 0.000003208670732,
+      "valueUsd": 0.9626012196,
+      "fdvUsd": 3208.0576578569,
+      "liquidityUsd": 2687.0666924307347,
+      "volume24hUsd": 0,
+      "priceChange24h": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_6DwGarTKWcysskxDT1Hr5ShwxdWoLPFDX53WadrZjs5d",
+          "address": "6DwGarTKWcysskxDT1Hr5ShwxdWoLPFDX53WadrZjs5d",
+          "name": "Bonky / SOL",
+          "reserveUsd": 5394.2942,
+          "volume24hUsd": 0,
+          "tokenBalance": 813547258.948962,
+          "tokenSide": "base",
+          "priceChange24h": 0
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "3LcoFGCfuZ2D2wrMZnLDvzbBLV28C2sSU7Z39HbgZ6x9",
+      "mint": "3LcoFGCfuZ2D2wrMZnLDvzbBLV28C2sSU7Z39HbgZ6x9",
+      "symbol": "ETC",
+      "name": "ETCOIN",
+      "decimals": 9,
+      "amount": 0.11,
+      "priceUsd": 7.95019228038658,
+      "valueUsd": 0.8745211508425238,
+      "imageUrl": "https://assets.geckoterminal.com/5ddwv8pnxcd545emcnc21xcpbrtd",
+      "liquidityUsd": 239.59121399069636,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "EUs1pVF8kbUBCdau9mzW2sopVscDRTz1YhRQbeKGpump",
+      "mint": "EUs1pVF8kbUBCdau9mzW2sopVscDRTz1YhRQbeKGpump",
+      "symbol": "1776",
+      "name": "1776",
+      "decimals": 6,
+      "amount": 500000,
+      "priceUsd": 0.00000156426174617519,
+      "valueUsd": 0.782130873087595,
+      "imageUrl": "https://assets.geckoterminal.com/egwctccly1qfxrvavl8diabx32th",
+      "liquidityUsd": 1404.4310846171807,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo",
+      "mint": "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo",
+      "symbol": "AVGOx",
+      "name": "Broadcom xStock",
+      "decimals": 8,
+      "amount": 0.00236113,
+      "priceUsd": 328.5624282188,
+      "valueUsd": 0.7757786061402552,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/55592/large/Ticker_AVGO__Company_Name_Broadcom_Inc.__size_200x200_2x.png?1746809042",
+      "marketCapUsd": 5648365.24419753,
+      "fdvUsd": 14975903.5050546,
+      "liquidityUsd": 246898.53859649337,
+      "volume24hUsd": 169553.569497764,
+      "priceChange24h": 4.82,
+      "coingeckoCoinId": "broadcom-xstock",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_EkpbWmPzrzFsv2xkJRdvWs61aRuDBVdrJK7WQmctBFnB",
+          "address": "EkpbWmPzrzFsv2xkJRdvWs61aRuDBVdrJK7WQmctBFnB",
+          "name": "AVGOx / USDC",
+          "reserveUsd": 285644.4695,
+          "volume24hUsd": 105552.442821212,
+          "tokenBalance": 623.73866089,
+          "tokenSide": "base",
+          "priceChange24h": 4.82
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "GSxS9REWJ2DnThHTzuX9xFAgt8j6RSSn6BRWwtJqYhNB",
+      "mint": "GSxS9REWJ2DnThHTzuX9xFAgt8j6RSSn6BRWwtJqYhNB",
+      "symbol": "fmc",
+      "name": "fmc coin",
+      "decimals": 8,
+      "amount": 19.99,
+      "priceUsd": 0.03741708221,
+      "valueUsd": 0.7479674733778999,
+      "imageUrl": "https://assets.geckoterminal.com/ozzrp46mnmcpd1x732f5818x46rk",
+      "fdvUsd": 748339840.548976,
+      "liquidityUsd": 3577.047877716658,
+      "volume24hUsd": 0,
+      "priceChange24h": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_FG9jwJEDfxZCyNM8G4GtAzbyjHNVXyPVVKwL1efRh6cT",
+          "address": "FG9jwJEDfxZCyNM8G4GtAzbyjHNVXyPVVKwL1efRh6cT",
+          "name": "fmc / SOL",
+          "reserveUsd": 6104.2988,
+          "volume24hUsd": 0,
+          "tokenBalance": 75519.13875921,
+          "tokenSide": "base",
+          "priceChange24h": 0
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "symbol": "WETH",
+      "name": "Wrapped Ether (Wormhole)",
+      "decimals": 8,
+      "amount": 0.00048942,
+      "priceUsd": 1464.6865848665,
+      "valueUsd": 0.7168469083653624,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/22990/large/ETH_wh_small.png?1696522286",
+      "marketCapUsd": 0,
+      "fdvUsd": 72410796.7502043,
+      "liquidityUsd": 2184043.041398788,
+      "volume24hUsd": 13936733.1870662,
+      "priceChange24h": -0.907,
+      "coingeckoCoinId": "ethereum-wormhole",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+          "address": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+          "name": "WETH / SOL",
+          "reserveUsd": 3620963.8875,
+          "volume24hUsd": 11896924.9879757,
+          "tokenBalance": 622.17309856,
+          "tokenSide": "base",
+          "priceChange24h": -0.907
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "54isb3G3a1LdHHS8G3CiHpZkMEpdLUZHaPuY6KbBpump",
+      "mint": "54isb3G3a1LdHHS8G3CiHpZkMEpdLUZHaPuY6KbBpump",
+      "symbol": "$AURAF",
+      "name": "AURAFARM",
+      "decimals": 6,
+      "amount": 249770.69,
+      "priceUsd": 0.00000283259205926888,
+      "valueUsd": 0.707498473132109,
+      "imageUrl": "https://assets.geckoterminal.com/tr4l58anln26azxv1rc33ac44vlt",
+      "liquidityUsd": 2234.1630411746737,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "5g66gkqikjKHRBz4ebUWXN99KRwyWbvHSj3caWvfpump",
+      "mint": "5g66gkqikjKHRBz4ebUWXN99KRwyWbvHSj3caWvfpump",
+      "symbol": "BB",
+      "name": "Backpeck",
+      "decimals": 6,
+      "amount": 350504.848582,
+      "priceUsd": 0.00000196110045862687,
+      "valueUsd": 0.6873752193051018,
+      "imageUrl": "https://assets.geckoterminal.com/2a1nwa30zj8pl0ago6cupn06k530",
+      "liquidityUsd": 1417.7336968664415,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
+      "mint": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
+      "symbol": "neet",
+      "name": "NotInEmploymentEducationTraining",
+      "decimals": 6,
+      "amount": 32.790538,
+      "priceUsd": 0.02031337583,
+      "valueUsd": 0.6660865220618966,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/55411/large/neet.jpg?1745850587",
+      "marketCapUsd": 20308206.0188311,
+      "fdvUsd": 20308206.0188311,
+      "liquidityUsd": 1059187.55600536,
+      "volume24hUsd": 245031.251276586,
+      "priceChange24h": -1.35,
+      "coingeckoCoinId": "neet",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy",
+          "address": "5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy",
+          "name": "neet / SOL",
+          "reserveUsd": 1141388.1077,
+          "volume24hUsd": 157105.548260847,
+          "tokenBalance": 27943638.926767,
+          "tokenSide": "base",
+          "priceChange24h": -1.35
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "D9oQDSsmqmGMS1NZ2LKfnTkNz2jJTyYRPHzyQkeJiE93",
+      "mint": "D9oQDSsmqmGMS1NZ2LKfnTkNz2jJTyYRPHzyQkeJiE93",
+      "symbol": "SAND",
+      "name": "The Sandbox",
+      "decimals": 9,
+      "amount": 10,
+      "priceUsd": 0.0609159466724572,
+      "valueUsd": 0.609159466724572,
+      "imageUrl": "https://assets.geckoterminal.com/pjzaqaifirxgyp4tyv6pdw09vmll",
+      "liquidityUsd": 4829.470790957808,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "ABgzZc8KFwWS73fscb25rDYGP4yQPaQvVYZQcS979cz4",
+      "mint": "ABgzZc8KFwWS73fscb25rDYGP4yQPaQvVYZQcS979cz4",
+      "symbol": "PHA",
+      "name": "Phala Network",
+      "decimals": 9,
+      "amount": 10.1,
+      "priceUsd": 0.0601063912360045,
+      "valueUsd": 0.6070745514836454,
+      "imageUrl": "https://assets.geckoterminal.com/ukh3v1w6w7fwydmtvzvqj03e1ism",
+      "liquidityUsd": 163.17320502078223,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "9CLoWrPP7wsnYbc9TFtXMnQGaAR9PHF2DnwpHMze2p8K",
+      "mint": "9CLoWrPP7wsnYbc9TFtXMnQGaAR9PHF2DnwpHMze2p8K",
+      "symbol": "SGHT",
+      "name": "Straight Token",
+      "decimals": 8,
+      "amount": 10,
+      "priceUsd": 0.0581027285570308,
+      "valueUsd": 0.581027285570308,
+      "imageUrl": "https://assets.geckoterminal.com/hwbf9trriozdcth6zvqg65uadmwp",
+      "liquidityUsd": 28.822778750322886,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "NFTUkR4u7wKxy9QLaX2TGvd9oZSWoMo4jqSJqdMb7Nk",
+      "mint": "NFTUkR4u7wKxy9QLaX2TGvd9oZSWoMo4jqSJqdMb7Nk",
+      "symbol": "BLOCK",
+      "name": "Blockasset",
+      "decimals": 6,
+      "amount": 888,
+      "priceUsd": 0.0006095189796,
+      "valueUsd": 0.5412528538848,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/21332/large/Blockasset_Square.png?1712955829",
+      "marketCapUsd": 190020.919103197,
+      "fdvUsd": 190020.919103197,
+      "liquidityUsd": 191463.12215311555,
+      "volume24hUsd": 132.2975919312,
+      "priceChange24h": -0.754,
+      "coingeckoCoinId": "blockasset",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_9aBoH9iDo9Pq9BWsMPrgNPdLMFZNLX5EkcoX6hJzcQgA",
+          "address": "9aBoH9iDo9Pq9BWsMPrgNPdLMFZNLX5EkcoX6hJzcQgA",
+          "name": "BLOCK / USDC",
+          "reserveUsd": 35908.5722,
+          "volume24hUsd": 107.227450116,
+          "tokenBalance": 29559393.210401,
+          "tokenSide": "base",
+          "priceChange24h": -0.754
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "MRVLSjkR2ceUBukujaD3xCyHP1H3B2SzpsNTZF546jo",
+      "mint": "MRVLSjkR2ceUBukujaD3xCyHP1H3B2SzpsNTZF546jo",
+      "symbol": "MRVL",
+      "name": "Marvell Technology - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.003397,
+      "priceUsd": 149.8725601418,
+      "valueUsd": 0.5091170868016945,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102174864/large/MRVL.png?1785235271",
+      "marketCapUsd": 184534.182119848,
+      "fdvUsd": 184534.182119848,
+      "liquidityUsd": 103244.9737836243,
+      "volume24hUsd": 63737.9934322627,
+      "priceChange24h": 2.534,
+      "coingeckoCoinId": "marvell-technology-backpack-securities",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_1zZFhweiSVLkAUYgMUUtH8KSmq6yozQksLWbFwqJEzZ",
+          "address": "1zZFhweiSVLkAUYgMUUtH8KSmq6yozQksLWbFwqJEzZ",
+          "name": "MRVL / USDC",
+          "reserveUsd": 57901.8854,
+          "volume24hUsd": 55818.5887020129,
+          "tokenBalance": 224.237334,
+          "tokenSide": "base",
+          "priceChange24h": 2.534
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "LULUmT9VMttkfAJE236LXJcYJ2tTP7nunrSWR5G1BdS",
+      "mint": "LULUmT9VMttkfAJE236LXJcYJ2tTP7nunrSWR5G1BdS",
+      "symbol": "LULU",
+      "name": "lululemon athletica inc. - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.005122,
+      "priceUsd": 98.3405393771,
+      "valueUsd": 0.5037002426895062,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102176927/large/LULU.png?1789035585",
+      "marketCapUsd": 86321.2526433017,
+      "fdvUsd": 86321.2526433017,
+      "liquidityUsd": 68721.57054294611,
+      "volume24hUsd": 34288.4882178917,
+      "priceChange24h": 7.624,
+      "coingeckoCoinId": "lululemon-athletica-inc-backpack-securities",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_CSHcjToe7v7Z3fZeReoG2zdRSzSvqGNVufvLBXEtTSX5",
+          "address": "CSHcjToe7v7Z3fZeReoG2zdRSzSvqGNVufvLBXEtTSX5",
+          "name": "LULU / USDC",
+          "reserveUsd": 66115.0023,
+          "volume24hUsd": 34021.9901692391,
+          "tokenBalance": 513.81849,
+          "tokenSide": "base",
+          "priceChange24h": 7.624
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "LUV9GB51PNZNRyzzyYK3rtqFfvDvWtRiXZ34wVq2HrX",
+      "mint": "LUV9GB51PNZNRyzzyYK3rtqFfvDvWtRiXZ34wVq2HrX",
+      "symbol": "LUV",
+      "name": "Southwest Airlines Co. - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.011916,
+      "priceUsd": 42.049963989,
+      "valueUsd": 0.501067370892924,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102178923/large/LUV.png?1790689181",
+      "marketCapUsd": 37449.8241205638,
+      "fdvUsd": 37449.8241205638,
+      "liquidityUsd": 35259.62537924751,
+      "volume24hUsd": 8767.4138043207,
+      "priceChange24h": -4.092,
+      "coingeckoCoinId": "southwest-airlines-co-backpack-securities",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_x6WxvTNpxJcDbgMzTMDnJ52J6CGRzYPuQz9jpwjh8bw",
+          "address": "x6WxvTNpxJcDbgMzTMDnJ52J6CGRzYPuQz9jpwjh8bw",
+          "name": "LUV / USDC",
+          "reserveUsd": 45855.5064,
+          "volume24hUsd": 8720.8663942647,
+          "tokenBalance": 473.445238,
+          "tokenSide": "base",
+          "priceChange24h": -4.092
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "Hw9s2Si2MUXxZasQhNrorqueGKWEwLy8nXzWcvJ7iray",
+      "mint": "Hw9s2Si2MUXxZasQhNrorqueGKWEwLy8nXzWcvJ7iray",
+      "symbol": "HALLOWEEK",
+      "name": "HALLOWEEK",
+      "decimals": 6,
+      "amount": 2027,
+      "priceUsd": 0.0002325577573,
+      "valueUsd": 0.4713945740471,
+      "imageUrl": "https://assets.geckoterminal.com/ruh1if1z30wmmzbkfuiy7mm6m18d",
+      "fdvUsd": 232479.590102969,
+      "liquidityUsd": 16007.205254452654,
+      "volume24hUsd": 1.4326433165,
+      "priceChange24h": -1.822,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_FNEYuiXVVrmD4hHv4aqWB4cXmspRibdgJpVTnDXq9z4d",
+          "address": "FNEYuiXVVrmD4hHv4aqWB4cXmspRibdgJpVTnDXq9z4d",
+          "name": "HALLOWEEK / SOL",
+          "reserveUsd": 31746.365,
+          "volume24hUsd": 1.4326433165,
+          "tokenBalance": 68927389.342539,
+          "tokenSide": "base",
+          "priceChange24h": -1.822
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "FyhMHc7gese1Qwn8tXsk1tVjEVdgqEqQJbPXrH69aw6i",
+      "mint": "FyhMHc7gese1Qwn8tXsk1tVjEVdgqEqQJbPXrH69aw6i",
+      "symbol": "ARK",
+      "name": "ARKive",
+      "decimals": 6,
+      "amount": 319.514857,
+      "priceUsd": 0.001385189698,
+      "valueUsd": 0.4425886882743432,
+      "imageUrl": "https://assets.geckoterminal.com/hkbjjlulzh3ngykhcm8pg54s43g7",
+      "fdvUsd": 64876.153621354,
+      "liquidityUsd": 7172.882332931299,
+      "volume24hUsd": 493.17596669019,
+      "priceChange24h": -0.157,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_69TVdCKACkpt8dBJ9KL8Z5Nd4UjTfTJAdYNFaWKuW164",
+          "address": "69TVdCKACkpt8dBJ9KL8Z5Nd4UjTfTJAdYNFaWKuW164",
+          "name": "ARK / TRAP",
+          "reserveUsd": 6899.1813,
+          "volume24hUsd": 70.4880030322,
+          "tokenBalance": 2531843.302382,
+          "tokenSide": "base",
+          "priceChange24h": -0.157
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "5kHtvhWFNXoYpafMxSBCex4RkDo5ed1wrUVpgfUpkhKP",
+      "mint": "5kHtvhWFNXoYpafMxSBCex4RkDo5ed1wrUVpgfUpkhKP",
+      "symbol": "Winston",
+      "name": "Winston",
+      "decimals": 6,
+      "amount": 7800,
+      "priceUsd": 0.0000542051179424789,
+      "valueUsd": 0.4227999199513354,
+      "liquidityUsd": 28271.362595370876,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "iZv2G4r5o7QEjwVeG4JuW1Gia6b9BmCqzk8HP4tKNf5",
+      "mint": "iZv2G4r5o7QEjwVeG4JuW1Gia6b9BmCqzk8HP4tKNf5",
+      "symbol": "STX",
+      "name": "Stacks",
+      "decimals": 9,
+      "amount": 1.02,
+      "priceUsd": 0.413936095869157,
+      "valueUsd": 0.42221481778654013,
+      "imageUrl": "https://assets.geckoterminal.com/ge6rm8erkxsv6i4kadhdcoknix0q",
+      "liquidityUsd": 37.60630432116303,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "4Cc6XpiZCEVN9kkx99MhqKdh24vv69eug2qkVHDvs1An",
+      "mint": "4Cc6XpiZCEVN9kkx99MhqKdh24vv69eug2qkVHDvs1An",
+      "symbol": "ORBIO",
+      "name": "Orbio.so",
+      "decimals": 9,
+      "amount": 10.1,
+      "priceUsd": 0.0412902633648366,
+      "valueUsd": 0.41703165998484965,
+      "imageUrl": "https://assets.geckoterminal.com/wp020dz6vwwg3ncpsve7w0u81db1",
+      "liquidityUsd": 21.365495517913228,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "AVAQji6dW797xXv42BE7XkV3oFRPTjnEtxGTtfbptwe8",
+      "mint": "AVAQji6dW797xXv42BE7XkV3oFRPTjnEtxGTtfbptwe8",
+      "symbol": "AVAX",
+      "name": "Avalanche",
+      "decimals": 6,
+      "amount": 0.0322,
+      "priceUsd": 12.521070841817,
+      "valueUsd": 0.4031784811065074,
+      "imageUrl": "https://assets.geckoterminal.com/96mb6wlbljvp6u99dlcv80ijft43",
+      "liquidityUsd": 34.61152149176838,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+      "mint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+      "symbol": "USD1",
+      "name": "World Liberty Financial USD",
+      "decimals": 6,
+      "amount": 0.4,
+      "priceUsd": 0.9964182601,
+      "valueUsd": 0.39856730404,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/54977/large/USD1_1000x1000_transparent.png?1749297002",
+      "marketCapUsd": 2099707129.21937,
+      "fdvUsd": 549822482.430229,
+      "liquidityUsd": 23412128.212323263,
+      "volume24hUsd": 2761724.71163937,
+      "priceChange24h": -0.509,
+      "coingeckoCoinId": "usd1-wlfi",
+      "assetClass": "major",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_BCDdHonby65iduz3Ev3c9v5XjNkzyu5e56KRFHpBM4T9",
+          "address": "BCDdHonby65iduz3Ev3c9v5XjNkzyu5e56KRFHpBM4T9",
+          "name": "USD1 / USDC",
+          "reserveUsd": 9931271.5434,
+          "volume24hUsd": 1069272.31725949,
+          "tokenBalance": 8323432.184742,
+          "tokenSide": "base",
+          "priceChange24h": -0.509
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "DPcz93J8vKiEL2W6dSSUuyonSmMxo8Bm8xS47ADCpbBE",
+      "mint": "DPcz93J8vKiEL2W6dSSUuyonSmMxo8Bm8xS47ADCpbBE",
+      "symbol": "DRV",
+      "name": "Derive",
+      "decimals": 9,
+      "amount": 1.01,
+      "priceUsd": 0.393205989016016,
+      "valueUsd": 0.39713804890617616,
+      "imageUrl": "https://assets.geckoterminal.com/7jinn7oe6lmktcve25s39b8m5o10",
+      "liquidityUsd": 180.9282760444752,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "5ikjK8eLLzxAa1zhgXmoMgk43kc9TX9P2NoyRo1qx3E",
+      "mint": "5ikjK8eLLzxAa1zhgXmoMgk43kc9TX9P2NoyRo1qx3E",
+      "symbol": "AR",
+      "name": "Arweave",
+      "decimals": 9,
+      "amount": 0.1,
+      "priceUsd": 3.92971479537679,
+      "valueUsd": 0.392971479537679,
+      "imageUrl": "https://assets.geckoterminal.com/vkpmpf07drow8hd8bin8s91s1b9n",
+      "liquidityUsd": 37.58978334256912,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "7H3WLo6JdAPamsGkR3eastT6dywAzmGWbCcmYhz6XbqD",
+      "mint": "7H3WLo6JdAPamsGkR3eastT6dywAzmGWbCcmYhz6XbqD",
+      "symbol": "CT",
+      "name": "Concrete Token",
+      "decimals": 9,
+      "amount": 1.01,
+      "priceUsd": 0.381008971732327,
+      "valueUsd": 0.3848190614496503,
+      "imageUrl": "https://assets.geckoterminal.com/69kl74dzjpbba5by3ql81jmhtnsn",
+      "liquidityUsd": 446.4217689310476,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "BLKKYfF41c6xRPrtX1rdYbxLE1xxEdZUnxQsB5hcZ8Nf",
+      "mint": "BLKKYfF41c6xRPrtX1rdYbxLE1xxEdZUnxQsB5hcZ8Nf",
+      "symbol": "BLK",
+      "name": "BlackRock - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.000338,
+      "priceUsd": 1126.8807784223,
+      "valueUsd": 0.38088570310673736,
+      "fdvUsd": 114193.054166956,
+      "liquidityUsd": 148356.98096765773,
+      "volume24hUsd": 1991.7171856326,
+      "priceChange24h": -0.827,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_8Vt1G5VnQnvLHFfbKek4bCLSrnC7sUjMXWP6hhNNWbUy",
+          "address": "8Vt1G5VnQnvLHFfbKek4bCLSrnC7sUjMXWP6hhNNWbUy",
+          "name": "BLK / USDC",
+          "reserveUsd": 59168.9322,
+          "volume24hUsd": 1830.4762940814,
+          "tokenBalance": 36.289485,
+          "tokenSide": "base",
+          "priceChange24h": -0.827
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "7TgfC7finEVA1QcCbn1Jb2cz4RiDL4if4ATEGHZupump",
+      "mint": "7TgfC7finEVA1QcCbn1Jb2cz4RiDL4if4ATEGHZupump",
+      "symbol": "LADYBUG",
+      "name": "LADYBUG",
+      "decimals": 6,
+      "amount": 11000,
+      "priceUsd": 0.0000334999856,
+      "valueUsd": 0.36849984160000004,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102172509/large/IMG_4082.jpeg?1773583792",
+      "marketCapUsd": 30130.050404301,
+      "fdvUsd": 33480.0489639135,
+      "liquidityUsd": 22758.36683815877,
+      "volume24hUsd": 22.0635059271,
+      "priceChange24h": -2.698,
+      "coingeckoCoinId": "ladybug",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_HAU6BCrtagVa1MNKN6aK4Lv7HUQg78PXPQDb3zDxXF2b",
+          "address": "HAU6BCrtagVa1MNKN6aK4Lv7HUQg78PXPQDb3zDxXF2b",
+          "name": "LADYBUG / SOL",
+          "reserveUsd": 12668.6183,
+          "volume24hUsd": 13.6413144381,
+          "tokenBalance": 189043702.583429,
+          "tokenSide": "base",
+          "priceChange24h": -2.698
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "DAephZiN7QDSV4ZUd88PNnDfjA15fboNjxyTPz7axqGX",
+      "mint": "DAephZiN7QDSV4ZUd88PNnDfjA15fboNjxyTPz7axqGX",
+      "symbol": "GOKU",
+      "name": "GOKU",
+      "decimals": 9,
+      "amount": 150,
+      "priceUsd": 0.002244896563,
+      "valueUsd": 0.33673448445,
+      "fdvUsd": 235714.139092064,
+      "liquidityUsd": 0.5930430201141301,
+      "volume24hUsd": 121.9512714241,
+      "priceChange24h": 228179.819,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_7JPw7U6yY6VP9sUNFTUytgEuZVVjwgBGPh3DvYo23MsD",
+          "address": "7JPw7U6yY6VP9sUNFTUytgEuZVVjwgBGPh3DvYo23MsD",
+          "name": "GOKU / SOL",
+          "reserveUsd": 0.7406,
+          "volume24hUsd": 121.9512714241,
+          "tokenBalance": 28358.722996795,
+          "tokenSide": "base",
+          "priceChange24h": 228179.819
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "HiMSSzzwkZkrXJ4PGVJRdtfLaANeAztjjcgk5Dxe7Lwx",
+      "mint": "HiMSSzzwkZkrXJ4PGVJRdtfLaANeAztjjcgk5Dxe7Lwx",
+      "symbol": "HIMS",
+      "name": "Hims &amp; Hers Health - Backpack Securities",
+      "decimals": 6,
+      "amount": 0.022901,
+      "priceUsd": 13.9324980673,
+      "valueUsd": 0.3190681382392373,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/102174867/large/HIMS.png?1785235921",
+      "marketCapUsd": 307620.5678265,
+      "fdvUsd": 307620.5678265,
+      "liquidityUsd": 128951.94370028337,
+      "volume24hUsd": 56126.0902829414,
+      "priceChange24h": -1.511,
+      "coingeckoCoinId": "hims-hers-health-backpack-securities",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_4RTiwuZd5E9AysFQXQXLPjzS68NcibhjVPd7Q4NztrpK",
+          "address": "4RTiwuZd5E9AysFQXQXLPjzS68NcibhjVPd7Q4NztrpK",
+          "name": "HIMS / SOL",
+          "reserveUsd": 27545.6486,
+          "volume24hUsd": 44128.3889007585,
+          "tokenBalance": 1385.823,
+          "tokenSide": "base",
+          "priceChange24h": -1.511
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "6st3JnbKAwXYBg3pBVpWDCBxTs881ibtqP2pgRZFEoNH",
+      "mint": "6st3JnbKAwXYBg3pBVpWDCBxTs881ibtqP2pgRZFEoNH",
+      "symbol": "XDC",
+      "name": "XDC Network",
+      "decimals": 6,
+      "amount": 10.2,
+      "priceUsd": 0.0311614775825597,
+      "valueUsd": 0.3178470713421089,
+      "imageUrl": "https://assets.geckoterminal.com/tmoz4tskuv6rc6ssx0zgsc5gfuj5",
+      "liquidityUsd": 281.1955535538907,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "9Ra822BMuxAJdimGW4SK5dL6jjdEJNpgevpfzNpqGuMz",
+      "mint": "9Ra822BMuxAJdimGW4SK5dL6jjdEJNpgevpfzNpqGuMz",
+      "symbol": "twin",
+      "name": "eat off that twin",
+      "decimals": 6,
+      "amount": 9223,
+      "priceUsd": 0.0000341104441748715,
+      "valueUsd": 0.31460062662483984,
+      "liquidityUsd": 20127.335032847175,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "J6WWvcNKKdm8wkoPUWwNuredaXxrPR34F5qJPesWfp3f",
+      "mint": "J6WWvcNKKdm8wkoPUWwNuredaXxrPR34F5qJPesWfp3f",
+      "symbol": "AGT",
+      "name": "Alaya AI",
+      "decimals": 9,
+      "amount": 10.1,
+      "priceUsd": 0.0311239612035585,
+      "valueUsd": 0.31435200815594083,
+      "imageUrl": "https://assets.geckoterminal.com/fc2cbpwmvk9fa2m62q21dlo3boqe",
+      "liquidityUsd": 220.86929051042173,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "4epk3XFebLCky1wSsu9uMoPG1Mwz5WDCFyvofnBfRvaa",
+      "mint": "4epk3XFebLCky1wSsu9uMoPG1Mwz5WDCFyvofnBfRvaa",
+      "symbol": "OJMAN",
+      "name": "ORANGEMAN",
+      "decimals": 9,
+      "amount": 517,
+      "priceUsd": 0.0006037118158,
+      "valueUsd": 0.3121190087686,
+      "imageUrl": "https://assets.geckoterminal.com/97ewbhcvmnl0rsxazq9d6brh4h0v",
+      "fdvUsd": 61578.6052077312,
+      "liquidityUsd": 7095.902816386726,
+      "volume24hUsd": 0.02051696835,
+      "priceChange24h": 0.09,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_GTP4GiZ44ncMcxn2vHPenfTVMbZ6bqiiC4XvP9wvoSzQ",
+          "address": "GTP4GiZ44ncMcxn2vHPenfTVMbZ6bqiiC4XvP9wvoSzQ",
+          "name": "OJMAN / SOL",
+          "reserveUsd": 14172.5951,
+          "volume24hUsd": 0.02051696835,
+          "tokenBalance": 11754540.2870962,
+          "tokenSide": "base",
+          "priceChange24h": 0.09
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "GF2jRquTdfr5T6C5M2YdDyXPypE1MhmWcmmHqmTzejpk",
+      "mint": "GF2jRquTdfr5T6C5M2YdDyXPypE1MhmWcmmHqmTzejpk",
+      "symbol": "SPCX",
+      "name": "SPACEX IPO",
+      "decimals": 9,
+      "amount": 351,
+      "priceUsd": 0.000885635069435887,
+      "valueUsd": 0.31085790937199637,
+      "imageUrl": "https://assets.geckoterminal.com/8h1b406iyaso96pyw0oxnwodch37",
+      "liquidityUsd": 0.4446101006404541,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+      "mint": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+      "symbol": "BRK.Bx",
+      "name": "Berkshire Hathaway xStock",
+      "decimals": 8,
+      "amount": 0.00054366,
+      "priceUsd": 568.9813691502,
+      "valueUsd": 0.3093324111521977,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/55599/large/Ticker_BRK.B__Company_Name_berkshire-hathaway__size_200x200_2x.png?1746857982",
+      "marketCapUsd": 2243204.57317003,
+      "fdvUsd": 18341188.3301634,
+      "liquidityUsd": 149766.6393351972,
+      "volume24hUsd": 173947.716624461,
+      "priceChange24h": -1.367,
+      "coingeckoCoinId": "berkshire-hathaway-xstock",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_411qosogNzsx5UoRMwSgfXZV8actjDbC29M8SpJjXZzw",
+          "address": "411qosogNzsx5UoRMwSgfXZV8actjDbC29M8SpJjXZzw",
+          "name": "BRK.Bx / USDC",
+          "reserveUsd": 23778.8165,
+          "volume24hUsd": 100790.384857545,
+          "tokenBalance": 30.43274276,
+          "tokenSide": "base",
+          "priceChange24h": -1.367
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2",
+      "mint": "XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2",
+      "symbol": "MCDx",
+      "name": "McDonald's xStock",
+      "decimals": 8,
+      "amount": 0.00101624,
+      "priceUsd": 286.8969441634,
+      "valueUsd": 0.29155615053661366,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/55625/large/Ticker_MCD__Company_Name_McDonalds__size_200x200_2x.png?1746862066",
+      "marketCapUsd": 1879292.24642051,
+      "fdvUsd": 15675115.8982697,
+      "liquidityUsd": 451547.8343772999,
+      "volume24hUsd": 233507.625363279,
+      "priceChange24h": -1.465,
+      "coingeckoCoinId": "mcdonald-s-xstock",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_6C1qAWcBV6NARdhCwf39tnhVavNF2k4S7wDXGyixMjku",
+          "address": "6C1qAWcBV6NARdhCwf39tnhVavNF2k4S7wDXGyixMjku",
+          "name": "MCDx / USDC",
+          "reserveUsd": 66892.6593,
+          "volume24hUsd": 150330.506571197,
+          "tokenBalance": 112.99965796,
+          "tokenSide": "base",
+          "priceChange24h": -1.465
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "7eh8rQ22XecAEmUt8u8DrFDGj8emouoLtK26qk8D54zr",
+      "mint": "7eh8rQ22XecAEmUt8u8DrFDGj8emouoLtK26qk8D54zr",
+      "symbol": "AXIS",
+      "name": "Axis Robotics",
+      "decimals": 9,
+      "amount": 1.11,
+      "priceUsd": 0.260166322183521,
+      "valueUsd": 0.28878461762370833,
+      "imageUrl": "https://assets.geckoterminal.com/iekb85taax3avfooxx33ed30nn93",
+      "liquidityUsd": 111.4132312744278,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "CGLEPfrdrRyNFBu17XPR1ewUDkK9Jrwu5xytXAbcon1Z",
+      "mint": "CGLEPfrdrRyNFBu17XPR1ewUDkK9Jrwu5xytXAbcon1Z",
+      "symbol": "UMF",
+      "name": "USA MEME FUND",
+      "decimals": 9,
+      "amount": 145,
+      "priceUsd": 0.00191736998557357,
+      "valueUsd": 0.27801864790816766,
+      "liquidityUsd": 876.8376052246886,
+      "volume24hUsd": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "GVPeZvZHMs3L3qunYjehqPhBLG2rjXE3MLdUc7P2TR6t",
+      "mint": "GVPeZvZHMs3L3qunYjehqPhBLG2rjXE3MLdUc7P2TR6t",
+      "symbol": "KIT",
+      "name": "KIT",
+      "decimals": 6,
+      "amount": 9449,
+      "priceUsd": 0.00002822820861,
+      "valueUsd": 0.26672834315589,
+      "fdvUsd": 19230.8616998802,
+      "liquidityUsd": 19616.135376493618,
+      "volume24hUsd": 0,
+      "priceChange24h": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_EWjYjNa2byfZ8zrfZyDYgpqyWM4z8TLujKVquMFFyv3T",
+          "address": "EWjYjNa2byfZ8zrfZyDYgpqyWM4z8TLujKVquMFFyv3T",
+          "name": "KIT / SOL",
+          "reserveUsd": 40416.7022,
+          "volume24hUsd": 0,
+          "tokenBalance": 678933758.828545,
+          "tokenSide": "base",
+          "priceChange24h": 0
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "RAHUXr2dBY7Qu6cURrmc73xqoWMGQR1BzB3LVSDQLQc",
+      "mint": "RAHUXr2dBY7Qu6cURrmc73xqoWMGQR1BzB3LVSDQLQc",
+      "symbol": "BUFFETT",
+      "name": "BUFFETT COIN",
+      "decimals": 6,
+      "amount": 7686,
+      "priceUsd": 2.723501837e-7,
+      "valueUsd": 0.0020932835119182,
+      "fdvUsd": 272.3484562607,
+      "liquidityUsd": 11128.444908388155,
+      "volume24hUsd": 0,
+      "priceChange24h": 0,
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_97frvYmBzYjGRPbhJxqXSY2EbLRJpZ19R1MW44Xmwp4J",
+          "address": "97frvYmBzYjGRPbhJxqXSY2EbLRJpZ19R1MW44Xmwp4J",
+          "name": "BUFFETT / SOL",
+          "reserveUsd": 5.0687,
+          "volume24hUsd": 0,
+          "tokenBalance": 67305.771024,
+          "tokenSide": "base",
+          "priceChange24h": 0
+        }
+      ],
+      "tokenAccountCount": 1
+    }
+  ],
+  "assetRisks": [
+    {
+      "assetId": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "score": 24,
+      "exitImpactPct": 98.98273332166933,
+      "poolExitImpactPct": 98.98273332166933,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 150.6106689010221,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "estimated exit impact is 99.0%",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+      "score": 4,
+      "exitImpactPct": 0.0001896550943718067,
+      "poolExitImpactPct": 8.316832539629852,
+      "exitImpactSource": "jupiter",
+      "liquidityCoverage": 22.86832162668802,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "score": 24,
+      "exitImpactPct": 36.86010790269923,
+      "poolExitImpactPct": 36.86010790269923,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 176.38766017872985,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "estimated exit impact is 36.9%",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "So11111111111111111111111111111111111111112",
+      "score": 4,
+      "exitImpactPct": 0.000606385936865519,
+      "poolExitImpactPct": 61.39705443160663,
+      "exitImpactSource": "jupiter",
+      "liquidityCoverage": 56041.80949239891,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+      "score": 4,
+      "exitImpactPct": 0.00028033586271037915,
+      "poolExitImpactPct": 1.9980368700768643,
+      "exitImpactSource": "jupiter",
+      "liquidityCoverage": 93.73902861918985,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB",
+      "score": 17,
+      "exitImpactPct": 1,
+      "poolExitImpactPct": 2.1564181050381586,
+      "exitImpactSource": "jupiter",
+      "liquidityCoverage": 45.37109293557437,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "24h traded volume is low relative to the position",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+      "score": 28,
+      "exitImpactPct": 0.00001749312118943699,
+      "poolExitImpactPct": 29.6685904940571,
+      "exitImpactSource": "jupiter",
+      "liquidityCoverage": 2.852261363558769,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "position size is material relative to pool liquidity",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "9Vv199SR7VKVqbJmM5LoT26ZtC9bzrmqqxE3b4dfrubX",
+      "score": 22,
+      "exitImpactPct": 0.16233632345568605,
+      "exitImpactSource": "jupiter",
+      "liquidityCoverage": 3.616274146708357,
+      "reasons": [
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "EcLbZ6Zc3pJKpzsnpfXL7vnTFAybWR5BTQTCFdh7Uyn3",
+      "score": 34,
+      "exitImpactPct": 0.006039903807680633,
+      "poolExitImpactPct": 0.006039903807680633,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 3.9526536517981823,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "24h traded volume is low relative to the position",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "Dn4noZ5jgGfkntzcQSUZ8czkreiZ1ForXYoV2H8Dm7S1",
+      "score": 40,
+      "exitImpactPct": 96.36103008017065,
+      "poolExitImpactPct": 96.36103008017065,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 4.004704082480425,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "estimated exit impact is 96.4%",
+        "24h traded volume is low relative to the position",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "EN2nnxrg8uUi6x2sJkzNPd2eT6rB9rdSoQNNaENA4RZA",
+      "score": 18,
+      "exitImpactPct": 0.542993861515805,
+      "poolExitImpactPct": 0.542993861515805,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 597.7412523160939,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+      "score": 18,
+      "exitImpactPct": 0.0073340601486804186,
+      "poolExitImpactPct": 0.0073340601486804186,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 23139.684219312345,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "Ab16ce5SDbibTbXevxHLpqUnUvu9tNkkpaJcSDvCpump",
+      "score": 20,
+      "exitImpactPct": 1.7758598973644169,
+      "poolExitImpactPct": 1.7758598973644169,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 55.0604567146944,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "score": 18,
+      "exitImpactPct": 0.006908350461314476,
+      "poolExitImpactPct": 0.006908350461314476,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 47546.88872240476,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "score": 18,
+      "exitImpactPct": 0.002890944144256073,
+      "poolExitImpactPct": 0.002890944144256073,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 150024.85409025592,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "3B1ijcocM5EDga6XxQ7JLW7weocQPWWjuhBYG8Vepump",
+      "score": 18,
+      "exitImpactPct": 0.033431362911867074,
+      "poolExitImpactPct": 0.033431362911867074,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 3193.646327170482,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "score": 18,
+      "exitImpactPct": 0.002019178019268652,
+      "poolExitImpactPct": 0.002019178019268652,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 108960.24294989729,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "EPRZgmvU4aTQ4UaC4bywgNvxJ5YmhuKqM1bx3gw4DRPY",
+      "score": 24,
+      "exitImpactPct": 0.2809489330409702,
+      "poolExitImpactPct": 0.2809489330409702,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 357.4309682654158,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+      "score": 18,
+      "exitImpactPct": 0.1367490423730316,
+      "poolExitImpactPct": 0.1367490423730316,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 48484.71427756589,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "score": 18,
+      "exitImpactPct": 0.00597552439221521,
+      "poolExitImpactPct": 0.00597552439221521,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 181948.572228561,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "VEcprrBw8fian85FFjo2bv9AD8LN99w9VwomWHmpump",
+      "score": 30,
+      "exitImpactPct": 0.4637574983045058,
+      "poolExitImpactPct": 0.4637574983045058,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 216.2268628057611,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "24h traded volume is low relative to the position",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "AdsLPtW1KvKAw3QQLDST3M9cm57TeXZpbAhiKS27xbt",
+      "score": 18,
+      "exitImpactPct": 0.00612097522944234,
+      "poolExitImpactPct": 0.00612097522944234,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 16867.4700114191,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+      "score": 18,
+      "exitImpactPct": 0.00162657352398794,
+      "poolExitImpactPct": 0.00162657352398794,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 111603.19471096624,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+      "score": 18,
+      "exitImpactPct": 0.0005076537822882063,
+      "poolExitImpactPct": 0.0005076537822882063,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 298196.4485544858,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "9CbCxChz9YYd1JP9i48jVjSSeSDoaGgoVAuSJAb2Av9Y",
+      "score": 40,
+      "exitImpactPct": 0.00017431564204290487,
+      "poolExitImpactPct": 0.00017431564204290487,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 1.864873326446241,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "position size is material relative to pool liquidity",
+        "24h traded volume is low relative to the position",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "AMD8XwJXgQ9WV45Wyj9yFLejxzf2J6VM1PJY8bJEjeES",
+      "score": 18,
+      "exitImpactPct": 0.009433421103310628,
+      "poolExitImpactPct": 0.009433421103310628,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 27535.4017664553,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "score": 18,
+      "exitImpactPct": 0.00006830946610029363,
+      "poolExitImpactPct": 0.00006830946610029363,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 2291422.5634831744,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+      "score": 18,
+      "exitImpactPct": 0.0005898348098532106,
+      "poolExitImpactPct": 0.0005898348098532106,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 222973.96826299818,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+      "score": 18,
+      "exitImpactPct": 0.0023863179238891234,
+      "poolExitImpactPct": 0.0023863179238891234,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 447729.4890029421,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "score": 18,
+      "exitImpactPct": 0.0002970437432059809,
+      "poolExitImpactPct": 0.0002970437432059809,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 709599.8649558988,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "HDG8Ng6YLpiYXzBASD1Zd5Wh7T8DHRYFcbf4YGuvpump",
+      "score": 30,
+      "exitImpactPct": 0.17357024097828605,
+      "poolExitImpactPct": 0.17357024097828605,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 836.663897979014,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "24h traded volume is low relative to the position",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
+      "score": 18,
+      "exitImpactPct": 0.0020331792253431634,
+      "poolExitImpactPct": 0.0020331792253431634,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 148564.4086252621,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+      "score": 18,
+      "exitImpactPct": 0.0008183299647966436,
+      "poolExitImpactPct": 0.0008183299647966436,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 187190.87532963709,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "WENAZ2WyPbmgvUcKfQ8hyMDfBQP9bZ65hsZ5KTFrRGZ",
+      "score": 18,
+      "exitImpactPct": 0.033165171060961895,
+      "poolExitImpactPct": 0.033165171060961895,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 22468.41650133411,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "score": 18,
+      "exitImpactPct": 0.0001807810787228346,
+      "poolExitImpactPct": 0.0001807810787228346,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 778862.8673148862,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "BMKdM4yUxX12moFqVk195k7coMbaybd4RUKCUdm7D1Sk",
+      "score": 18,
+      "exitImpactPct": 0.006935274230681481,
+      "poolExitImpactPct": 0.006935274230681481,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 27356.55659183884,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "N7Q5fYX7YRnDQksfdBKnoUb3awm92n7QNAD35X3Rq1X",
+      "score": 18,
+      "exitImpactPct": 0.009183448057796223,
+      "poolExitImpactPct": 0.009183448057796223,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 19860.895787656096,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+      "score": 18,
+      "exitImpactPct": 0.00037803300249885394,
+      "poolExitImpactPct": 0.00037803300249885394,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 853987.9409997985,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "8mgM8w9BDeZvL1pm86xPDvPw9XHL3vwXkFBqU693pump",
+      "score": 18,
+      "exitImpactPct": 0.050835961287745715,
+      "poolExitImpactPct": 0.050835961287745715,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 1963.916987012671,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "ETC3AFnupoJ7ziXQFLcwXYs2zXCAW8EN9LfyLvdDzAq8",
+      "score": 38,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 3.922636095961862,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF",
+      "score": 18,
+      "exitImpactPct": 0.0036993373133026577,
+      "poolExitImpactPct": 0.0036993373133026577,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 257297.9322597095,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "DFvnifSbXT24zsrAhdmhH744Kzf79LM2deiyg8YVFTyv",
+      "score": 18,
+      "exitImpactPct": 0.03302411375294625,
+      "poolExitImpactPct": 0.03302411375294625,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 3378.572894938351,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "BABANGA4JE7Kkam4nTrALAwAVgsNJUuFJnnkF7S16BZp",
+      "score": 18,
+      "exitImpactPct": 0.004029619689901062,
+      "poolExitImpactPct": 0.004029619689901062,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 68541.40459336941,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "GRNDYDpqwpCm6jVxpbh4xT5AM4r3p391qYsKTHqgaET2",
+      "score": 18,
+      "exitImpactPct": 0.03546729953333313,
+      "poolExitImpactPct": 0.03546729953333313,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 42101.12780968018,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "9BEcn9aPEmhSPbPQeFGjidRiEKki46fVQDyPpSQXPA2D",
+      "score": 20,
+      "exitImpactPct": 2.6005255141771997,
+      "poolExitImpactPct": 2.6005255141771997,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 48542.949982148624,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "43zUUxxZXsUdV1W4hjgaX7LnQ7n2D8jDwzYx9kyNwApi",
+      "score": 18,
+      "exitImpactPct": 0.015287652935013087,
+      "poolExitImpactPct": 0.015287652935013087,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 6541.238014049127,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+      "score": 18,
+      "exitImpactPct": 0.00018121536225441029,
+      "poolExitImpactPct": 0.00018121536225441029,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 3382014.1117420252,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg",
+      "score": 18,
+      "exitImpactPct": 0.00018977088663015668,
+      "poolExitImpactPct": 0.00018977088663015668,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 610451.1109841479,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "DNUTsCvKbKwu2RM72cUuW3TD9YpzArzACcqYQssjPLSk",
+      "score": 18,
+      "exitImpactPct": 0.0048054289720757025,
+      "poolExitImpactPct": 0.0048054289720757025,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 20510.20742643213,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "ondohH8Vssxiqcy5u6Efi4AYN17KZrzQtv2a91dnrgW",
+      "score": 18,
+      "exitImpactPct": 0.004300412448885612,
+      "poolExitImpactPct": 0.004300412448885612,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 64850.25716086159,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "4SGYyuhPszHHrKJYPk9PPwD3NVEdvmcFjjKLx4MHbZxU",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 18.585024607424483,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "9okxCGsu3qU4Jtqw5mFBThXQjK43Epi13ro7eCNpump",
+      "score": 18,
+      "exitImpactPct": 0.007705462680136493,
+      "poolExitImpactPct": 0.007705462680136493,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 12977.260861424298,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "7GWNywR8Pp3Li9guL4HdpZyUjGzJvZHrHxHF574WKzBR",
+      "score": 44,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 1.235796150447257,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "position size is material relative to pool liquidity",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "WwRjaN8gwQLnVvexdH21vR1gh92sFkRbP2eAzjSQfuT",
+      "score": 30,
+      "exitImpactPct": 0.0000021627737590931152,
+      "poolExitImpactPct": 0.0000021627737590931152,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 12.019962077515801,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "24h traded volume is low relative to the position",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "TSM2Hiuf7Z9REcwZFQvsBEekBYCYziWBABfFnj6V6gQ",
+      "score": 18,
+      "exitImpactPct": 0.004065680310651185,
+      "poolExitImpactPct": 0.004065680310651185,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 31798.915014426733,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "FqvtZ2UFR9we82Ni4LeacC1zyTiQ77usDo31DUokpump",
+      "score": 30,
+      "exitImpactPct": 0.007110594722820804,
+      "poolExitImpactPct": 0.007110594722820804,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 23075.72806850364,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "24h traded volume is low relative to the position",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+      "score": 18,
+      "exitImpactPct": 0.00045944633803111993,
+      "poolExitImpactPct": 0.00045944633803111993,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 2626587.04689223,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "8ru8EnAh6g8S2rQWji5xtvbGzh7p8v66hrtkAa85Cvxz",
+      "score": 0,
+      "exitImpactPct": 1.274953778403366e-7,
+      "poolExitImpactPct": 1.274953778403366e-7,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 28.2316919401519,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "BoTx8y9ynfdxf5ZjWtCoBVkff52qKA82ysaLU8ZM6d8T",
+      "score": 18,
+      "exitImpactPct": 0.0016849438554241236,
+      "poolExitImpactPct": 0.0016849438554241236,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 136134.7143870095,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "Ef8fGGTKKuYVWLTMTSnBpWtu4qWpRJuEuNyuFfFHbonk",
+      "score": 30,
+      "exitImpactPct": 0.0368619537267267,
+      "poolExitImpactPct": 0.0368619537267267,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 2791.464043175969,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "24h traded volume is low relative to the position",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "3LcoFGCfuZ2D2wrMZnLDvzbBLV28C2sSU7Z39HbgZ6x9",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 273.9684612085956,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "EUs1pVF8kbUBCdau9mzW2sopVscDRTz1YhRQbeKGpump",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 1795.647164614471,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo",
+      "score": 18,
+      "exitImpactPct": 0.0003785433243357034,
+      "poolExitImpactPct": 0.0003785433243357034,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 318259.01957375696,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "GSxS9REWJ2DnThHTzuX9xFAgt8j6RSSn6BRWwtJqYhNB",
+      "score": 30,
+      "exitImpactPct": 0.026463106377253184,
+      "poolExitImpactPct": 0.026463106377253184,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 4782.357528947527,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "24h traded volume is low relative to the position",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "score": 18,
+      "exitImpactPct": 0.00007866293418031313,
+      "poolExitImpactPct": 0.00007866293418031313,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 3046735.6640751883,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "54isb3G3a1LdHHS8G3CiHpZkMEpdLUZHaPuY6KbBpump",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 3157.8344350115585,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "5g66gkqikjKHRBz4ebUWXN99KRwyWbvHSj3caWvfpump",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 2062.5324525078045,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
+      "score": 18,
+      "exitImpactPct": 0.00011734513034553517,
+      "poolExitImpactPct": 0.00011734513034553517,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 1590165.1225828803,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "D9oQDSsmqmGMS1NZ2LKfnTkNz2jJTyYRPHzyQkeJiE93",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 7928.089531179241,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "ABgzZc8KFwWS73fscb25rDYGP4yQPaQvVYZQcS979cz4",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 268.78610645430444,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "9CLoWrPP7wsnYbc9TFtXMnQGaAR9PHF2DnwpHMze2p8K",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 49.60658383199999,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "NFTUkR4u7wKxy9QLaX2TGvd9oZSWoMo4jqSJqdMb7Nk",
+      "score": 18,
+      "exitImpactPct": 0.0030040309619502226,
+      "poolExitImpactPct": 0.0030040309619502226,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 353740.62377482903,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "MRVLSjkR2ceUBukujaD3xCyHP1H3B2SzpsNTZF546jo",
+      "score": 18,
+      "exitImpactPct": 0.0015148898172295021,
+      "poolExitImpactPct": 0.0015148898172295021,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 202792.19939801216,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "LULUmT9VMttkfAJE236LXJcYJ2tTP7nunrSWR5G1BdS",
+      "score": 18,
+      "exitImpactPct": 0.0009968401374283282,
+      "poolExitImpactPct": 0.0009968401374283282,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 136433.46720662166,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "LUV9GB51PNZNRyzzyYK3rtqFfvDvWtRiXZ34wVq2HrX",
+      "score": 18,
+      "exitImpactPct": 0.002516806409899554,
+      "poolExitImpactPct": 0.002516806409899554,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 70369.03104748832,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "Hw9s2Si2MUXxZasQhNrorqueGKWEwLy8nXzWcvJ7iray",
+      "score": 18,
+      "exitImpactPct": 0.002940689342162702,
+      "poolExitImpactPct": 0.002940689342162702,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 33957.126652996376,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "FyhMHc7gese1Qwn8tXsk1tVjEVdgqEqQJbPXrH69aw6i",
+      "score": 18,
+      "exitImpactPct": 0.012618258779598941,
+      "poolExitImpactPct": 0.012618258779598941,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 16206.65535058843,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "5kHtvhWFNXoYpafMxSBCex4RkDo5ed1wrUVpgfUpkhKP",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 66867.00082304871,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "iZv2G4r5o7QEjwVeG4JuW1Gia6b9BmCqzk8HP4tKNf5",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 89.06912485524303,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "4Cc6XpiZCEVN9kkx99MhqKdh24vv69eug2qkVHDvs1An",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 51.23231056052055,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "AVAQji6dW797xXv42BE7XkV3oFRPTjnEtxGTtfbptwe8",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 85.84664885084746,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+      "score": 4,
+      "exitImpactPct": 0.0000048057096147238,
+      "poolExitImpactPct": 0.0000048057096147238,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 58740714.491657436,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "DPcz93J8vKiEL2W6dSSUuyonSmMxo8Bm8xS47ADCpbBE",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 455.5803115385187,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "5ikjK8eLLzxAa1zhgXmoMgk43kc9TX9P2NoyRo1qx3E",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 95.65524548191779,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "7H3WLo6JdAPamsGkR3eastT6dywAzmGWbCcmYhz6XbqD",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 1160.0822663236431,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "BLKKYfF41c6xRPrtX1rdYbxLE1xxEdZUnxQsB5hcZ8Nf",
+      "score": 18,
+      "exitImpactPct": 0.0009313905995077463,
+      "poolExitImpactPct": 0.0009313905995077463,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 389505.24988879135,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "7TgfC7finEVA1QcCbn1Jb2cz4RiDL4if4ATEGHZupump",
+      "score": 18,
+      "exitImpactPct": 0.0058184217846396855,
+      "poolExitImpactPct": 0.0058184217846396855,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 61759.502363267144,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "DAephZiN7QDSV4ZUd88PNnDfjA15fboNjxyTPz7axqGX",
+      "score": 38,
+      "exitImpactPct": 0.5261547492564408,
+      "poolExitImpactPct": 0.5261547492564408,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 1.761159155061792,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "position size is material relative to pool liquidity",
+        "more than 80% of visible liquidity is concentrated in one pool",
+        "24h price movement exceeds 30%"
+      ]
+    },
+    {
+      "assetId": "HiMSSzzwkZkrXJ4PGVJRdtfLaANeAztjjcgk5Dxe7Lwx",
+      "score": 18,
+      "exitImpactPct": 0.0016524925306251636,
+      "poolExitImpactPct": 0.0016524925306251636,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 404151.7414176755,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "6st3JnbKAwXYBg3pBVpWDCBxTs881ibtqP2pgRZFEoNH",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 884.6882004183421,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "9Ra822BMuxAJdimGW4SK5dL6jjdEJNpgevpfzNpqGuMz",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 63977.41558489949,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "J6WWvcNKKdm8wkoPUWwNuredaXxrPR34F5qJPesWfp3f",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 702.6177176538187,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "4epk3XFebLCky1wSsu9uMoPG1Mwz5WDCFyvofnBfRvaa",
+      "score": 30,
+      "exitImpactPct": 0.004398107022136956,
+      "poolExitImpactPct": 0.004398107022136956,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 22734.606406646362,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "24h traded volume is low relative to the position",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "GF2jRquTdfr5T6C5M2YdDyXPypE1MhmWcmmHqmTzejpk",
+      "score": 44,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 1.4302679366874325,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "position size is material relative to pool liquidity",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+      "score": 18,
+      "exitImpactPct": 0.0017863992488261803,
+      "poolExitImpactPct": 0.0017863992488261803,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 484160.83777754876,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2",
+      "score": 18,
+      "exitImpactPct": 0.0008993220679386001,
+      "poolExitImpactPct": 0.0008993220679386001,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 1548750.8445499057,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "7eh8rQ22XecAEmUt8u8DrFDGj8emouoLtK26qk8D54zr",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 385.8004356021528,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "CGLEPfrdrRyNFBu17XPR1ewUDkK9Jrwu5xytXAbcon1Z",
+      "score": 34,
+      "exitImpactSource": "unavailable",
+      "liquidityCoverage": 3153.880546582317,
+      "reasons": [
+        "pool composition is unavailable, so exit cost cannot be verified",
+        "24h traded volume is low relative to the position"
+      ]
+    },
+    {
+      "assetId": "GVPeZvZHMs3L3qunYjehqPhBLG2rjXE3MLdUc7P2TR6t",
+      "score": 30,
+      "exitImpactPct": 0.0013917217067714116,
+      "poolExitImpactPct": 0.0013917217067714116,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 73543.49801898976,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "24h traded volume is low relative to the position",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
+      "assetId": "RAHUXr2dBY7Qu6cURrmc73xqoWMGQR1BzB3LVSDQLQc",
+      "score": 39,
+      "exitImpactPct": 10.249124530663785,
+      "poolExitImpactPct": 10.249124530663785,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 5316262.6299915295,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "24h traded volume is low relative to the position",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "concentration-primary",
+      "agent": "concentration-auditor",
+      "severity": "warning",
+      "title": "Portfolio concentration is material",
+      "detail": "USDC represents 50.6% of measured portfolio value; Herfindahl index is 0.32.",
+      "evidenceIds": [
+        "coingecko-token-batch"
+      ]
+    },
+    {
+      "id": "stress-primary",
+      "agent": "stress-tester",
+      "severity": "warning",
+      "title": "Stress scenario implies 30.9% drawdown",
+      "detail": "Under the default scenario (30% market drop, 50% liquidity contraction), estimated value falls from $3.88m to $2.68m.",
+      "evidenceIds": [
+        "riskgo-engine"
+      ]
+    }
+  ],
+  "stress": {
+    "input": {
+      "marketDropPct": 30,
+      "liquidityShockPct": 50,
+      "stablecoinDepegPct": 3
+    },
+    "currentValueUsd": 3876562.253298178,
+    "stressedValueUsd": 2679773.9875941,
+    "lossUsd": 1196788.2657040777,
+    "lossPct": 30.872411882096067,
+    "assets": [
+      {
+        "assetId": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC",
+        "currentValueUsd": 1961911.7989325686,
+        "stressedValueUsd": 1271919.41968286,
+        "lossUsd": 689992.3792497087,
+        "lossPct": 35.169388329542535
+      },
+      {
+        "assetId": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+        "symbol": "USDG",
+        "currentValueUsd": 706297.3289342336,
+        "stressedValueUsd": 494407.6949070821,
+        "lossUsd": 211889.63402715148,
+        "lossPct": 30.00006163790567
+      },
+      {
+        "assetId": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "currentValueUsd": 286489.88164803607,
+        "stressedValueUsd": 200542.35255246056,
+        "lossUsd": 85947.52909557549,
+        "lossPct": 30.00019707542948
+      },
+      {
+        "assetId": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "symbol": "USDT",
+        "currentValueUsd": 517102.96297671326,
+        "stressedValueUsd": 439643.34329799865,
+        "lossUsd": 77459.61967871457,
+        "lossPct": 14.979535068377249
+      },
+      {
+        "assetId": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+        "symbol": "PYUSD",
+        "currentValueUsd": 166385.16894504835,
+        "stressedValueUsd": 116469.46666941175,
+        "lossUsd": 49915.70227563661,
+        "lossPct": 30.00009110915538
+      },
+      {
+        "assetId": "ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB",
+        "symbol": "OUSD",
+        "currentValueUsd": 146968.9497736112,
+        "stressedValueUsd": 102400.61575476361,
+        "lossUsd": 44568.3340188476,
+        "lossPct": 30.325
+      },
+      {
+        "assetId": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+        "symbol": "CASH",
+        "currentValueUsd": 81471.8786754811,
+        "stressedValueUsd": 48475.76318001955,
+        "lossUsd": 32996.11549546155,
+        "lossPct": 40.500005685264384
+      },
+      {
+        "assetId": "9Vv199SR7VKVqbJmM5LoT26ZtC9bzrmqqxE3b4dfrubX",
+        "symbol": "DONALD",
+        "currentValueUsd": 6143.02319707,
+        "stressedValueUsd": 3651.857785904325,
+        "lossUsd": 2491.165411165675,
+        "lossPct": 40.5527593051231
+      },
+      {
+        "assetId": "EcLbZ6Zc3pJKpzsnpfXL7vnTFAybWR5BTQTCFdh7Uyn3",
+        "symbol": "GTA6",
+        "currentValueUsd": 2906.9951636736137,
+        "stressedValueUsd": 1729.6050589795368,
+        "lossUsd": 1177.3901046940769,
+        "lossPct": 40.501962968737494
+      },
+      {
+        "assetId": "Dn4noZ5jgGfkntzcQSUZ8czkreiZ1ForXYoV2H8Dm7S1",
+        "symbol": "USDT",
+        "currentValueUsd": 149.6957238246322,
+        "stressedValueUsd": 98.32414113429377,
+        "lossUsd": 51.37158269033844,
+        "lossPct": 34.31733477605546
+      },
+      {
+        "assetId": "EN2nnxrg8uUi6x2sJkzNPd2eT6rB9rdSoQNNaENA4RZA",
+        "symbol": "SQUIRE",
+        "currentValueUsd": 105.36424282265344,
+        "stressedValueUsd": 62.50578503398192,
+        "lossUsd": 42.858457788671515,
+        "lossPct": 40.67647300499264
+      },
+      {
+        "assetId": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+        "symbol": "PENGU",
+        "currentValueUsd": 98.12906113669158,
+        "stressedValueUsd": 58.38445240191218,
+        "lossUsd": 39.7446087347794,
+        "lossPct": 40.50238356954832
+      },
+      {
+        "assetId": "Ab16ce5SDbibTbXevxHLpqUnUvu9tNkkpaJcSDvCpump",
+        "symbol": "ZAPP",
+        "currentValueUsd": 89.71561321866001,
+        "stressedValueUsd": 52.86299219613466,
+        "lossUsd": 36.85262102252535,
+        "lossPct": 41.077154466643435
+      },
+      {
+        "assetId": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+        "symbol": "SPCX",
+        "currentValueUsd": 85.56685396443231,
+        "stressedValueUsd": 50.91035694993829,
+        "lossUsd": 34.65649701449402,
+        "lossPct": 40.502245213899926
+      },
+      {
+        "assetId": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+        "symbol": "ZEC",
+        "currentValueUsd": 43.383343418034045,
+        "stressedValueUsd": 25.812681722556768,
+        "lossUsd": 17.570661695477277,
+        "lossPct": 40.50093955684688
+      },
+      {
+        "assetId": "3B1ijcocM5EDga6XxQ7JLW7weocQPWWjuhBYG8Vepump",
+        "symbol": "BP",
+        "currentValueUsd": 41.706079552872005,
+        "stressedValueUsd": 24.810585887945063,
+        "lossUsd": 16.895493664926942,
+        "lossPct": 40.510865192946355
+      },
+      {
+        "assetId": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+        "symbol": "NVDAx",
+        "currentValueUsd": 37.61465771769038,
+        "stressedValueUsd": 22.38047450228306,
+        "lossUsd": 15.234183215407317,
+        "lossPct": 40.500656232856265
+      },
+      {
+        "assetId": "EPRZgmvU4aTQ4UaC4bywgNvxJ5YmhuKqM1bx3gw4DRPY",
+        "symbol": "DRPY",
+        "currentValueUsd": 28.71034625646426,
+        "stressedValueUsd": 17.056441063865265,
+        "lossUsd": 11.653905192598993,
+        "lossPct": 40.591308403238315
+      },
+      {
+        "assetId": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+        "symbol": "TTWO",
+        "currentValueUsd": 27.14625727476311,
+        "stressedValueUsd": 16.139958348253458,
+        "lossUsd": 11.00629892650965,
+        "lossPct": 40.54444343877123
+      },
+      {
+        "assetId": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "symbol": "WBTC",
+        "currentValueUsd": 22.62131346253252,
+        "stressedValueUsd": 13.459242194023117,
+        "lossUsd": 9.162071268509402,
+        "lossPct": 40.50194204542747
+      },
+      {
+        "assetId": "VEcprrBw8fian85FFjo2bv9AD8LN99w9VwomWHmpump",
+        "symbol": "WOTF",
+        "currentValueUsd": 12.897369262613374,
+        "stressedValueUsd": 7.654495643217156,
+        "lossUsd": 5.242873619396218,
+        "lossPct": 40.650721186948964
+      },
+      {
+        "assetId": "AdsLPtW1KvKAw3QQLDST3M9cm57TeXZpbAhiKS27xbt",
+        "symbol": "XBT",
+        "currentValueUsd": 10.43133970595,
+        "stressedValueUsd": 6.206439612631412,
+        "lossUsd": 4.224900093318588,
+        "lossPct": 40.50198931694957
+      },
+      {
+        "assetId": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+        "symbol": "GLDx",
+        "currentValueUsd": 8.581439733546969,
+        "stressedValueUsd": 5.105911276846775,
+        "lossUsd": 3.475528456700194,
+        "lossPct": 40.500528636395295
+      },
+      {
+        "assetId": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+        "symbol": "TSLAx",
+        "currentValueUsd": 6.761853008457973,
+        "stressedValueUsd": 4.0232913838216655,
+        "lossUsd": 2.738561624636308,
+        "lossPct": 40.500164987479245
+      },
+      {
+        "assetId": "9CbCxChz9YYd1JP9i48jVjSSeSDoaGgoVAuSJAb2Av9Y",
+        "symbol": "XYZ",
+        "currentValueUsd": 6.757098871305751,
+        "stressedValueUsd": 4.0204700003558305,
+        "lossUsd": 2.7366288709499207,
+        "lossPct": 40.500056652583666
+      },
+      {
+        "assetId": "AMD8XwJXgQ9WV45Wyj9yFLejxzf2J6VM1PJY8bJEjeES",
+        "symbol": "AMD",
+        "currentValueUsd": 6.462636329586075,
+        "stressedValueUsd": 3.8450704806014273,
+        "lossUsd": 2.6175658489846474,
+        "lossPct": 40.50306586185857
+      },
+      {
+        "assetId": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+        "symbol": "PUMP",
+        "currentValueUsd": 6.215975404521143,
+        "stressedValueUsd": 3.6985039857077067,
+        "lossUsd": 2.5174714188134364,
+        "lossPct": 40.50002220057648
+      },
+      {
+        "assetId": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+        "symbol": "GOOGLx",
+        "currentValueUsd": 6.186050317946387,
+        "stressedValueUsd": 3.680688080747708,
+        "lossUsd": 2.5053622371986792,
+        "lossPct": 40.5001916963132
+      },
+      {
+        "assetId": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+        "symbol": "SPYx",
+        "currentValueUsd": 5.742806332874801,
+        "stressedValueUsd": 3.4169252295350288,
+        "lossUsd": 2.3258811033397726,
+        "lossPct": 40.50077555332526
+      },
+      {
+        "assetId": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+        "symbol": "CARDS",
+        "currentValueUsd": 5.510647721509774,
+        "stressedValueUsd": 3.278830074362179,
+        "lossUsd": 2.231817647147595,
+        "lossPct": 40.50009653921654
+      },
+      {
+        "assetId": "HDG8Ng6YLpiYXzBASD1Zd5Wh7T8DHRYFcbf4YGuvpump",
+        "symbol": "Octopus",
+        "currentValueUsd": 5.4798863540000005,
+        "stressedValueUsd": 3.257441158746259,
+        "lossUsd": 2.2224451952537416,
+        "lossPct": 40.556410328317945
+      },
+      {
+        "assetId": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
+        "symbol": "MSFTx",
+        "currentValueUsd": 4.31106088859793,
+        "stressedValueUsd": 2.565052741947595,
+        "lossUsd": 1.7460081466503348,
+        "lossPct": 40.500660783248236
+      },
+      {
+        "assetId": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+        "symbol": "METAx",
+        "currentValueUsd": 4.102766568825426,
+        "stressedValueUsd": 2.4411351968464574,
+        "lossUsd": 1.6616313719789686,
+        "lossPct": 40.50026595723856
+      },
+      {
+        "assetId": "WENAZ2WyPbmgvUcKfQ8hyMDfBQP9bZ65hsZ5KTFrRGZ",
+        "symbol": "WEN",
+        "currentValueUsd": 3.4632371881174224,
+        "stressedValueUsd": 2.0602528356551186,
+        "lossUsd": 1.402984352462304,
+        "lossPct": 40.51077868059481
+      },
+      {
+        "assetId": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+        "symbol": "$WIF",
+        "currentValueUsd": 3.064035743301671,
+        "stressedValueUsd": 1.8230994670255116,
+        "lossUsd": 1.2409362762761593,
+        "lossPct": 40.50005875385059
+      },
+      {
+        "assetId": "BMKdM4yUxX12moFqVk195k7coMbaybd4RUKCUdm7D1Sk",
+        "symbol": "IBM",
+        "currentValueUsd": 2.911566359587872,
+        "stressedValueUsd": 1.732316358293564,
+        "lossUsd": 1.1792500012943081,
+        "lossPct": 40.502253964124975
+      },
+      {
+        "assetId": "N7Q5fYX7YRnDQksfdBKnoUb3awm92n7QNAD35X3Rq1X",
+        "symbol": "NOK",
+        "currentValueUsd": 2.766614020437633,
+        "stressedValueUsd": 1.6460527692278957,
+        "lossUsd": 1.1205612512097374,
+        "lossPct": 40.50298462061878
+      },
+      {
+        "assetId": "ETC3AFnupoJ7ziXQFLcwXYs2zXCAW8EN9LfyLvdDzAq8",
+        "symbol": "ETC",
+        "currentValueUsd": 2.1500028135138955,
+        "stressedValueUsd": 1.1045639454427638,
+        "lossUsd": 1.0454388680711317,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+        "symbol": "SPX",
+        "currentValueUsd": 2.532326390718695,
+        "stressedValueUsd": 1.50673109124304,
+        "lossUsd": 1.025595299475655,
+        "lossPct": 40.50012286072581
+      },
+      {
+        "assetId": "8mgM8w9BDeZvL1pm86xPDvPw9XHL3vwXkFBqU693pump",
+        "symbol": "Rebirth",
+        "currentValueUsd": 2.21723707559137,
+        "stressedValueUsd": 1.3188897349979085,
+        "lossUsd": 0.8983473405934614,
+        "lossPct": 40.51652168741852
+      },
+      {
+        "assetId": "DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF",
+        "symbol": "DJT",
+        "currentValueUsd": 1.9125154264023185,
+        "stressedValueUsd": 1.1379236848304224,
+        "lossUsd": 0.7745917415718961,
+        "lossPct": 40.50120228462682
+      },
+      {
+        "assetId": "DFvnifSbXT24zsrAhdmhH744Kzf79LM2deiyg8YVFTyv",
+        "symbol": "PAFT",
+        "currentValueUsd": 1.9015716779737002,
+        "stressedValueUsd": 1.1312310558062926,
+        "lossUsd": 0.7703406221674076,
+        "lossPct": 40.51073283696971
+      },
+      {
+        "assetId": "9BEcn9aPEmhSPbPQeFGjidRiEKki46fVQDyPpSQXPA2D",
+        "symbol": "jlUSDC",
+        "currentValueUsd": 1.8620986491019642,
+        "stressedValueUsd": 1.092210782313229,
+        "lossUsd": 0.7698878667887353,
+        "lossPct": 41.34517079210759
+      },
+      {
+        "assetId": "BABANGA4JE7Kkam4nTrALAwAVgsNJUuFJnnkF7S16BZp",
+        "symbol": "BABA",
+        "currentValueUsd": 1.8976494430428161,
+        "stressedValueUsd": 1.129076566492405,
+        "lossUsd": 0.7685728765504112,
+        "lossPct": 40.50130962639922
+      },
+      {
+        "assetId": "GRNDYDpqwpCm6jVxpbh4xT5AM4r3p391qYsKTHqgaET2",
+        "symbol": "GRND",
+        "currentValueUsd": 1.86316686804984,
+        "stressedValueUsd": 1.1083695216231382,
+        "lossUsd": 0.7547973464267018,
+        "lossPct": 40.511526872348334
+      },
+      {
+        "assetId": "43zUUxxZXsUdV1W4hjgaX7LnQ7n2D8jDwzYx9kyNwApi",
+        "symbol": "GRINCH",
+        "currentValueUsd": 1.5708942103749999,
+        "stressedValueUsd": 0.9346040054952959,
+        "lossUsd": 0.636290204879704,
+        "lossPct": 40.50496848720388
+      },
+      {
+        "assetId": "4SGYyuhPszHHrKJYPk9PPwD3NVEdvmcFjjKLx4MHbZxU",
+        "symbol": "VIRTUAL",
+        "currentValueUsd": 1.2849374655006705,
+        "stressedValueUsd": 0.6601366229009694,
+        "lossUsd": 0.624800842599701,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "7GWNywR8Pp3Li9guL4HdpZyUjGzJvZHrHxHF574WKzBR",
+        "symbol": "BGOLD",
+        "currentValueUsd": 1.2170832635298285,
+        "stressedValueUsd": 0.6252765266384493,
+        "lossUsd": 0.5918067368913792,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+        "symbol": "JitoSOL",
+        "currentValueUsd": 1.4088896541769869,
+        "stressedValueUsd": 0.8382885144698478,
+        "lossUsd": 0.5706011397071391,
+        "lossPct": 40.50005889499273
+      },
+      {
+        "assetId": "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg",
+        "symbol": "HOODx",
+        "currentValueUsd": 1.3951231445927352,
+        "stressedValueUsd": 0.83009741058297,
+        "lossUsd": 0.5650257340097652,
+        "lossPct": 40.500061675538156
+      },
+      {
+        "assetId": "DNUTsCvKbKwu2RM72cUuW3TD9YpzArzACcqYQssjPLSk",
+        "symbol": "DNUT",
+        "currentValueUsd": 1.3925273856672642,
+        "stressedValueUsd": 0.8285320464748308,
+        "lossUsd": 0.5639953391924334,
+        "lossPct": 40.501561764415925
+      },
+      {
+        "assetId": "ondohH8Vssxiqcy5u6Efi4AYN17KZrzQtv2a91dnrgW",
+        "symbol": "ONDO",
+        "currentValueUsd": 1.3184844250706973,
+        "stressedValueUsd": 0.7844798053298504,
+        "lossUsd": 0.5340046197408469,
+        "lossPct": 40.50139763404589
+      },
+      {
+        "assetId": "9okxCGsu3qU4Jtqw5mFBThXQjK43Epi13ro7eCNpump",
+        "symbol": "GTUSB",
+        "currentValueUsd": 1.2714934625,
+        "stressedValueUsd": 0.7565067684898742,
+        "lossUsd": 0.5149866940101259,
+        "lossPct": 40.502504275371045
+      },
+      {
+        "assetId": "WwRjaN8gwQLnVvexdH21vR1gh92sFkRbP2eAzjSQfuT",
+        "symbol": "WLFI",
+        "currentValueUsd": 1.1973117670634867,
+        "stressedValueUsd": 0.7124004929868526,
+        "lossUsd": 0.4849112740766342,
+        "lossPct": 40.500000702901474
+      },
+      {
+        "assetId": "TSM2Hiuf7Z9REcwZFQvsBEekBYCYziWBABfFnj6V6gQ",
+        "symbol": "TSM",
+        "currentValueUsd": 1.091168903787952,
+        "stressedValueUsd": 0.6492310796360663,
+        "lossUsd": 0.44193782415188565,
+        "lossPct": 40.50132134610096
+      },
+      {
+        "assetId": "FqvtZ2UFR9we82Ni4LeacC1zyTiQ77usDo31DUokpump",
+        "symbol": "$slop",
+        "currentValueUsd": 1.0799648839448655,
+        "stressedValueUsd": 0.6425541485712299,
+        "lossUsd": 0.4374107353736355,
+        "lossPct": 40.50231094328492
+      },
+      {
+        "assetId": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+        "symbol": "HYPE",
+        "currentValueUsd": 1.0746470974415132,
+        "stressedValueUsd": 0.6394134183140112,
+        "lossUsd": 0.43523367912750205,
+        "lossPct": 40.50014932005986
+      },
+      {
+        "assetId": "3LcoFGCfuZ2D2wrMZnLDvzbBLV28C2sSU7Z39HbgZ6x9",
+        "symbol": "ETC",
+        "currentValueUsd": 0.8745211508425238,
+        "stressedValueUsd": 0.4492852412453466,
+        "lossUsd": 0.4252359095971772,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "BoTx8y9ynfdxf5ZjWtCoBVkff52qKA82ysaLU8ZM6d8T",
+        "symbol": "BOT",
+        "currentValueUsd": 0.980475311911516,
+        "stressedValueUsd": 0.5833774414383324,
+        "lossUsd": 0.3970978704731836,
+        "lossPct": 40.50054760675301
+      },
+      {
+        "assetId": "Ef8fGGTKKuYVWLTMTSnBpWtu4qWpRJuEuNyuFfFHbonk",
+        "symbol": "Bonky",
+        "currentValueUsd": 0.9626012196,
+        "stressedValueUsd": 0.5726324047367539,
+        "lossUsd": 0.3899688148632461,
+        "lossPct": 40.511980134961185
+      },
+      {
+        "assetId": "EUs1pVF8kbUBCdau9mzW2sopVscDRTz1YhRQbeKGpump",
+        "symbol": "1776",
+        "currentValueUsd": 0.782130873087595,
+        "stressedValueUsd": 0.40181973604875193,
+        "lossUsd": 0.38031113703884306,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "54isb3G3a1LdHHS8G3CiHpZkMEpdLUZHaPuY6KbBpump",
+        "symbol": "$AURAF",
+        "currentValueUsd": 0.707498473132109,
+        "stressedValueUsd": 0.363477340571621,
+        "lossUsd": 0.344021132560488,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "5g66gkqikjKHRBz4ebUWXN99KRwyWbvHSj3caWvfpump",
+        "symbol": "BB",
+        "currentValueUsd": 0.6873752193051018,
+        "stressedValueUsd": 0.35313901891799604,
+        "lossUsd": 0.3342362003871058,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo",
+        "symbol": "AVGOx",
+        "currentValueUsd": 0.7757786061402552,
+        "stressedValueUsd": 0.4615873162395612,
+        "lossUsd": 0.314191289900694,
+        "lossPct": 40.50012302658041
+      },
+      {
+        "assetId": "GSxS9REWJ2DnThHTzuX9xFAgt8j6RSSn6BRWwtJqYhNB",
+        "symbol": "fmc",
+        "currentValueUsd": 0.7479674733778999,
+        "stressedValueUsd": 0.44497631764570256,
+        "lossUsd": 0.30299115573219737,
+        "lossPct": 40.50860050957261
+      },
+      {
+        "assetId": "D9oQDSsmqmGMS1NZ2LKfnTkNz2jJTyYRPHzyQkeJiE93",
+        "symbol": "SAND",
+        "currentValueUsd": 0.609159466724572,
+        "stressedValueUsd": 0.31295567602974883,
+        "lossUsd": 0.29620379069482317,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "ABgzZc8KFwWS73fscb25rDYGP4yQPaQvVYZQcS979cz4",
+        "symbol": "PHA",
+        "currentValueUsd": 0.6070745514836454,
+        "stressedValueUsd": 0.31188455082472283,
+        "lossUsd": 0.2951900006589226,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+        "symbol": "WETH",
+        "currentValueUsd": 0.7168469083653624,
+        "stressedValueUsd": 0.42652372721222676,
+        "lossUsd": 0.2903231811531356,
+        "lossPct": 40.50002556545361
+      },
+      {
+        "assetId": "9CLoWrPP7wsnYbc9TFtXMnQGaAR9PHF2DnwpHMze2p8K",
+        "symbol": "SGHT",
+        "currentValueUsd": 0.581027285570308,
+        "stressedValueUsd": 0.29850276796174574,
+        "lossUsd": 0.2825245176085623,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
+        "symbol": "neet",
+        "currentValueUsd": 0.6660865220618966,
+        "stressedValueUsd": 0.3963212266002967,
+        "lossUsd": 0.26976529546159983,
+        "lossPct": 40.500038137167365
+      },
+      {
+        "assetId": "NFTUkR4u7wKxy9QLaX2TGvd9oZSWoMo4jqSJqdMb7Nk",
+        "symbol": "BLOCK",
+        "currentValueUsd": 0.5412528538848,
+        "stressedValueUsd": 0.32204016375537925,
+        "lossUsd": 0.21921269012942077,
+        "lossPct": 40.50097631006263
+      },
+      {
+        "assetId": "MRVLSjkR2ceUBukujaD3xCyHP1H3B2SzpsNTZF546jo",
+        "symbol": "MRVL",
+        "currentValueUsd": 0.5091170868016945,
+        "stressedValueUsd": 0.30292216006406386,
+        "lossUsd": 0.20619492673763068,
+        "lossPct": 40.5004923391906
+      },
+      {
+        "assetId": "5kHtvhWFNXoYpafMxSBCex4RkDo5ed1wrUVpgfUpkhKP",
+        "symbol": "Winston",
+        "currentValueUsd": 0.4227999199513354,
+        "stressedValueUsd": 0.21721345887499857,
+        "lossUsd": 0.20558646107633685,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "iZv2G4r5o7QEjwVeG4JuW1Gia6b9BmCqzk8HP4tKNf5",
+        "symbol": "STX",
+        "currentValueUsd": 0.42221481778654013,
+        "stressedValueUsd": 0.216912862637835,
+        "lossUsd": 0.20530195514870514,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "LULUmT9VMttkfAJE236LXJcYJ2tTP7nunrSWR5G1BdS",
+        "symbol": "LULU",
+        "currentValueUsd": 0.5037002426895062,
+        "stressedValueUsd": 0.299700012547244,
+        "lossUsd": 0.20400023014226223,
+        "lossPct": 40.500323973044665
+      },
+      {
+        "assetId": "LUV9GB51PNZNRyzzyYK3rtqFfvDvWtRiXZ34wVq2HrX",
+        "symbol": "LUV",
+        "currentValueUsd": 0.501067370892924,
+        "stressedValueUsd": 0.2981309871401845,
+        "lossUsd": 0.20293638375273948,
+        "lossPct": 40.50081796208322
+      },
+      {
+        "assetId": "4Cc6XpiZCEVN9kkx99MhqKdh24vv69eug2qkVHDvs1An",
+        "symbol": "ORBIO",
+        "currentValueUsd": 0.41703165998484965,
+        "stressedValueUsd": 0.2142500153172165,
+        "lossUsd": 0.20278164466763315,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "AVAQji6dW797xXv42BE7XkV3oFRPTjnEtxGTtfbptwe8",
+        "symbol": "AVAX",
+        "currentValueUsd": 0.4031784811065074,
+        "stressedValueUsd": 0.20713294466846816,
+        "lossUsd": 0.19604553643803924,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "DPcz93J8vKiEL2W6dSSUuyonSmMxo8Bm8xS47ADCpbBE",
+        "symbol": "DRV",
+        "currentValueUsd": 0.39713804890617616,
+        "stressedValueUsd": 0.204029672625548,
+        "lossUsd": 0.19310837628062816,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "5ikjK8eLLzxAa1zhgXmoMgk43kc9TX9P2NoyRo1qx3E",
+        "symbol": "AR",
+        "currentValueUsd": 0.392971479537679,
+        "stressedValueUsd": 0.20188909761248258,
+        "lossUsd": 0.19108238192519644,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "Hw9s2Si2MUXxZasQhNrorqueGKWEwLy8nXzWcvJ7iray",
+        "symbol": "HALLOWEEK",
+        "currentValueUsd": 0.4713945740471,
+        "stressedValueUsd": 0.280475266326775,
+        "lossUsd": 0.19091930772032503,
+        "lossPct": 40.5009557240362
+      },
+      {
+        "assetId": "7H3WLo6JdAPamsGkR3eastT6dywAzmGWbCcmYhz6XbqD",
+        "symbol": "CT",
+        "currentValueUsd": 0.3848190614496503,
+        "stressedValueUsd": 0.19770079281975783,
+        "lossUsd": 0.18711826862989245,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "FyhMHc7gese1Qwn8tXsk1tVjEVdgqEqQJbPXrH69aw6i",
+        "symbol": "ARK",
+        "currentValueUsd": 0.4425886882743432,
+        "stressedValueUsd": 0.26332211925277915,
+        "lossUsd": 0.1792665690215641,
+        "lossPct": 40.50410093410337
+      },
+      {
+        "assetId": "6st3JnbKAwXYBg3pBVpWDCBxTs881ibtqP2pgRZFEoNH",
+        "symbol": "XDC",
+        "currentValueUsd": 0.3178470713421089,
+        "stressedValueUsd": 0.16329393290200844,
+        "lossUsd": 0.15455313844010043,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "BLKKYfF41c6xRPrtX1rdYbxLE1xxEdZUnxQsB5hcZ8Nf",
+        "symbol": "BLK",
+        "currentValueUsd": 0.38088570310673736,
+        "stressedValueUsd": 0.2266258404000778,
+        "lossUsd": 0.15425986270665956,
+        "lossPct": 40.50030270194484
+      },
+      {
+        "assetId": "9Ra822BMuxAJdimGW4SK5dL6jjdEJNpgevpfzNpqGuMz",
+        "symbol": "twin",
+        "currentValueUsd": 0.31460062662483984,
+        "stressedValueUsd": 0.16162607192851147,
+        "lossUsd": 0.15297455469632837,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "J6WWvcNKKdm8wkoPUWwNuredaXxrPR34F5qJPesWfp3f",
+        "symbol": "AGT",
+        "currentValueUsd": 0.31435200815594083,
+        "stressedValueUsd": 0.1614983441901146,
+        "lossUsd": 0.15285366396582623,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "GF2jRquTdfr5T6C5M2YdDyXPypE1MhmWcmmHqmTzejpk",
+        "symbol": "SPCX",
+        "currentValueUsd": 0.31085790937199637,
+        "stressedValueUsd": 0.15970325093986312,
+        "lossUsd": 0.15115465843213324,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "7TgfC7finEVA1QcCbn1Jb2cz4RiDL4if4ATEGHZupump",
+        "symbol": "LADYBUG",
+        "currentValueUsd": 0.36849984160000004,
+        "stressedValueUsd": 0.21925043746760553,
+        "lossUsd": 0.14924940413239451,
+        "lossPct": 40.50189098708001
+      },
+      {
+        "assetId": "7eh8rQ22XecAEmUt8u8DrFDGj8emouoLtK26qk8D54zr",
+        "symbol": "AXIS",
+        "currentValueUsd": 0.28878461762370833,
+        "stressedValueUsd": 0.14836309730418015,
+        "lossUsd": 0.14042152031952818,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "DAephZiN7QDSV4ZUd88PNnDfjA15fboNjxyTPz7axqGX",
+        "symbol": "GOKU",
+        "currentValueUsd": 0.33673448445,
+        "stressedValueUsd": 0.1997812012909967,
+        "lossUsd": 0.1369532831590033,
+        "lossPct": 40.67100029350834
+      },
+      {
+        "assetId": "CGLEPfrdrRyNFBu17XPR1ewUDkK9Jrwu5xytXAbcon1Z",
+        "symbol": "UMF",
+        "currentValueUsd": 0.27801864790816766,
+        "stressedValueUsd": 0.14283208036282113,
+        "lossUsd": 0.13518656754534653,
+        "lossPct": 48.625
+      },
+      {
+        "assetId": "HiMSSzzwkZkrXJ4PGVJRdtfLaANeAztjjcgk5Dxe7Lwx",
+        "symbol": "HIMS",
+        "currentValueUsd": 0.3190681382392373,
+        "stressedValueUsd": 0.18984382866477179,
+        "lossUsd": 0.1292243095744655,
+        "lossPct": 40.50053706007245
+      },
+      {
+        "assetId": "4epk3XFebLCky1wSsu9uMoPG1Mwz5WDCFyvofnBfRvaa",
+        "symbol": "OJMAN",
+        "currentValueUsd": 0.3121190087686,
+        "stressedValueUsd": 0.18570634883570333,
+        "lossUsd": 0.12641265993289666,
+        "lossPct": 40.50142938478219
+      },
+      {
+        "assetId": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+        "symbol": "BRK.Bx",
+        "currentValueUsd": 0.3093324111521977,
+        "stressedValueUsd": 0.18405098871420011,
+        "lossUsd": 0.12528142243799756,
+        "lossPct": 40.50058057975587
+      },
+      {
+        "assetId": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+        "symbol": "USD1",
+        "currentValueUsd": 0.39856730404,
+        "stressedValueUsd": 0.2789971066029541,
+        "lossUsd": 0.11957019743704587,
+        "lossPct": 30.000001561855626
+      },
+      {
+        "assetId": "XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2",
+        "symbol": "MCDx",
+        "currentValueUsd": 0.29155615053661366,
+        "stressedValueUsd": 0.17347505740992442,
+        "lossUsd": 0.11808109312668924,
+        "lossPct": 40.50029227967208
+      },
+      {
+        "assetId": "GVPeZvZHMs3L3qunYjehqPhBLG2rjXE3MLdUc7P2TR6t",
+        "symbol": "KIT",
+        "currentValueUsd": 0.26672834315589,
+        "stressedValueUsd": 0.15870215773997337,
+        "lossUsd": 0.10802618541591665,
+        "lossPct": 40.5004523095547
+      },
+      {
+        "assetId": "8ru8EnAh6g8S2rQWji5xtvbGzh7p8v66hrtkAa85Cvxz",
+        "symbol": "USDC",
+        "currentValueUsd": 1.0082183765,
+        "stressedValueUsd": 0.9779718247872345,
+        "lossUsd": 0.03024655171276534,
+        "lossPct": 3.0000000414359977
+      },
+      {
+        "assetId": "RAHUXr2dBY7Qu6cURrmc73xqoWMGQR1BzB3LVSDQLQc",
+        "symbol": "BUFFETT",
+        "currentValueUsd": 0.0020932835119182,
+        "stressedValueUsd": 0.0011757771385685158,
+        "lossUsd": 0.0009175063733496843,
+        "lossPct": 43.83096547246573
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "coingecko-wallet-balances",
+      "source": "coingecko",
+      "subject": "F7p3dFrjRTbtRp8FRF6qHLomXbKRBzpvBLjtQcfcgmNe",
+      "endpoint": "/onchain/wallets/{address}/balances?networks=solana&per_page=100",
+      "observedAt": "2026-12-10T13:35:36.813Z",
+      "digest": "7dfa05649e7b377bdde2e6998fb97b6f26ec23d0d454bea09aca70a80e459376",
+      "note": "500 Solana holdings observed through CoinGecko wallet balances across 5 page(s); upstream reports 2177 total holdings"
+    },
+    {
+      "id": "coingecko-token-batch",
+      "source": "coingecko",
+      "subject": "So11111111111111111111111111111111111111112,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v,2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH,Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB,2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo,ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB",
+      "endpoint": "/onchain/networks/solana/tokens/multi/{addresses}?include=top_pools&include_composition=true",
+      "observedAt": "2026-12-10T13:35:36.813Z",
+      "digest": "a8a610f21bdd0b4b2eeb9baaebce54adf26070c5710dfba19e85d127e804d3e6",
+      "note": "100/100 selected mints matched CoinGecko token records with top-pool metadata"
+    },
+    {
+      "id": "jupiter-execution-quotes",
+      "source": "jupiter",
+      "subject": "USDG,SOL,PYUSD,OUSD,CASH,DONALD",
+      "endpoint": "/swap/v1/quote exact-in full-position quotes to USDC",
+      "observedAt": "2026-12-10T13:35:36.813Z",
+      "digest": "2e157eb458783304d60bb1d64911c468195ad0e18b1ec059c686896d59d3085f",
+      "note": "6/6 top positions returned executable Jupiter routes; 0 explicitly had no tradable route"
+    },
+    {
+      "id": "riskgo-engine",
+      "source": "riskgo",
+      "subject": "stress",
+      "endpoint": "deterministic risk engine v0.1",
+      "observedAt": "2026-12-10T13:35:36.813Z",
+      "note": "Risk score, exit-impact estimate, concentration and stress outputs are reproducible from the evidence payload"
+    }
+  ],
+  "warnings": [
+    "Wallet has 2177 reported holdings; ingestion is currently capped at 500 fetched balances.",
+    "Very high holding count suggests institutional, program, vault, or operational inventory rather than a retail wallet; the score measures observable inventory risk, not economic ownership.",
+    "Wallet contains more than 100 token mints; analysis is limited to the highest-value 100 normalized balances."
+  ]
+}

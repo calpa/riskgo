@@ -202,6 +202,7 @@ export function analyzePortfolio(input: {
   assets: AssetPosition[];
   solBalance: number;
   tokenAccounts: number;
+  reportedTotalValueUsd?: number;
   truncated: boolean;
   evidence: PortfolioAnalysis["evidence"];
   warnings?: string[];
@@ -300,6 +301,8 @@ export function analyzePortfolio(input: {
       wallet: input.wallet,
       analyzedAt: new Date().toISOString(),
       totalValueUsd,
+      reportedTotalValueUsd: input.reportedTotalValueUsd,
+      measuredCoveragePct: input.reportedTotalValueUsd && input.reportedTotalValueUsd > 0 ? Math.min(100, (totalValueUsd / input.reportedTotalValueUsd) * 100) : undefined,
       solBalance: input.solBalance,
       tokenAccounts: input.tokenAccounts,
       pricedAssets: assets.filter((asset) => asset.verified && asset.priceUsd !== undefined).length,

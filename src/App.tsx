@@ -257,7 +257,7 @@ function Dashboard({ analysis, onReset }: { analysis: PortfolioAnalysis; onReset
         <div className="summary-card primary-card">
           <span>Measured portfolio value</span>
           <strong>{usd(total)}</strong>
-          <small>{analysis.summary.pricedAssets} priced assets · {analysis.summary.unpricedAssets} unverified</small>
+          <small>{analysis.summary.pricedAssets} priced assets · {analysis.summary.unpricedAssets} unverified{analysis.summary.measuredCoveragePct !== undefined ? ` · ${analysis.summary.measuredCoveragePct.toFixed(1)}% measured` : ""}</small>
         </div>
         <div className="summary-card risk-card">
           <span>Portfolio risk score</span>
@@ -375,6 +375,10 @@ export default function App() {
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
   useEffect(() => {
+    if (analysis) document.querySelector(".dashboard")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [analysis]);
+
+  useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const wallet = params.get("wallet");
     if (params.get("demo") === "1") {
@@ -455,7 +459,7 @@ export default function App() {
             <div className="hero-metric">
               <small>Coverage</small>
               <strong>52M+ tokens · 360+ networks</strong>
-              <p>Data by CoinGecko API. Solana positions observed through onchain wallet data, with RPC fallback.</p>
+              <p><a href="https://www.coingecko.com/en/api" target="_blank" rel="noreferrer">Data provided by CoinGecko</a>. Solana positions observed through onchain wallet data, with RPC fallback.</p>
             </div>
           </div>
         </div>
@@ -479,7 +483,7 @@ export default function App() {
 
       <footer>
         <span>RiskGo · analytics only, not financial advice</span>
-        <span>Data attribution: CoinGecko API · Built for Solana</span>
+        <span><a href="https://www.coingecko.com/en/api" target="_blank" rel="noreferrer">Data provided by CoinGecko</a> · Built for Solana</span>
       </footer>
     </div>
   );

@@ -284,6 +284,7 @@ export function readCoinGeckoWalletHoldings(payload: any): {
   tokenAccounts: number;
   solBalance: number;
   totalHoldings: number;
+  totalValueUsd?: number;
 } {
   const attributes = payload?.data?.attributes ?? {};
   const balances = Array.isArray(attributes.balances) ? attributes.balances : [];
@@ -316,7 +317,7 @@ export function readCoinGeckoWalletHoldings(payload: any): {
     holdings.set(mint, existing);
   }
 
-  return { holdings, tokenAccounts: balances.length, solBalance, totalHoldings: parseNumber(attributes.total_holdings) ?? balances.length };
+  return { holdings, tokenAccounts: balances.length, solBalance, totalHoldings: parseNumber(attributes.total_holdings) ?? balances.length, totalValueUsd: parseNumber(attributes.total_value_usd) };
 }
 
 function sanitizeStress(value: unknown): StressInput | undefined {
@@ -428,6 +429,7 @@ export async function analyzeWallet(env: Env, wallet: string, stressInput?: Stre
   let holdings = new Map<string, Holding>();
   let tokenAccounts = 0;
   let solBalance = 0;
+  let reportedTotalValueUsd: number | undefined;
   let acquisitionEvidence: EvidenceRecord;
 
   try {
@@ -436,7 +438,9 @@ export async function analyzeWallet(env: Env, wallet: string, stressInput?: Stre
     holdings = parsed.holdings;
     tokenAccounts = parsed.totalHoldings;
     solBalance = parsed.solBalance;
+    reportedTotalValueUsd = parsed.totalValueUsd;
     if (walletResult.inputTruncated) warnings.push(`Wallet has ${walletResult.totalHoldings ?? "more"} reported holdings; ingestion is currently capped at ${parsed.tokenAccounts} fetched balances.`);
+    if ((walletResult.totalHoldings ?? 0) >= 1000) warnings.push("Very high holding count suggests institutional, program, vault, or operational inventory rather than a retail wallet; the score measures observable inventory risk, not economic ownership.");
     acquisitionEvidence = {
       id: "coingecko-wallet-balances",
       source: "coingecko",
@@ -569,7 +573,7 @@ export async function analyzeWallet(env: Env, wallet: string, stressInput?: Stre
     },
   ];
 
-  if (truncated) warnings.push(`Wallet contains more than ${MAX_TOKENS} token mints; analysis is limited to the first ${MAX_TOKENS} normalized balances.`);
+  if (truncated) warnings.push(`Wallet contains more than ${MAX_TOKENS} token mints; analysis is limited to the highest-value ${MAX_TOKENS} normalized balances.`);
   const missing = mints.length - tokenItems.length;
   if (missing > 0) warnings.push(`${missing} token mint${missing === 1 ? "" : "s"} did not resolve to detailed CoinGecko token/pool records; wallet-level balance data was used where available.`);
 
@@ -578,6 +582,7 @@ export async function analyzeWallet(env: Env, wallet: string, stressInput?: Stre
     assets,
     solBalance,
     tokenAccounts,
+    reportedTotalValueUsd,
     truncated,
     evidence,
     warnings,
@@ -611,7 +616,7 @@ export default {
         return json(await analyzeWallet(env, address, sanitizeStress(body.stressInput)));
       } catch (cause) {
         const message = cause instanceof Error ? cause.message : "Unknown analysis failure";
-        const status = message.includes("COINGECKO_API_KEY") ? 503 : 502;
+        const status = message.includes("COINGECKO_API_KEY") ? 503 : message.startsWith("Wallet has no") ? 422 : 502;
         return error(status, "Wallet analysis failed", message);
       }
     }

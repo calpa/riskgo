@@ -1,0 +1,44 @@
+[
+  {
+    "id": "retail-long-tail-spam",
+    "address": "4kg8oh3jdNtn7j2wcS7TrUua31AgbLzDVkBZgTAe44aF",
+    "archetype": "small retail wallet with long-tail assets, LP positions, dust, and spam-like unsupported mints",
+    "source": "previously validated live sample wallet",
+    "expected": "success; heterogeneous assets; unverified assets visible as a risk cluster"
+  },
+  {
+    "id": "exchange-cold-wallet",
+    "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "archetype": "large institutional/labeled exchange cold wallet",
+    "source": "Arkham public worked example: Binance-labeled Solana cold wallet",
+    "expected": "success or explicit bounded truncation; tests pagination, batching, majors, and large-wallet latency"
+  },
+  {
+    "id": "high-volume-fee-account",
+    "address": "F7p3dFrjRTbtRp8FRF6qHLomXbKRBzpvBLjtQcfcgmNe",
+    "archetype": "high-volume public fee/relayer account",
+    "source": "Codex public wallet-tracker example labeled as Relay fee account",
+    "expected": "success; validates low-diversity operational accounts and evidence behavior"
+  },
+  {
+    "id": "program-authority",
+    "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+    "archetype": "Raydium Authority V4 program/authority account rather than a normal user wallet",
+    "source": "Solscan API documentation account-metadata example",
+    "expected": "success, empty result, or explicit unsupported-wallet failure; tests non-retail account semantics"
+  },
+  {
+    "id": "probably-empty-wallet",
+    "address": "RiskGoe111111111111111111111111111111111",
+    "archetype": "synthetically valid-looking unused address",
+    "source": "local negative control",
+    "expected": "graceful empty-wallet error, never a fabricated zero-risk portfolio"
+  },
+  {
+    "id": "invalid-address",
+    "address": "not-a-solana-wallet",
+    "archetype": "malformed input",
+    "source": "local negative control",
+    "expected": "HTTP 400 validation error before any upstream API call"
+  }
+]

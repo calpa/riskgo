@@ -96,6 +96,8 @@ export interface PortfolioSummary {
   wallet: string;
   analyzedAt: string;
   totalValueUsd: number;
+  reportedTotalValueUsd?: number;
+  measuredCoveragePct?: number;
   solBalance: number;
   tokenAccounts: number;
   pricedAssets: number;

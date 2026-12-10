@@ -1,23 +1,87 @@
 # RiskGo
 
-Verifiable risk intelligence for long-tail Solana assets.
+**Verifiable risk intelligence for long-tail Solana assets.**
 
-RiskGo scans a Solana wallet, reconciles token holdings with CoinGecko onchain market and pool evidence, then quantifies liquidity, concentration, verification, and stress-loss risk through a deterministic risk engine. The product thesis is financial infrastructure rather than another trading bot: **if liquidity disappears, how much of the paper value can actually be recovered?**
+Live app: https://riskgo.calpa.workers.dev
 
-Built for the CoinGecko API × Superteam Long Tail Solana Hackathon.
+RiskGo scans a Solana wallet, reconciles token holdings with CoinGecko onchain market and pool evidence, validates exit cost with executable-route quotes where available, then quantifies liquidity, concentration, verification, and stress-loss risk through a deterministic risk engine.
 
-## Current status
+The product thesis is financial infrastructure rather than another trading bot:
 
-Working MVP:
+> If liquidity disappears, how much of the paper value can actually be recovered?
 
-- React + Vite frontend
-- Cloudflare Worker API
-- CoinGecko Analyst wallet-balance integration
-- CoinGecko Solana token/pool enrichment
-- Solana RPC fallback for wallet token accounts
-- Deterministic concentration, liquidity, exit-impact, and stress-test scoring
-- Evidence-linked risk findings and demo portfolio
-- Shareable wallet scan URLs such as `/?wallet=<solana-address>`
+Built for the CoinGecko API × Superteam Long Tail Solana Hackathon, Trading & Financial Markets track.
+
+![RiskGo live scan](docs/screenshots/live-scan.png)
+
+## Demo paths
+
+Production landing page:
+
+```text
+https://riskgo.calpa.workers.dev
+```
+
+Real wallet scan:
+
+```text
+https://riskgo.calpa.workers.dev/?wallet=4kg8oh3jdNtn7j2wcS7TrUua31AgbLzDVkBZgTAe44aF
+```
+
+Deterministic demo portfolio:
+
+```text
+https://riskgo.calpa.workers.dev/?demo=1
+```
+
+## What the MVP does
+
+- Scans a Solana wallet without custody or signing
+- Groups core, long-tail, dust, and unsupported/unverified positions
+- Shows portfolio value, risk score, HHI concentration, top asset share, and default stress loss
+- Drills into asset-level evidence, pool composition, route venues, and verification gaps
+- Uses Jupiter exact-in full-position quotes as executable exit evidence where available
+- Provides interactive market-drawdown, liquidity-contraction, and stablecoin-depeg stress controls
+- Links committee findings to evidence records and payload digests
+- Exports a reproducible JSON risk report
+- Explicitly warns when large wallets are truncated or represent vault/operational inventory rather than user ownership
+
+## How CoinGecko API is used
+
+CoinGecko is the primary data source, not a decorative integration:
+
+1. `GET /onchain/wallets/{address}/balances?networks=solana` reads native SOL and SPL holdings, price, value, reserve, and token metadata.
+2. `GET /onchain/networks/solana/tokens/multi/{addresses}?include=top_pools&include_composition=true` enriches token mints with price, reserve, volume, market data, and pool composition.
+3. Missing CoinGecko token/pool coverage is treated as explicit verification-risk evidence instead of being hidden.
+4. Payload digests are exposed in the evidence registry so findings can be traced back to observed data.
+
+Data attribution: [Data provided by CoinGecko](https://www.coingecko.com/en/api).
+
+## How Solana is used
+
+- The input is a real Solana wallet address.
+- The primary scan reads Solana holdings through CoinGecko's Solana wallet-balance endpoint.
+- If that endpoint is unavailable, the Worker can fall back to Solana JSON-RPC `getBalance` and `getTokenAccountsByOwner` for SPL Token and Token-2022 programs.
+- Token mints, native SOL/WSOL behavior, SPL token decimals, and Solana executable liquidity routes are part of the risk model.
+- No custody, signing, automated trading, or proprietary smart contract is required for the MVP.
+
+## Architecture
+
+```text
+React dashboard
+  └── /api/analyze on Cloudflare Workers
+        ├── CoinGecko wallet balances, paginated and bounded
+        ├── CoinGecko token/pool enrichment, chunked at 50 mints
+        ├── Jupiter exact-in executable-route quotes for top verified positions
+        ├── optional Solana RPC fallback
+        └── deterministic TypeScript risk engine
+              ├── executable/pool exit-impact evidence
+              ├── liquidity coverage
+              ├── dominant-pool dependence
+              ├── portfolio HHI concentration
+              ├── verification gaps
+              └── stress-test loss estimate
+```
 
 ## Quick start
 
@@ -30,7 +94,8 @@ Edit `.dev.vars`:
 
 ```bash
 COINGECKO_API_KEY=your_analyst_or_pro_api_key
-# Optional but recommended for production fallback:
+COINGECKO_BASE_URL=https://pro-api.coingecko.com/api/v3
+# Optional fallback:
 # SOLANA_RPC_URL=https://your-private-solana-rpc-endpoint
 ```
 
@@ -46,12 +111,6 @@ Open:
 http://127.0.0.1:5173/?demo=1
 ```
 
-Live sample scan:
-
-```text
-http://127.0.0.1:5173/?wallet=4kg8oh3jdNtn7j2wcS7TrUua31AgbLzDVkBZgTAe44aF
-```
-
 ## Verification
 
 ```bash
@@ -60,31 +119,38 @@ npm test
 npm run build
 ```
 
-## Architecture
+Current regression coverage includes:
 
-```text
-React dashboard
-  └── /api/analyze
-        ├── CoinGecko wallet balances: /onchain/wallets/{address}/balances
-        ├── CoinGecko token/pool data: /onchain/networks/solana/tokens/multi/{addresses}
-        ├── optional Solana RPC fallback: getBalance + getTokenAccountsByOwner
-        └── deterministic risk engine
-              ├── liquidity coverage
-              ├── pool concentration
-              ├── AMM-style exit impact estimate
-              ├── portfolio HHI concentration
-              ├── verification gaps
-              └── stress-test loss estimate
+- deterministic risk-engine unit tests
+- worker parsing/normalization tests
+- recorded CoinGecko fixture tests with no network access
+- hostile stress-input bounds tests
+- Jupiter executable-quote benchmark script
+- multi-wallet live validation matrix
+
+Useful validation commands:
+
+```bash
+node scripts/benchmark-jupiter.mjs /tmp/riskgo-live.json docs/JUPITER_BENCHMARK.md
+node scripts/run-validation-matrix.mjs https://riskgo.calpa.workers.dev docs/WALLET_VALIDATION.md
 ```
+
+## Documentation
+
+- [Deep analysis and PDCA operating model](docs/DEEP_ANALYSIS.md)
+- [Risk methodology](docs/RISK_METHODOLOGY.md)
+- [Jupiter executable-quote benchmark](docs/JUPITER_BENCHMARK.md)
+- [Solana wallet validation matrix](docs/WALLET_VALIDATION.md)
+- [CoinGecko constraints and licensing notes](docs/DATA_CONSTRAINTS.md)
+- [Competitive positioning](docs/COMPETITIVE_POSITIONING.md)
+- [Demo rubric and three-minute script](docs/DEMO_RUBRIC.md)
+- [Post-hackathon product wedge](docs/PRODUCT_WEDGE.md)
 
 ## Important caveats
 
 - Analytics only; not financial advice.
 - Stress output is a scenario model, not a market prediction.
-- CoinGecko data usage must remain within the applicable API license. The hackathon key must not be used for unauthorized data resale.
+- Executable-route availability is time-varying evidence, not a guarantee of future liquidity.
+- CoinGecko data usage must remain within the applicable API license. The hackathon key must not be used for unauthorized data resale or redistribution.
 - Public Solana RPC endpoints can block serverless egress. Configure a private RPC endpoint for production-grade fallback.
-- Never commit `.dev.vars` or API keys.
-
-## Deep analysis
-
-See [docs/DEEP_ANALYSIS.md](docs/DEEP_ANALYSIS.md).
+- Never commit `.dev.vars`, `.env`, or API keys.
