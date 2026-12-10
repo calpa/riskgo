@@ -1,12 +1,15 @@
 import { analyzePortfolio } from "../src/lib/risk";
 import type { AssetClass, AssetPosition, EvidenceRecord, PoolEvidence, StressInput } from "../src/lib/types";
 import { demoAnalysis } from "./demo";
+import { agentReviewEvidence, runAgentReview } from "./agent-review";
 
 interface Env {
   COINGECKO_API_KEY?: string;
   COINGECKO_BASE_URL?: string;
   SOLANA_RPC_URL?: string;
   JUPITER_QUOTE_ENABLED?: string;
+  AGENT_REVIEW_ENABLED?: string;
+  AI?: Ai;
 }
 
 const TOKEN_PROGRAM = "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA";
@@ -42,6 +45,15 @@ function error(status: number, message: string, detail?: string): Response {
 
 type CachedPayload = { payload: any; expiresAt: number; staleUntil: number };
 const upstreamCache = new Map<string, CachedPayload>();
+const MAX_UPSTREAM_CACHE_ENTRIES = 250;
+
+function cacheUpstreamPayload(cacheKey: string, entry: CachedPayload) {
+  if (upstreamCache.size >= MAX_UPSTREAM_CACHE_ENTRIES) {
+    const oldestKey = upstreamCache.keys().next().value;
+    if (oldestKey) upstreamCache.delete(oldestKey);
+  }
+  upstreamCache.set(cacheKey, entry);
+}
 
 async function fetchJsonWithPolicy(options: {
   url: string;
@@ -77,7 +89,7 @@ async function fetchJsonWithPolicy(options: {
       }
       const payload = (await response.json()) as any;
       if (options.cacheTtlMs) {
-        upstreamCache.set(cacheKey, {
+        cacheUpstreamPayload(cacheKey, {
           payload,
           expiresAt: now + options.cacheTtlMs,
           staleUntil: now + (options.staleTtlMs ?? options.cacheTtlMs * 4),
@@ -661,7 +673,7 @@ export async function analyzeWallet(env: Env, wallet: string, stressInput?: Stre
   const missing = mints.length - tokenItems.length;
   if (missing > 0) warnings.push(`${missing} token mint${missing === 1 ? "" : "s"} did not resolve to detailed CoinGecko token/pool records; wallet-level balance data was used where available.`);
 
-  return analyzePortfolio({
+  const analysis = analyzePortfolio({
     wallet,
     assets,
     solBalance,
@@ -672,6 +684,12 @@ export async function analyzeWallet(env: Env, wallet: string, stressInput?: Stre
     warnings,
     stressInput: sanitizeStress(stressInput),
   });
+
+  const agentReview = await runAgentReview(env, analysis);
+  analysis.agentReview = agentReview;
+  const reviewEvidence = agentReviewEvidence(agentReview, observedAt);
+  if (reviewEvidence) analysis.evidence.push(reviewEvidence);
+  return analysis;
 }
 
 export default {

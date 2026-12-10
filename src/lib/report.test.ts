@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { analyzePortfolio } from "./risk";
 import { buildRiskReport, REPORT_SCHEMA_VERSION, RISK_MODEL_VERSION } from "./report";
-import type { AssetPosition } from "./types";
+import type { AgentReviewResult, AssetPosition } from "./types";
 
 const position: AssetPosition = {
   id: "mint",
@@ -43,6 +43,35 @@ describe("risk report schema", () => {
     expect(report.analysis.assetRisks).toHaveLength(1);
     expect(report.analysis.findings.length).toBeGreaterThan(0);
     expect(report.analysis.evidence[0].digest).toBe("abc123");
+  });
+
+  it("embeds agent-review dispositions and digests when present", () => {
+    const analysis = fixtureAnalysis();
+    const agentReview: AgentReviewResult = {
+      status: "completed",
+      provider: "cloudflare-workers-ai",
+      model: "@cf/meta/llama-3.1-8b-instruct-fast",
+      reviewerCount: 3,
+      latencyMs: 1200,
+      promptDigest: "prompt-digest",
+      responseDigest: "response-digest",
+      claims: [{
+        id: "data-quality-1",
+        lens: "data-quality",
+        claim: "Fixture coverage is partial but explicit.",
+        evidenceIds: ["fixture-evidence"],
+        confidence: "medium",
+        severity: "watch",
+        disposition: "accepted",
+      }],
+      disagreements: [],
+      warnings: [],
+      transcripts: [],
+    };
+    analysis.agentReview = agentReview;
+    const report = buildRiskReport(analysis);
+    expect(report.analysis.agentReview?.responseDigest).toBe("response-digest");
+    expect(report.analysis.agentReview?.claims[0].disposition).toBe("accepted");
   });
 
   it("does not include secret configuration values", () => {

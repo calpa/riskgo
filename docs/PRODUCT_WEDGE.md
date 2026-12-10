@@ -1,6 +1,6 @@
 # Post-hackathon product wedge decision
 
-Date: 2026-12-10. This is a provisional strategic decision from competitive and technical analysis; it still requires customer interviews before significant post-hackathon investment.
+Date: 2026-12-11. This is the current strategic decision from competitive and technical analysis. Customer interviews have not yet been performed, so the decision is a bounded experiment rather than proof of willingness to pay.
 
 ## Decision
 
@@ -51,7 +51,7 @@ for funds, DAOs, market makers, researchers, and wallet/security products.
 - custom evidence retention
 - enterprise licensing review for data redistribution
 
-## Validation questions before committing
+## Validation questions for the first customer-discovery sprint
 
 1. Who has the urgent budget: DAO treasury manager, fund risk officer, wallet provider, market maker, or researcher?
 2. Is the buyer trying to avoid loss, satisfy compliance/internal review, or monitor positions continuously?
@@ -60,9 +60,12 @@ for funds, DAOs, market makers, researchers, and wallet/security products.
 5. Would they pay for API access, alerts, PDF/JSON reports, or a dashboard?
 6. Does the intended output redistribute CoinGecko data in a way requiring custom licensing?
 
-## Immediate post-hackathon experiment
+## Immediate post-hackathon validation experiment
 
-Interview 5 users across:
+The executable interview script, scoring rubric, decision gates, and evidence-log template now live in [`CUSTOMER_DISCOVERY_PLAN.md`](CUSTOMER_DISCOVERY_PLAN.md).
+
+
+Interview 5 users across the following segments. This validation is a new post-decision experiment, not a claim that customer evidence already exists:
 
 - 2 DAO/fund treasury operators
 - 1 active long-tail trader

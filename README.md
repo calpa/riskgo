@@ -16,9 +16,11 @@ Built for the CoinGecko API × Superteam Long Tail Solana Hackathon, Trading & F
 
 ![RiskGo landing page](docs/screenshots/landing.png)
 
+![Workers AI critic loop](docs/screenshots/agent-review.png)
+
 ## Demo paths
 
-Narrated demo video (2 minutes 36 seconds):
+Narrated demo video (2 minutes 49 seconds):
 
 ```text
 https://github.com/calpa/riskgo/blob/main/docs/demo/riskgo-demo.mp4
@@ -51,7 +53,8 @@ https://riskgo.calpa.workers.dev/?demo=1
 - Uses Jupiter exact-in full-position quotes as executable exit evidence where available
 - Provides interactive market-drawdown, liquidity-contraction, and stablecoin-depeg stress controls
 - Links committee findings to evidence records and payload digests
-- Exports a reproducible JSON risk report
+- Runs a bounded Workers AI reviewer + adversarial-critic loop that must cite valid evidence IDs
+- Exports a reproducible JSON risk report, including agent-review digests and claim dispositions
 - Explicitly warns when large wallets are truncated or represent vault/operational inventory rather than user ownership
 
 ## How CoinGecko API is used
@@ -82,13 +85,19 @@ React dashboard
         ├── CoinGecko token/pool enrichment, chunked at 50 mints
         ├── Jupiter exact-in executable-route quotes for top verified positions
         ├── optional Solana RPC fallback
-        └── deterministic TypeScript risk engine
-              ├── executable/pool exit-impact evidence
-              ├── liquidity coverage
-              ├── dominant-pool dependence
-              ├── portfolio HHI concentration
-              ├── verification gaps
-              └── stress-test loss estimate
+        ├── deterministic TypeScript risk engine
+        │     ├── executable/pool exit-impact evidence
+        │     ├── liquidity coverage
+        │     ├── dominant-pool dependence
+        │     ├── portfolio HHI concentration
+        │     ├── verification gaps
+        │     └── stress-test loss estimate
+        └── bounded Workers AI review loop
+              ├── liquidity microstructure reviewer
+              ├── concentration/behavior reviewer
+              ├── data-quality reviewer
+              ├── adversarial critic
+              └── deterministic citation validation
 ```
 
 ## Quick start
@@ -105,7 +114,11 @@ COINGECKO_API_KEY=your_analyst_or_pro_api_key
 COINGECKO_BASE_URL=https://pro-api.coingecko.com/api/v3
 # Optional fallback:
 # SOLANA_RPC_URL=https://your-private-solana-rpc-endpoint
+# Optional escape hatch for Workers AI review:
+# AGENT_REVIEW_ENABLED=false
 ```
+
+The Workers AI reviewer/critic loop uses the `AI` binding declared in `wrangler.jsonc`; no model-provider secret is required.
 
 Run locally:
 
@@ -131,6 +144,7 @@ Current regression coverage includes:
 
 - deterministic risk-engine unit tests
 - worker parsing/normalization tests
+- Workers AI citation-validation and failure-fallback tests
 - recorded CoinGecko fixture tests with no network access
 - hostile stress-input bounds tests
 - Jupiter executable-quote benchmark script
@@ -175,9 +189,12 @@ curl -X POST https://riskgo.calpa.workers.dev/api/analyze \
 - [CoinGecko Solana coverage matrix](docs/COVERAGE_MATRIX.md)
 - [Competitive positioning](docs/COMPETITIVE_POSITIONING.md)
 - [Demo rubric and three-minute script](docs/DEMO_RUBRIC.md)
+- [Demo video validation](docs/DEMO_VALIDATION.md)
 - [Submission copy](docs/SUBMISSION.md)
 - [Post-hackathon product wedge](docs/PRODUCT_WEDGE.md)
-- [Committee review architecture](docs/COMMITTEE_REVIEW.md)
+- [Customer discovery plan](docs/CUSTOMER_DISCOVERY_PLAN.md)
+- [Committee and agent-review architecture](docs/COMMITTEE_REVIEW.md)
+- [Workers AI agent-review validation](docs/AGENT_REVIEW_VALIDATION.md)
 - [Production hardening](docs/PRODUCTION_HARDENING.md)
 
 ## Important caveats
@@ -185,6 +202,7 @@ curl -X POST https://riskgo.calpa.workers.dev/api/analyze \
 - Analytics only; not financial advice.
 - Stress output is a scenario model, not a market prediction.
 - Executable-route availability is time-varying evidence, not a guarantee of future liquidity.
+- Workers AI outputs are interpretive review claims, not numerical authority; deterministic TypeScript outputs control scores and stress results.
 - CoinGecko data usage must remain within the applicable API license. The hackathon key must not be used for unauthorized data resale or redistribution.
 - Public Solana RPC endpoints can block serverless egress. Configure a private RPC endpoint for production-grade fallback.
 - Never commit `.dev.vars`, `.env`, or API keys.

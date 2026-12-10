@@ -18,6 +18,7 @@ The embedded analysis includes:
 - normalized asset inputs, including amount, price, reserve, volume, pool composition, executable-route impact, and verification state
 - asset risk outputs and reasons
 - committee findings with evidence IDs
+- optional Workers AI agent-review results, including reviewer/critic model identifiers, claim dispositions, critic rationale/disagreements, prompt/response digests, bounded raw response text, retry flags, latency, and token usage by lens
 - stress inputs and per-asset stress outputs
 - evidence records with endpoint, observation timestamp, notes, and SHA-256 payload digests where available
 - warnings

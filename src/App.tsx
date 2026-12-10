@@ -1,7 +1,7 @@
 import { ChangeEvent, FormEvent, useEffect, useMemo, useState } from "react";
 import { DEFAULT_STRESS_INPUT, runStressTest } from "./lib/risk";
 import { buildRiskReport } from "./lib/report";
-import type { AssetPosition, AssetRisk, ApiError, CommitteeFinding, PortfolioAnalysis, RiskBand, StressInput } from "./lib/types";
+import type { AgentReviewResult, AssetPosition, AssetRisk, ApiError, CommitteeFinding, PortfolioAnalysis, RiskBand, StressInput } from "./lib/types";
 
 const SAMPLE_WALLET = "4kg8oh3jdNtn7j2wcS7TrUua31AgbLzDVkBZgTAe44aF";
 
@@ -172,6 +172,58 @@ function FindingCard({ finding }: { finding: CommitteeFinding }) {
   );
 }
 
+function AgentReviewPanel({ review }: { review?: AgentReviewResult }) {
+  if (!review) return null;
+  const usageTokens = review.transcripts.reduce((sum, transcript) => sum + (transcript.usageTokens ?? 0), 0);
+  const shortModel = (model: string) => model.split("/").pop() ?? model;
+  const modelLabel = review.criticModel && review.criticModel !== review.model
+    ? `${shortModel(review.model)} + ${shortModel(review.criticModel)} critic`
+    : shortModel(review.model);
+  return (
+    <section className="panel agent-review-panel">
+      <div className="section-heading compact">
+        <div>
+          <span className="eyebrow">Agent review</span>
+          <h2>Workers AI critic loop</h2>
+        </div>
+        <span className={`agent-status agent-status-${review.status}`}>{review.status}</span>
+      </div>
+      <div className="agent-meta">
+        <span>{review.reviewerCount} reviewers + critic</span>
+        <span>{review.latencyMs}ms</span>
+        <span>{usageTokens ? `${usageTokens.toLocaleString()} model tokens` : "token usage unavailable"}</span>
+        <span>{modelLabel}</span>
+      </div>
+      {review.warnings.length > 0 && (
+        <div className="agent-warnings">
+          {review.warnings.slice(0, 3).map((warning) => <p key={warning}>{warning}</p>)}
+        </div>
+      )}
+      {review.claims.length > 0 ? (
+        <div className="agent-claims">
+          {review.claims.map((claim) => (
+            <article className={`agent-claim agent-claim-${claim.disposition}`} key={claim.id}>
+              <div className="agent-claim-top">
+                <span>{claim.lens.replaceAll("-", " ")}</span>
+                <strong>{claim.disposition}</strong>
+              </div>
+              <p>{claim.claim}</p>
+              <div className="evidence-links">Evidence: {claim.evidenceIds.map((id) => <code key={id}>{id}</code>)}</div>
+              {claim.criticRationale && <small>Critic: {claim.criticRationale}</small>}
+            </article>
+          ))}
+        </div>
+      ) : <p className="method-note">No citation-valid agent claims were published. Deterministic committee output remains authoritative.</p>}
+      {review.disagreements.length > 0 && (
+        <div className="agent-disagreements">
+          <strong>Critic disagreements</strong>
+          {review.disagreements.map((item) => <p key={item}>{item}</p>)}
+        </div>
+      )}
+    </section>
+  );
+}
+
 function StressPanel({ analysis, stressInput, setStressInput }: { analysis: PortfolioAnalysis; stressInput: StressInput; setStressInput: (input: StressInput) => void }) {
   const stress = useMemo(() => runStressTest(analysis.assets, analysis.assetRisks, stressInput), [analysis, stressInput]);
   const update = (key: keyof StressInput) => (event: ChangeEvent<HTMLInputElement>) => {
@@ -322,6 +374,8 @@ function Dashboard({ analysis, onReset }: { analysis: PortfolioAnalysis; onReset
             </div>
           </section>
 
+          <AgentReviewPanel review={analysis.agentReview} />
+
           <section className="panel evidence-panel">
             <span className="eyebrow">Evidence registry</span>
             <h2>Every conclusion links back to data</h2>
@@ -341,7 +395,7 @@ function Dashboard({ analysis, onReset }: { analysis: PortfolioAnalysis; onReset
           <section className="panel methodology">
             <span className="eyebrow">Methodology</span>
             <h2>Deterministic first, LLM second</h2>
-            <p>RiskGo calculates concentration, exit impact, liquidity coverage and stress losses in deterministic code. Agent lenses interpret those outputs independently, while every claim must cite Solana RPC or CoinGecko evidence.</p>
+            <p>RiskGo calculates concentration, exit impact, liquidity coverage and stress losses in deterministic code. Workers AI reviewer lenses independently interpret those outputs; every published claim must cite a valid evidence ID, and critic disagreement is shown instead of hidden.</p>
             <div className="risk-table">
               {analysis.assetRisks.slice(0, 5).map((risk) => {
                 const asset = analysis.assets.find((item) => item.id === risk.assetId);
@@ -448,6 +502,7 @@ export default function App() {
             <div className="terminal-line"><span>liquidity auditor</span><strong>exit impact verified</strong></div>
             <div className="terminal-line"><span>concentration auditor</span><strong>HHI cross-check</strong></div>
             <div className="terminal-line"><span>market verifier</span><strong>CoinGecko evidence</strong></div>
+            <div className="terminal-line"><span>adversarial critic</span><strong>Workers AI review</strong></div>
             <div className="terminal-line"><span>stress tester</span><strong>recovery estimate</strong></div>
             <div className="hero-metric">
               <small>Coverage</small>

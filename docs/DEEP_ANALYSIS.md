@@ -1,5 +1,7 @@
 # RiskGo deep analysis
 
+This document preserves the initial PDCA analysis and product reasoning. Some “current gap” statements are historical and have since been resolved; use `README.md`, `docs/WALLET_VALIDATION.md`, `docs/JUPITER_BENCHMARK.md`, `docs/COMMITTEE_REVIEW.md`, and `docs/AGENT_REVIEW_VALIDATION.md` for current implementation status.
+
 ## 1. Product thesis
 
 RiskGo is not a trading bot, DEX aggregator, or alpha-signal product. It is risk infrastructure for assets whose paper value can diverge sharply from recoverable value.

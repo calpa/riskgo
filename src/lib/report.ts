@@ -10,7 +10,7 @@ export function buildRiskReport(analysis: PortfolioAnalysis, generatedAt = new D
     modelVersion: RISK_MODEL_VERSION,
     reproduction: {
       method: "Run the deterministic risk engine over the asset positions, pool composition inputs, execution-impact inputs, stress inputs, and evidence manifest contained in this JSON document.",
-      numericAuthority: "deterministic engine outputs; committee text is interpretive and second-pass reviewed",
+      numericAuthority: "deterministic engine outputs; deterministic committee text and Workers AI claims are interpretive and evidence-reviewed",
       steps: [
         "Normalize asset positions and pool/execution evidence from analysis.assets.",
         "Run scoreAsset for each asset and compare with analysis.assetRisks.",

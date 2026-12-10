@@ -4,6 +4,10 @@
   "compatibility_date": "2026-11-30",
   "main": "./worker/index.ts",
   "upload_source_maps": true,
+  "ai": {
+    "binding": "AI",
+    "remote": true
+  },
   "observability": {
     "enabled": true,
     "traces": {

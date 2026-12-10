@@ -1,6 +1,6 @@
 # Superteam Earn submission copy
 
-This file is copy-paste source material for the final Long Tail submission form. Replace the video placeholder only after recording and publishing the real demo video.
+This file is copy-paste source material for the final Long Tail submission form. The demo video link below is already recorded, committed, and publicly accessible in this repository.
 
 ## Project name
 
@@ -34,7 +34,7 @@ The repository is public. Before publication, the final credential audit found n
 
 ## Demo video
 
-Public repository video (2 minutes 36 seconds, narrated):
+Public repository video (2 minutes 49 seconds, narrated):
 
 https://github.com/calpa/riskgo/blob/main/docs/demo/riskgo-demo.mp4
 
@@ -44,7 +44,7 @@ Recommended before final submission: review the video once, then optionally uplo
 
 ## Short description
 
-RiskGo scans a Solana wallet, reconciles token holdings with CoinGecko onchain market and pool evidence, validates exit cost with executable-route quotes where available, and quantifies liquidity, concentration, verification, and stress-loss risk through a deterministic risk engine.
+RiskGo scans a Solana wallet, reconciles token holdings with CoinGecko onchain market and pool evidence, validates exit cost with executable-route quotes where available, and quantifies liquidity, concentration, verification, and stress-loss risk through a deterministic risk engine. A bounded Workers AI reviewer and adversarial-critic loop then interprets the evidence without changing the deterministic numbers.
 
 Instead of asking whether a token will go up, RiskGo asks a more useful risk question: if liquidity disappears, how much of the paper value can actually be recovered?
 
@@ -61,6 +61,7 @@ The production MVP includes:
 - asset-level drill-down with reserve, volume, composition, coverage, and route evidence
 - Jupiter exact-in executable-route validation for selected positions
 - deterministic portfolio scoring and interactive stress testing
+- a bounded Workers AI reviewer and adversarial-critic loop with evidence-citation validation
 - explicit treatment of unsupported/unverified assets instead of hiding them
 - evidence records with timestamps, endpoints, notes, and payload digests
 - downloadable reproducible JSON reports
@@ -91,6 +92,7 @@ For long-tail assets, displayed portfolio value can overstate recoverable value 
 
 1. `docs/screenshots/landing.png` — landing page and scan entry point
 2. `docs/screenshots/live-scan.png` — production scan of a real long-tail wallet with risk score, stress loss, grouped positions, committee findings, and evidence drill-down
+3. `docs/screenshots/agent-review.png` — Workers AI reviewer/critic loop with claim dispositions, citations, latency, and token usage
 
 ## Validation evidence
 
@@ -99,6 +101,8 @@ For long-tail assets, displayed portfolio value can overstate recoverable value 
 - `docs/JUPITER_BENCHMARK.md` — institutional-scale executable-route benchmark
 - `docs/JUPITER_BENCHMARK_RETAIL.md` — retail-wallet executable-route benchmark
 - `docs/CALIBRATION_LOG.md` — model changes linked to measured benchmark residuals
+- `docs/AGENT_REVIEW_VALIDATION.md` — Workers AI reviewer/critic production validation and token/latency bounds
+- `docs/DEMO_VALIDATION.md` — technical/frame validation for the committed narrated demo video
 - `docs/RISK_METHODOLOGY.md` — risk methodology and limitations
 
 ## Important disclaimer

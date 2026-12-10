@@ -124,6 +124,28 @@ input[type="range"] { width: 100%; accent-color: var(--cyan); }
 .severity-critical { color: #fecdd3; background: rgba(251, 113, 133, .16); }
 .agent-name { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; }
 .finding p { color: #aebad0; font-size: 13px; line-height: 1.55; margin-bottom: 10px; }
+.agent-review-panel { border-color: rgba(34, 211, 238, .2); }
+.agent-status { padding: 4px 9px; border-radius: 999px; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; font-weight: 800; }
+.agent-status-completed { color: #bbf7d0; background: rgba(52, 211, 153, .14); }
+.agent-status-degraded { color: #fde68a; background: rgba(250, 204, 21, .13); }
+.agent-status-disabled, .agent-status-failed { color: #fecdd3; background: rgba(251, 113, 133, .14); }
+.agent-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 13px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; }
+.agent-meta span { padding: 4px 7px; border-radius: 999px; background: rgba(255,255,255,.045); }
+.agent-warnings { display: grid; gap: 6px; margin-bottom: 12px; }
+.agent-warnings p { margin: 0; color: #fde68a; font-size: 11px; line-height: 1.45; }
+.agent-claims { display: grid; gap: 10px; }
+.agent-claim { padding: 13px; border-radius: 16px; border: 1px solid rgba(148, 163, 184, .13); background: rgba(255,255,255,.032); }
+.agent-claim-accepted { border-color: rgba(52, 211, 153, .25); }
+.agent-claim-conflicted { border-color: rgba(250, 204, 21, .24); }
+.agent-claim-rejected { border-color: rgba(251, 113, 133, .25); opacity: .82; }
+.agent-claim-top { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 8px; font-size: 10px; text-transform: uppercase; letter-spacing: .08em; }
+.agent-claim-top span { color: var(--cyan); }
+.agent-claim-top strong { color: var(--muted); }
+.agent-claim p { color: #d7e0ef; font-size: 12px; line-height: 1.5; margin-bottom: 9px; }
+.agent-claim small { display: block; margin-top: 8px; color: var(--muted); font-size: 10px; line-height: 1.45; }
+.agent-disagreements { margin-top: 13px; padding-top: 12px; border-top: 1px solid var(--line); }
+.agent-disagreements strong { display: block; color: var(--yellow); font-size: 11px; margin-bottom: 7px; }
+.agent-disagreements p { color: var(--muted); font-size: 11px; line-height: 1.45; margin: 0 0 6px; }
 .evidence-links { display: flex; flex-wrap: wrap; gap: 6px; color: var(--muted); font-size: 11px; }
 code { padding: 3px 6px; border-radius: 6px; background: rgba(34, 211, 238, .08); color: #a5f3fc; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; }
 .evidence-panel h2, .methodology h2 { margin-bottom: 14px; }

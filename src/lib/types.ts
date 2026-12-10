@@ -52,7 +52,7 @@ export interface AssetRisk {
 
 export interface EvidenceRecord {
   id: string;
-  source: "solana-rpc" | "coingecko" | "jupiter" | "riskgo";
+  source: "solana-rpc" | "coingecko" | "jupiter" | "riskgo" | "workers-ai";
   subject: string;
   endpoint: string;
   observedAt: string;
@@ -67,6 +67,48 @@ export interface CommitteeFinding {
   title: string;
   detail: string;
   evidenceIds: string[];
+}
+
+export type AgentReviewLens = "liquidity-microstructure" | "concentration-and-behavior" | "data-quality" | "adversarial-critic";
+export type AgentReviewDisposition = "accepted" | "conflicted" | "rejected";
+
+export interface AgentReviewClaim {
+  id: string;
+  lens: Exclude<AgentReviewLens, "adversarial-critic">;
+  claim: string;
+  evidenceIds: string[];
+  confidence: "low" | "medium" | "high";
+  severity: "info" | "watch" | "warning" | "critical";
+  disposition: AgentReviewDisposition;
+  criticRationale?: string;
+}
+
+export interface AgentReviewTranscript {
+  lens: AgentReviewLens;
+  model: string;
+  promptDigest: string;
+  responseDigest?: string;
+  latencyMs: number;
+  usageTokens?: number;
+  responseExcerpt?: string;
+  responseText?: string;
+  retriedAfterFailure?: boolean;
+  error?: string;
+}
+
+export interface AgentReviewResult {
+  status: "completed" | "degraded" | "disabled" | "failed";
+  provider: "cloudflare-workers-ai";
+  model: string;
+  criticModel?: string;
+  reviewerCount: number;
+  latencyMs: number;
+  promptDigest: string;
+  responseDigest?: string;
+  claims: AgentReviewClaim[];
+  disagreements: string[];
+  warnings: string[];
+  transcripts: AgentReviewTranscript[];
 }
 
 export interface StressInput {
@@ -118,6 +160,7 @@ export interface PortfolioAnalysis {
   stress: StressResult;
   evidence: EvidenceRecord[];
   warnings: string[];
+  agentReview?: AgentReviewResult;
 }
 
 export interface ApiError {

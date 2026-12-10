@@ -9,7 +9,7 @@ RiskGo separates deterministic calculation from interpretation:
 1. CoinGecko supplies wallet balances, token metadata, market data, top-pool metadata, and reserve/volume evidence.
 2. Jupiter supplies optional exact-in executable-route quotes for the largest verified positions.
 3. The deterministic TypeScript engine calculates scores, concentration, exit-impact inputs, and stress losses.
-4. Committee findings are explanations generated from deterministic outputs. They must link back to evidence IDs and must not introduce new numeric claims.
+4. Committee findings and Workers AI reviewer claims are interpretations of deterministic outputs. They must link back to evidence IDs; agents cannot modify scores, prices, exit impact, or stress calculations.
 
 ## Asset inputs
 
