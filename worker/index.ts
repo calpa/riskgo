@@ -177,7 +177,7 @@ export function normalizePools(tokenItem: any, included: any[]): PoolEvidence[] 
     });
 }
 
-async function fetchCoinGeckoTokens(env: Env, mints: string[]): Promise<{ payload: any; endpoint: string }> {
+async function fetchCoinGeckoTokenBatch(env: Env, mints: string[]): Promise<any> {
   const apiKey = env.COINGECKO_API_KEY;
   if (!apiKey) throw new Error("COINGECKO_API_KEY is not configured");
   const baseUrl = (env.COINGECKO_BASE_URL ?? "https://pro-api.coingecko.com/api/v3").replace(/\/$/, "");
@@ -190,23 +190,78 @@ async function fetchCoinGeckoTokens(env: Env, mints: string[]): Promise<{ payloa
     const body = await response.text().catch(() => "");
     throw new Error(`CoinGecko returned HTTP ${response.status}${body ? `: ${body.slice(0, 180)}` : ""}`);
   }
-  return { payload: await response.json(), endpoint: "/onchain/networks/solana/tokens/multi/{addresses}?include=top_pools&include_composition=true" };
+  return (await response.json()) as any;
 }
 
-async function fetchCoinGeckoWalletBalances(env: Env, wallet: string): Promise<{ payload: any; endpoint: string }> {
+async function fetchCoinGeckoTokens(env: Env, mints: string[]): Promise<{ payload: any; endpoint: string; batches: number }> {
+  const chunkSize = 50;
+  const chunks: string[][] = [];
+  for (let index = 0; index < mints.length; index += chunkSize) chunks.push(mints.slice(index, index + chunkSize));
+
+  const data: any[] = [];
+  const included: any[] = [];
+  const rawBatches: any[] = [];
+  for (const chunk of chunks) {
+    const payload = await fetchCoinGeckoTokenBatch(env, chunk);
+    rawBatches.push(payload);
+    if (Array.isArray(payload?.data)) data.push(...payload.data);
+    if (Array.isArray(payload?.included)) included.push(...payload.included);
+    if (chunks.length > 1) await sleep(150);
+  }
+
+  return {
+    payload: { data, included, riskgo_batch_count: rawBatches.length, riskgo_batches: rawBatches },
+    endpoint: "/onchain/networks/solana/tokens/multi/{addresses}?include=top_pools&include_composition=true",
+    batches: rawBatches.length,
+  };
+}
+
+async function fetchCoinGeckoWalletBalances(env: Env, wallet: string): Promise<{ payload: any; endpoint: string; pagesFetched: number; totalHoldings?: number; inputTruncated: boolean }> {
   const apiKey = env.COINGECKO_API_KEY;
   if (!apiKey) throw new Error("COINGECKO_API_KEY is not configured");
   const baseUrl = (env.COINGECKO_BASE_URL ?? "https://pro-api.coingecko.com/api/v3").replace(/\/$/, "");
-  const endpoint = `${baseUrl}/onchain/wallets/${wallet}/balances?networks=solana&per_page=100&sort=value_usd_desc`;
-  const response = await fetch(endpoint, {
-    headers: { accept: "application/json", "x-cg-pro-api-key": apiKey },
-    signal: AbortSignal.timeout(15_000),
-  });
-  if (!response.ok) {
-    const body = await response.text().catch(() => "");
-    throw new Error(`CoinGecko wallet balances returned HTTP ${response.status}${body ? `: ${body.slice(0, 180)}` : ""}`);
+  const perPage = 100;
+  const maxPages = 5;
+  const balances: any[] = [];
+  const rawPages: any[] = [];
+  let firstPayload: any;
+  let totalHoldings: number | undefined;
+
+  for (let page = 1; page <= maxPages; page += 1) {
+    const endpoint = `${baseUrl}/onchain/wallets/${wallet}/balances?networks=solana&per_page=${perPage}&page=${page}&sort=value_usd_desc`;
+    const response = await fetch(endpoint, {
+      headers: { accept: "application/json", "x-cg-pro-api-key": apiKey },
+      signal: AbortSignal.timeout(15_000),
+    });
+    if (!response.ok) {
+      const body = await response.text().catch(() => "");
+      throw new Error(`CoinGecko wallet balances returned HTTP ${response.status}${body ? `: ${body.slice(0, 180)}` : ""}`);
+    }
+    const payload = (await response.json()) as any;
+    firstPayload ??= payload;
+    rawPages.push(payload);
+    const attributes = payload?.data?.attributes ?? {};
+    totalHoldings = parseNumber(attributes.total_holdings) ?? totalHoldings;
+    const pageBalances = Array.isArray(attributes.balances) ? attributes.balances : [];
+    balances.push(...pageBalances);
+    if (!pageBalances.length || pageBalances.length < perPage || (totalHoldings !== undefined && balances.length >= totalHoldings)) break;
+    await sleep(150);
   }
-  return { payload: await response.json(), endpoint: "/onchain/wallets/{address}/balances?networks=solana&per_page=100" };
+
+  const combined = JSON.parse(JSON.stringify(firstPayload ?? { data: { attributes: {} } }));
+  combined.data ??= { attributes: {} };
+  combined.data.attributes ??= {};
+  combined.data.attributes.balances = balances;
+  combined.riskgo_pages_fetched = rawPages.length;
+  combined.riskgo_input_truncated = totalHoldings !== undefined && balances.length < totalHoldings;
+
+  return {
+    payload: combined,
+    endpoint: `/onchain/wallets/{address}/balances?networks=solana&per_page=${perPage}`,
+    pagesFetched: rawPages.length,
+    totalHoldings,
+    inputTruncated: combined.riskgo_input_truncated,
+  };
 }
 
 type WalletMetadata = {
@@ -222,10 +277,11 @@ type WalletMetadata = {
 
 type Holding = { amount: number; accounts: number; decimals: number; wallet?: WalletMetadata };
 
-function readCoinGeckoWalletHoldings(payload: any): {
+export function readCoinGeckoWalletHoldings(payload: any): {
   holdings: Map<string, Holding>;
   tokenAccounts: number;
   solBalance: number;
+  totalHoldings: number;
 } {
   const attributes = payload?.data?.attributes ?? {};
   const balances = Array.isArray(attributes.balances) ? attributes.balances : [];
@@ -258,7 +314,7 @@ function readCoinGeckoWalletHoldings(payload: any): {
     holdings.set(mint, existing);
   }
 
-  return { holdings, tokenAccounts: balances.length, solBalance };
+  return { holdings, tokenAccounts: balances.length, solBalance, totalHoldings: parseNumber(attributes.total_holdings) ?? balances.length };
 }
 
 function sanitizeStress(value: unknown): StressInput | undefined {
@@ -288,8 +344,9 @@ async function analyzeWallet(env: Env, wallet: string, stressInput?: StressInput
     const walletResult = await fetchCoinGeckoWalletBalances(env, wallet);
     const parsed = readCoinGeckoWalletHoldings(walletResult.payload);
     holdings = parsed.holdings;
-    tokenAccounts = parsed.tokenAccounts;
+    tokenAccounts = parsed.totalHoldings;
     solBalance = parsed.solBalance;
+    if (walletResult.inputTruncated) warnings.push(`Wallet has ${walletResult.totalHoldings ?? "more"} reported holdings; ingestion is currently capped at ${parsed.tokenAccounts} fetched balances.`);
     acquisitionEvidence = {
       id: "coingecko-wallet-balances",
       source: "coingecko",
@@ -297,7 +354,7 @@ async function analyzeWallet(env: Env, wallet: string, stressInput?: StressInput
       endpoint: walletResult.endpoint,
       observedAt,
       digest: await sha256(JSON.stringify(walletResult.payload)),
-      note: `${tokenAccounts} Solana holdings observed through CoinGecko wallet balances`,
+      note: `${parsed.tokenAccounts} Solana holdings observed through CoinGecko wallet balances across ${walletResult.pagesFetched} page(s); upstream reports ${parsed.totalHoldings} total holdings`,
     };
   } catch (cause) {
     const walletFailure = cause instanceof Error ? cause.message : "unknown CoinGecko wallet failure";

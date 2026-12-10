@@ -161,3 +161,33 @@ footer { display: flex; justify-content: space-between; gap: 20px; color: var(--
   .content-grid { display: block; }
   .right-column { margin-top: 14px; }
 }
+
+.button-row { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.asset-groups { display: grid; gap: 14px; }
+.asset-group { border: 1px solid rgba(148, 163, 184, .12); border-radius: 22px; overflow: hidden; background: rgba(2, 8, 23, .24); }
+.asset-group-header { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 15px 16px; border: 0; color: var(--text); background: rgba(255,255,255,.035); text-align: left; }
+.asset-group-header > div { display: grid; gap: 3px; }
+.asset-group-header > div:last-child { grid-auto-flow: column; align-items: center; gap: 12px; color: var(--muted); font-size: 12px; }
+.asset-group-header > div:last-child strong { color: var(--text); font-size: 16px; }
+.asset-group-header span { color: var(--muted); font-size: 11px; line-height: 1.4; }
+.asset-group .asset-list { padding: 12px; }
+.asset-group-unverified { border-color: rgba(251, 113, 133, .2); }
+.asset-group-unverified > .asset-group-header { background: rgba(127, 29, 29, .18); }
+.asset-group-dust > .asset-group-header { background: rgba(250, 204, 21, .055); }
+.asset-details { grid-column: 1 / -1; border-top: 1px solid rgba(148, 163, 184, .12); padding-top: 10px; }
+.asset-details summary { width: fit-content; cursor: pointer; color: var(--cyan); font-size: 12px; list-style-position: inside; }
+.detail-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 12px 0; }
+.detail-grid div { padding: 10px; border-radius: 13px; background: rgba(255,255,255,.035); }
+.detail-grid span { display: block; color: var(--muted); font-size: 10px; margin-bottom: 4px; }
+.detail-grid strong { font-size: 13px; }
+.reason-list { margin: 0 0 12px 18px; color: #aebad0; font-size: 12px; line-height: 1.55; }
+.pool-table { display: grid; gap: 7px; margin: 12px 0; }
+.pool-row { display: grid; grid-template-columns: 1fr 1.4fr; gap: 12px; padding: 10px; border-radius: 13px; background: rgba(2, 8, 23, .42); border: 1px solid rgba(148, 163, 184, .1); }
+.pool-row div { display: grid; gap: 3px; }
+.pool-row strong { font-size: 12px; }
+.pool-row span { color: var(--muted); font-size: 11px; }
+@media (max-width: 700px) {
+  .detail-grid, .pool-row { grid-template-columns: 1fr; }
+  .asset-group-header { align-items: start; }
+  .asset-group-header > div:last-child { grid-auto-flow: row; justify-items: end; gap: 2px; }
+}

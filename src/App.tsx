@@ -1,6 +1,6 @@
 import { ChangeEvent, FormEvent, useEffect, useMemo, useState } from "react";
 import { DEFAULT_STRESS_INPUT, runStressTest } from "./lib/risk";
-import type { AssetPosition, ApiError, CommitteeFinding, PortfolioAnalysis, RiskBand, StressInput } from "./lib/types";
+import type { AssetPosition, AssetRisk, ApiError, CommitteeFinding, PortfolioAnalysis, RiskBand, StressInput } from "./lib/types";
 
 const SAMPLE_WALLET = "4kg8oh3jdNtn7j2wcS7TrUua31AgbLzDVkBZgTAe44aF";
 
@@ -49,7 +49,7 @@ function RiskDial({ score, band }: { score: number; band: RiskBand }) {
   );
 }
 
-function AssetRow({ asset, total }: { asset: AssetPosition; total: number }) {
+function AssetRow({ asset, total, risk }: { asset: AssetPosition; total: number; risk?: AssetRisk }) {
   const share = total > 0 ? ((asset.valueUsd ?? 0) / total) * 100 : 0;
   return (
     <div className="asset-row">
@@ -75,7 +75,81 @@ function AssetRow({ asset, total }: { asset: AssetPosition; total: number }) {
         <span>{percent(share)} of measured value</span>
         <span>{asset.liquidityUsd !== undefined ? `${usd(asset.liquidityUsd, true)} visible liquidity` : "liquidity unavailable"}</span>
       </div>
+      <details className="asset-details">
+        <summary>Evidence and risk inputs</summary>
+        <div className="detail-grid">
+          <div><span>Risk score</span><strong>{risk ? `${risk.score}/100` : "—"}</strong></div>
+          <div><span>Exit impact</span><strong>{risk?.exitImpactPct !== undefined ? percent(risk.exitImpactPct) : "—"}</strong></div>
+          <div><span>Liquidity coverage</span><strong>{risk?.liquidityCoverage !== undefined ? `${risk.liquidityCoverage.toFixed(2)}×` : "—"}</strong></div>
+          <div><span>Dominant pool</span><strong>{risk?.dominantPoolShare !== undefined ? percent(risk.dominantPoolShare * 100) : "—"}</strong></div>
+        </div>
+        {risk?.reasons.length ? <ul className="reason-list">{risk.reasons.map((reason) => <li key={reason}>{reason}</li>)}</ul> : null}
+        {asset.pools.length > 0 ? (
+          <div className="pool-table">
+            {asset.pools.slice(0, 4).map((pool) => (
+              <div className="pool-row" key={pool.id}>
+                <div>
+                  <strong>{pool.name ?? short(pool.address)}</strong>
+                  <span>{short(pool.address)} · {pool.tokenSide ?? "unknown"} side</span>
+                </div>
+                <div>
+                  <span>{usd(pool.reserveUsd, true)} reserve</span>
+                  <span>{usd(pool.volume24hUsd, true)} 24h volume</span>
+                  <span>{pool.tokenBalance !== undefined ? `${number(pool.tokenBalance, 2)} token balance` : "composition unavailable"}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        ) : <p className="method-note">No detailed pool composition was returned for this mint. Risk treatment falls back to wallet-level evidence and verification penalties.</p>}
+        <div className="evidence-links">
+          <span>Inputs:</span>
+          <code>mint {short(asset.mint, 10, 8)}</code>
+          {asset.coingeckoCoinId && <code>coingecko {asset.coingeckoCoinId}</code>}
+          <code>{asset.tokenAccountCount} account(s)</code>
+        </div>
+      </details>
     </div>
+  );
+}
+
+type AssetGroupId = "core" | "longTail" | "dust" | "unverified";
+
+function groupForAsset(asset: AssetPosition, total: number): AssetGroupId {
+  if (!asset.verified || asset.priceUsd === undefined) return "unverified";
+  const value = asset.valueUsd ?? 0;
+  const share = total > 0 ? value / total : 0;
+  if (share >= 0.05 || value >= 500) return "core";
+  if (value >= 1) return "longTail";
+  return "dust";
+}
+
+const groupMeta: Record<AssetGroupId, { title: string; description: string; defaultOpen: boolean }> = {
+  core: { title: "Core positions", description: "Material verified exposure above 5% of portfolio value or $500.", defaultOpen: true },
+  longTail: { title: "Long-tail positions", description: "Verified positions with value above $1 but below core-materiality thresholds.", defaultOpen: true },
+  dust: { title: "Verified dust", description: "Priced positions below $1. They are collapsed for readability but remain in risk calculations.", defaultOpen: false },
+  unverified: { title: "Unverified / unsupported", description: "Assets without reliable price or detailed market evidence. Hidden visually, not mathematically: verification penalties still affect the score.", defaultOpen: false },
+};
+
+function AssetGroup({ id, assets, total, riskByAsset }: { id: AssetGroupId; assets: AssetPosition[]; total: number; riskByAsset: Map<string, AssetRisk> }) {
+  const [open, setOpen] = useState(groupMeta[id].defaultOpen);
+  if (!assets.length) return null;
+  const value = assets.reduce((sum, asset) => sum + (asset.valueUsd ?? 0), 0);
+  const meta = groupMeta[id];
+  return (
+    <section className={`asset-group asset-group-${id}`}>
+      <button className="asset-group-header" type="button" onClick={() => setOpen(!open)} aria-expanded={open}>
+        <div>
+          <strong>{meta.title}</strong>
+          <span>{meta.description}</span>
+        </div>
+        <div>
+          <strong>{assets.length}</strong>
+          <span>{usd(value, true)}</span>
+          <span>{open ? "Hide" : "Show"}</span>
+        </div>
+      </button>
+      {open && <div className="asset-list">{assets.map((asset) => <AssetRow key={asset.id} asset={asset} total={total} risk={riskByAsset.get(asset.id)} />)}</div>}
+    </section>
   );
 }
 
@@ -149,6 +223,26 @@ function StressPanel({ analysis, stressInput, setStressInput }: { analysis: Port
   );
 }
 
+function downloadReport(analysis: PortfolioAnalysis) {
+  const report = {
+    schema: "riskgo.report.v0.1",
+    generatedAt: new Date().toISOString(),
+    modelVersion: "deterministic-risk-engine-v0.1",
+    reproduction: {
+      method: "Run the deterministic risk engine over the asset positions, pool composition inputs, stress inputs, and evidence manifest contained in this JSON document.",
+      numericAuthority: "deterministic engine outputs; agent/committee text is interpretive",
+    },
+    analysis,
+  };
+  const blob = new Blob([JSON.stringify(report, null, 2)], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = `riskgo-report-${analysis.summary.wallet.slice(0, 8)}-${analysis.summary.analyzedAt.slice(0, 10)}.json`;
+  link.click();
+  URL.revokeObjectURL(url);
+}
+
 function Dashboard({ analysis, onReset }: { analysis: PortfolioAnalysis; onReset: () => void }) {
   const [stressInput, setStressInput] = useState<StressInput>(DEFAULT_STRESS_INPUT);
   const riskByAsset = new Map(analysis.assetRisks.map((risk) => [risk.assetId, risk]));
@@ -198,10 +292,21 @@ function Dashboard({ analysis, onReset }: { analysis: PortfolioAnalysis; onReset
                 <span className="eyebrow">Asset exposure</span>
                 <h2>Positions, liquidity and verification</h2>
               </div>
-              <button className="ghost-button" onClick={onReset}>New scan</button>
+              <div className="button-row">
+                <button className="ghost-button" onClick={() => downloadReport(analysis)}>Download report</button>
+                <button className="ghost-button" onClick={onReset}>New scan</button>
+              </div>
             </div>
-            <div className="asset-list">
-              {analysis.assets.map((asset) => <AssetRow key={asset.id} asset={asset} total={total} />)}
+            <div className="asset-groups">
+              {(["core", "longTail", "dust", "unverified"] as AssetGroupId[]).map((groupId) => (
+                <AssetGroup
+                  key={groupId}
+                  id={groupId}
+                  assets={analysis.assets.filter((asset) => groupForAsset(asset, total) === groupId)}
+                  total={total}
+                  riskByAsset={riskByAsset}
+                />
+              ))}
             </div>
           </section>
 
