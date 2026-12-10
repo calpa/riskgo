@@ -81,7 +81,7 @@ Open evidence registry and download report.
 
 - [x] Production URL works without local dependencies
 - [ ] Demo video is public and under 3 minutes
-- [ ] Public repo after final owner approval
+- [x] Public repo after final owner approval
 - [x] README has setup steps and `.env.example`/`.dev.vars.example`
 - [x] README has “How CoinGecko API is used”
 - [x] README has “How Solana is used”

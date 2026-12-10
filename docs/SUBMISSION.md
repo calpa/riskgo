@@ -30,7 +30,7 @@ https://riskgo.calpa.workers.dev/?demo=1
 
 https://github.com/calpa/riskgo
 
-Note: keep the repository private until the owner explicitly approves making it public. The final credential audit found no configured credential values in tracked files or git history.
+The repository is public. Before publication, the final credential audit found no configured credential values in tracked files or git history.
 
 ## Demo video
 
