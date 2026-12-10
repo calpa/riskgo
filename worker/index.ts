@@ -18,6 +18,10 @@ const MAX_TOKENS = 100;
 const DEFAULT_RPC_URLS = ["https://solana-mainnet.g.alchemy.com/v2/demo", "https://api.mainnet.solana.com"];
 const BASE58_PATTERN = /^[1-9A-HJ-NP-Za-km-z]{32,44}$/;
 const JUPITER_QUOTE_URL = "https://lite-api.jup.ag/swap/v1/quote";
+const KNOWN_NON_RETAIL_ADDRESSES: Record<string, string> = {
+  "11111111111111111111111111111111": "Solana system program address",
+  So11111111111111111111111111111111111111112: "wrapped SOL mint address",
+};
 
 type RpcResponse = {
   id: string;
@@ -504,6 +508,7 @@ export async function analyzeWallet(env: Env, wallet: string, stressInput?: Stre
   if (!env.COINGECKO_API_KEY) throw new Error("COINGECKO_API_KEY is not configured. Add your hackathon Analyst API key to .dev.vars locally or as a Worker secret in production.");
   const observedAt = new Date().toISOString();
   const warnings: string[] = [];
+  if (KNOWN_NON_RETAIL_ADDRESSES[wallet]) warnings.push(`Input is the ${KNOWN_NON_RETAIL_ADDRESSES[wallet]}; output describes token inventory controlled by or associated with that public key, not a normal user portfolio.`);
   let holdings = new Map<string, Holding>();
   let tokenAccounts = 0;
   let solBalance = 0;
@@ -583,7 +588,7 @@ export async function analyzeWallet(env: Env, wallet: string, stressInput?: Stre
   const mints = selected.map(([mint]) => mint);
   if (!mints.length) throw new Error("Wallet has no SOL or non-zero SPL token balances");
 
-  const { payload, endpoint } = await fetchCoinGeckoTokens(env, mints);
+  const { payload, endpoint, batches } = await fetchCoinGeckoTokens(env, mints);
   const tokenItems = Array.isArray(payload?.data) ? payload.data : [];
   const included = Array.isArray(payload?.included) ? payload.included : [];
   const tokensByAddress = new Map(tokenItems.map((item: any) => [item?.attributes?.address, item]));
@@ -619,6 +624,7 @@ export async function analyzeWallet(env: Env, wallet: string, stressInput?: Stre
       priceChange24h: parseNumber(attributes.price_change_percentage?.h24) ?? pools.find((pool) => pool.priceChange24h !== undefined)?.priceChange24h ?? walletMeta.priceChange24h,
       lastTradeTimestamp: parseNumber(attributes.last_trade_timestamp),
       coingeckoCoinId: typeof attributes.coingecko_coin_id === "string" ? attributes.coingecko_coin_id : walletMeta.coingeckoCoinId,
+      coverageStatus: mint === WSOL_MINT ? "native" : !item ? (priceUsd === undefined ? "missing" : "wallet-price-only") : pools.length ? "full" : "partial",
       assetClass: classify(mint, symbol, name, marketCapUsd, verified),
       verified,
       pools,
@@ -638,14 +644,14 @@ export async function analyzeWallet(env: Env, wallet: string, stressInput?: Stre
       endpoint,
       observedAt,
       digest: await sha256(JSON.stringify(payload)),
-      note: `${tokenItems.length}/${mints.length} selected mints matched CoinGecko token records with top-pool metadata`,
+      note: `${tokenItems.length}/${mints.length} selected mints matched CoinGecko token records with top-pool metadata across ${batches} bounded batch(es)`,
     },
     ...(executionEnrichment.evidence ? [executionEnrichment.evidence] : []),
     {
       id: "riskgo-engine",
       source: "riskgo",
       subject: "stress",
-      endpoint: "deterministic risk engine v0.1",
+      endpoint: "deterministic risk engine v0.2",
       observedAt,
       note: "Risk score, exit-impact estimate, concentration and stress outputs are reproducible from the evidence payload",
     },

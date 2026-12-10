@@ -42,6 +42,31 @@ describe("risk engine", () => {
     expect(scoreAsset(position).score).toBeGreaterThanOrEqual(60);
   });
 
+
+  it("uses executable-route impact as a v0.2 override while retaining pool fallback evidence", () => {
+    const base = asset({
+      amount: 100,
+      valueUsd: 100,
+      pools: [{ id: "pool", address: "pool", reserveUsd: 10000, volume24hUsd: 1000, tokenBalance: 400, tokenSide: "base" }],
+    });
+    const poolOnly = scoreAsset(base);
+    const routed = scoreAsset({ ...base, executionImpactPct: 1, executionTradable: true, executionRouteLabels: ["Test AMM"] });
+
+    expect(poolOnly.poolExitImpactPct).toBeCloseTo(20);
+    expect(routed.poolExitImpactPct).toBeCloseTo(20);
+    expect(routed.exitImpactPct).toBe(1);
+    expect(routed.exitImpactSource).toBe("jupiter");
+    expect(routed.score).toBeLessThan(poolOnly.score);
+  });
+
+
+  it("keeps a scenario liquidity floor even when current executable impact is zero", () => {
+    const liquid = asset({ id: "liquid", assetClass: "major", valueUsd: 1000, executionImpactPct: 0, executionTradable: true });
+    const risk = scoreAsset(liquid);
+    const result = runStressTest([liquid], [risk], { marketDropPct: 0, liquidityShockPct: 50, stablecoinDepegPct: 0 });
+    expect(result.assets[0].lossPct).toBeGreaterThan(0);
+  });
+
   it("stress test applies stablecoin depeg separately from market beta", () => {
     const stable = asset({ id: "stable", assetClass: "stablecoin", symbol: "USDC", valueUsd: 1000 });
     const volatile = asset({ id: "volatile", assetClass: "long-tail", symbol: "TAIL", valueUsd: 1000 });

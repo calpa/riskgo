@@ -76,3 +76,27 @@ Show three artifacts:
 3. monitoring alert mockup
 
 Measure which artifact creates the strongest pull. Do not scale engineering until one buyer segment repeats the same urgent use case.
+
+## Next-quarter roadmap implied by the wedge
+
+### Weeks 1–2 after hackathon
+
+- run the five-user discovery interviews
+- validate whether monitoring or report export is the stronger paid artifact
+- add scan throttling and asynchronous large-wallet scans
+- decide whether Jupiter execution evidence needs a commercial/supported API path
+
+### Weeks 3–6
+
+- implement saved-wallet monitoring and diff alerts for one pilot segment
+- add holder/authority/pool-age evidence if interviews confirm it is a buying criterion
+- formalize evidence-bundle retention and licensing constraints
+- evaluate Herdr-based critic agents against deterministic fixtures
+
+### Weeks 7–12
+
+- launch either a paid monitoring pilot or B2B report API pilot, not both at full depth
+- measure weekly active monitored wallets, alert precision, report reuse, and willingness to pay
+- expand multi-chain only if the Solana long-tail wedge shows repeatable pull
+
+Kill criteria: if target users only want free portfolio tracking and no buyer values evidence retention, monitoring, or risk reporting, keep RiskGo as infrastructure/research rather than forcing a weak SaaS market.

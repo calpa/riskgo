@@ -28,6 +28,20 @@
     "expected": "success, empty result, or explicit unsupported-wallet failure; tests non-retail account semantics"
   },
   {
+    "id": "system-program-address",
+    "address": "11111111111111111111111111111111",
+    "archetype": "Solana system program address supplied as if it were a user wallet",
+    "source": "local semantic negative control",
+    "expected": "success with explicit non-retail/program-inventory warning; must not be interpreted as a user portfolio"
+  },
+  {
+    "id": "wsol-mint-as-wallet",
+    "address": "So11111111111111111111111111111111111111112",
+    "archetype": "WSOL mint address supplied as if it were an externally owned wallet",
+    "source": "local semantic negative control",
+    "expected": "success with explicit mint-versus-wallet warning; tests inventory interpretation boundaries"
+  },
+  {
     "id": "probably-empty-wallet",
     "address": "RiskGoe111111111111111111111111111111111",
     "archetype": "synthetically valid-looking unused address",

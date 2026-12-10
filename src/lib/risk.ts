@@ -152,7 +152,8 @@ function classBeta(asset: AssetPosition): number {
 
 function illiquidity(asset: AssetPosition, risk?: AssetRisk): number {
   const impact = risk?.exitImpactPct;
-  if (impact !== undefined) return clamp(impact, 0, 100) / 100;
+  const scenarioFloorPct = asset.assetClass === "stablecoin" ? 1 : asset.assetClass === "sol" || asset.assetClass === "major" ? 2 : 5;
+  if (impact !== undefined) return clamp(Math.max(impact, scenarioFloorPct), 0, 100) / 100;
   if (!asset.verified) return 0.75;
   if ((asset.liquidityUsd ?? 0) <= 0) return 0.65;
   return 0.25;

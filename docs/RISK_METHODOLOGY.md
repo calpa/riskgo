@@ -106,7 +106,7 @@ Class betas:
 - long-tail: 1.35
 - other/unknown: 1.2
 
-Illiquidity uses executable/pool impact when available. Missing verification or liquidity evidence receives a high uncertainty factor.
+Illiquidity uses executable/pool impact when available, subject to a small scenario floor because a liquidity-contraction scenario is not zero even when the current best route has near-zero impact. Current floors are heuristic: 1% stablecoins, 2% SOL/majors, 5% long-tail/other. Missing verification or liquidity evidence receives a high uncertainty factor.
 
 ## Known limitations
 

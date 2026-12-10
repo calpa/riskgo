@@ -1,5 +1,6 @@
 import { ChangeEvent, FormEvent, useEffect, useMemo, useState } from "react";
 import { DEFAULT_STRESS_INPUT, runStressTest } from "./lib/risk";
+import { buildRiskReport } from "./lib/report";
 import type { AssetPosition, AssetRisk, ApiError, CommitteeFinding, PortfolioAnalysis, RiskBand, StressInput } from "./lib/types";
 
 const SAMPLE_WALLET = "4kg8oh3jdNtn7j2wcS7TrUua31AgbLzDVkBZgTAe44aF";
@@ -109,6 +110,7 @@ function AssetRow({ asset, total, risk }: { asset: AssetPosition; total: number;
           <code>mint {short(asset.mint, 10, 8)}</code>
           {asset.coingeckoCoinId && <code>coingecko {asset.coingeckoCoinId}</code>}
           <code>{asset.tokenAccountCount} account(s)</code>
+          {asset.coverageStatus && <code>coverage {asset.coverageStatus}</code>}
         </div>
       </details>
     </div>
@@ -227,16 +229,7 @@ function StressPanel({ analysis, stressInput, setStressInput }: { analysis: Port
 }
 
 function downloadReport(analysis: PortfolioAnalysis) {
-  const report = {
-    schema: "riskgo.report.v0.1",
-    generatedAt: new Date().toISOString(),
-    modelVersion: "deterministic-risk-engine-v0.1",
-    reproduction: {
-      method: "Run the deterministic risk engine over the asset positions, pool composition inputs, stress inputs, and evidence manifest contained in this JSON document.",
-      numericAuthority: "deterministic engine outputs; agent/committee text is interpretive",
-    },
-    analysis,
-  };
+  const report = buildRiskReport(analysis);
   const blob = new Blob([JSON.stringify(report, null, 2)], { type: "application/json" });
   const url = URL.createObjectURL(blob);
   const link = document.createElement("a");

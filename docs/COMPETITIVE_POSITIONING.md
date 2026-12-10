@@ -75,6 +75,16 @@ RiskGo: what can I actually recover when liquidity disappears?
 - A risk score can appear falsely precise unless methodology and uncertainty are visible.
 - Public users may not understand why unsupported assets matter if they have no measured value.
 
+## Explicitly deprioritized features
+
+Based on this analysis, RiskGo should **not** prioritize:
+
+1. broad protocol-by-protocol DeFi position accounting beyond the current wallet/token model
+2. a consumer mobile portfolio app for the hackathon
+3. token-discovery/alpha-feed UX
+4. automated trading or execution
+5. multi-chain expansion before Solana long-tail risk quality is validated
+
 ## Hackathon implication
 
 Do not compete on portfolio completeness. Demo one sharp workflow:

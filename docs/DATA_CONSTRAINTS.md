@@ -55,6 +55,20 @@ References:
 - https://docs.coingecko.com/reference/tokens-data-contract-addresses
 - https://docs.coingecko.com/reference/tokens-data-contract-addresses-multi.md
 
+
+## Observed Solana coverage matrix
+
+A production validation sample across 486 unique mints/assets produced:
+
+- 54.5% `full`: detailed token record plus pool-composition evidence
+- 40.7% `partial`: detailed token record without pool composition
+- 4.5% `missing`: no detailed token/pool record and no reliable wallet-level price
+- 0.2% native SOL handling
+
+This is not a representative measurement of all Solana tokens because validation wallets are not a random sample. It is still sufficient evidence that long-tail coverage gaps must remain visible in the product rather than hidden.
+
+Full matrix: `docs/COVERAGE_MATRIX.md`.
+
 ## Plan and rate limits
 
 The current public CoinGecko pricing/support documentation states for Analyst:

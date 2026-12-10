@@ -32,6 +32,7 @@ export interface AssetPosition {
   executionRouteLabels?: string[];
   lastTradeTimestamp?: number;
   coingeckoCoinId?: string;
+  coverageStatus?: "native" | "full" | "partial" | "wallet-price-only" | "missing";
   assetClass: AssetClass;
   verified: boolean;
   pools: PoolEvidence[];

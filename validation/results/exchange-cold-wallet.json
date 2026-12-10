@@ -1,10 +1,10 @@
 {
   "summary": {
     "wallet": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "analyzedAt": "2026-12-10T13:35:36.268Z",
-    "totalValueUsd": 1547220141.8504913,
-    "reportedTotalValueUsd": 1558681277.6504,
-    "measuredCoveragePct": 99.26469022472732,
+    "analyzedAt": "2026-12-10T13:49:25.394Z",
+    "totalValueUsd": 1548045247.8917768,
+    "reportedTotalValueUsd": 1559934614.8674,
+    "measuredCoveragePct": 99.23782914602265,
     "solBalance": 9000003.432443311,
     "tokenAccounts": 3153,
     "pricedAssets": 100,
@@ -12,8 +12,8 @@
     "truncated": true,
     "riskScore": 49,
     "riskBand": "moderate",
-    "topAssetSharePct": 34.867681521551184,
-    "herfindahlIndex": 0.2563108642260033
+    "topAssetSharePct": 34.872913901569376,
+    "herfindahlIndex": 0.256298176223295
   },
   "assets": [
     {
@@ -23,15 +23,16 @@
       "name": "Wrapped SOL",
       "decimals": 9,
       "amount": 9000003.432443311,
-      "priceUsd": 59.9421761944,
-      "valueUsd": 539479791.4977218,
+      "priceUsd": 59.9831422851,
+      "valueUsd": 539848486.4546355,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-      "marketCapUsd": 838294660.494676,
-      "fdvUsd": 838947305.731333,
+      "marketCapUsd": 838867573.545601,
+      "fdvUsd": 839520664.817515,
       "liquidityUsd": 16055411368.819149,
       "volume24hUsd": 2171717975.80473,
-      "priceChange24h": -3.13,
+      "priceChange24h": -3.07,
       "coingeckoCoinId": "wrapped-solana",
+      "coverageStatus": "native",
       "assetClass": "sol",
       "verified": true,
       "pools": [
@@ -39,15 +40,15 @@
           "id": "solana_7Bqxw8DRkHJc1iGcxbXJFqH9NPtJABetRSFQJsPEYaJp",
           "address": "7Bqxw8DRkHJc1iGcxbXJFqH9NPtJABetRSFQJsPEYaJp",
           "name": "MONERO / SOL",
-          "reserveUsd": 1756364923.6723,
-          "volume24hUsd": 3568675.48899706,
-          "tokenBalance": 3003.893527261,
+          "reserveUsd": 1759314746.7506,
+          "volume24hUsd": 3568794.83728353,
+          "tokenBalance": 3003.903527261,
           "tokenSide": "quote",
-          "priceChange24h": -3.13
+          "priceChange24h": -3.07
         }
       ],
       "tokenAccountCount": 1,
-      "executionImpactPct": 0.9851678676888423,
+      "executionImpactPct": 0.9851422589237603,
       "executionTradable": true,
       "executionRouteLabels": [
         "Raydium",
@@ -62,15 +63,16 @@
       "name": "World Liberty Financial USD",
       "decimals": 6,
       "amount": 500000000,
-      "priceUsd": 0.9963790523,
-      "valueUsd": 498189526.15000004,
+      "priceUsd": 0.9968922657,
+      "valueUsd": 498446132.85,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/54977/large/USD1_1000x1000_transparent.png?1749297002",
-      "marketCapUsd": 2099624508.40942,
-      "fdvUsd": 549800847.613546,
-      "liquidityUsd": 23412128.212323263,
-      "volume24hUsd": 2761724.71163937,
-      "priceChange24h": -0.509,
+      "marketCapUsd": 2100705979.76639,
+      "fdvUsd": 550084038.187076,
+      "liquidityUsd": 23387551.01871779,
+      "volume24hUsd": 2802382.02289187,
+      "priceChange24h": -0.713,
       "coingeckoCoinId": "usd1-wlfi",
+      "coverageStatus": "full",
       "assetClass": "major",
       "verified": true,
       "pools": [
@@ -78,11 +80,11 @@
           "id": "solana_BCDdHonby65iduz3Ev3c9v5XjNkzyu5e56KRFHpBM4T9",
           "address": "BCDdHonby65iduz3Ev3c9v5XjNkzyu5e56KRFHpBM4T9",
           "name": "USD1 / USDC",
-          "reserveUsd": 9931271.5434,
-          "volume24hUsd": 1069272.31725949,
-          "tokenBalance": 8323432.184742,
+          "reserveUsd": 9921607.4228,
+          "volume24hUsd": 1067361.14840105,
+          "tokenBalance": 8323297.827452,
           "tokenSide": "base",
-          "priceChange24h": -0.509
+          "priceChange24h": -0.713
         }
       ],
       "tokenAccountCount": 1,
@@ -95,15 +97,16 @@
       "name": "Binance Staked SOL",
       "decimals": 9,
       "amount": 3800000,
-      "priceUsd": 68.978217413,
-      "valueUsd": 262117226.16939998,
+      "priceUsd": 68.9569664335,
+      "valueUsd": 262036472.4473,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/40132/large/bnsol.png?1725968367",
-      "marketCapUsd": 543890141.398333,
-      "fdvUsd": 537011683.364551,
-      "liquidityUsd": 170387.42353912475,
-      "volume24hUsd": 82.10136744885,
-      "priceChange24h": -2.765,
+      "marketCapUsd": 543722578.381389,
+      "fdvUsd": 536846239.479932,
+      "liquidityUsd": 170377.83303067854,
+      "volume24hUsd": 91.71888104705,
+      "priceChange24h": -2.795,
       "coingeckoCoinId": "binance-staked-sol",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -111,15 +114,15 @@
           "id": "solana_Bd4tUYCopb4d9WLUM1KekvPcNvwSNwh55QDYdtsKgGrH",
           "address": "Bd4tUYCopb4d9WLUM1KekvPcNvwSNwh55QDYdtsKgGrH",
           "name": "BNSOL / SOL",
-          "reserveUsd": 370.553,
-          "volume24hUsd": 81.1508010297,
-          "tokenBalance": 3.583274352,
+          "reserveUsd": 370.582,
+          "volume24hUsd": 91.1483966676,
+          "tokenBalance": 3.446954958,
           "tokenSide": "base",
-          "priceChange24h": -2.765
+          "priceChange24h": -2.795
         }
       ],
       "tokenAccountCount": 1,
-      "executionImpactPct": 0.9996620304596097,
+      "executionImpactPct": 0.9996617776794762,
       "executionTradable": true,
       "executionRouteLabels": [
         "Sanctum Infinity",
@@ -134,15 +137,16 @@
       "name": "OFFICIAL TRUMP",
       "decimals": 6,
       "amount": 57000000,
-      "priceUsd": 0.7602641908,
-      "valueUsd": 43335058.875599995,
+      "priceUsd": 0.7602428035,
+      "valueUsd": 43333839.799499996,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
-      "marketCapUsd": 231019986.255774,
-      "fdvUsd": 760263191.539817,
-      "liquidityUsd": 4322761.082657267,
-      "volume24hUsd": 2158073.97960687,
-      "priceChange24h": 0.728,
+      "marketCapUsd": 231013487.343364,
+      "fdvUsd": 760241804.282506,
+      "liquidityUsd": 4314951.462597505,
+      "volume24hUsd": 2149321.42489071,
+      "priceChange24h": 1.723,
       "coingeckoCoinId": "official-trump",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -150,15 +154,15 @@
           "id": "solana_3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
           "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
           "name": "TRUMP / USDC",
-          "reserveUsd": 3331897.0179,
-          "volume24hUsd": 1508142.54438322,
-          "tokenBalance": 3296802.596678,
+          "reserveUsd": 3327213.8609,
+          "volume24hUsd": 1502010.55997413,
+          "tokenBalance": 3296822.149052,
           "tokenSide": "base",
-          "priceChange24h": 0.728
+          "priceChange24h": 1.723
         }
       ],
       "tokenAccountCount": 1,
-      "executionImpactPct": 0.9947798997667144,
+      "executionImpactPct": 0.994767885977842,
       "executionTradable": true,
       "executionRouteLabels": [
         "Raydium CLMM"
@@ -171,15 +175,16 @@
       "name": "Pump",
       "decimals": 6,
       "amount": 13000000000.000002,
-      "priceUsd": 0.002529052444,
-      "valueUsd": 32877681.772000004,
+      "priceUsd": 0.002537244078,
+      "valueUsd": 32984173.014000002,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
-      "marketCapUsd": 885076067.205009,
-      "fdvUsd": 2068291516.04839,
-      "liquidityUsd": 14243426.2959762,
-      "volume24hUsd": 12772410.0988879,
-      "priceChange24h": 2.032,
+      "marketCapUsd": 887942840.401535,
+      "fdvUsd": 2074990739.87842,
+      "liquidityUsd": 14229809.290041497,
+      "volume24hUsd": 12611621.1929159,
+      "priceChange24h": 1.794,
       "coingeckoCoinId": "pump-fun",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -187,15 +192,15 @@
           "id": "solana_2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
           "address": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
           "name": "PUMP / USDC",
-          "reserveUsd": 18165254.7559,
-          "volume24hUsd": 2330399.54929225,
-          "tokenBalance": 3598075437.24952,
+          "reserveUsd": 18182722.9377,
+          "volume24hUsd": 2312663.0393563,
+          "tokenBalance": 3588502372.97279,
           "tokenSide": "base",
-          "priceChange24h": 2.032
+          "priceChange24h": 1.794
         }
       ],
       "tokenAccountCount": 1,
-      "executionImpactPct": 0.7671125397123866,
+      "executionImpactPct": 0.7669262001753079,
       "executionTradable": true,
       "executionRouteLabels": [
         "Pump.fun Amm",
@@ -210,15 +215,16 @@
       "name": "Render Token",
       "decimals": 8,
       "amount": 26440679.868,
-      "priceUsd": 1.1086579272,
-      "valueUsd": 29313669.33621565,
+      "priceUsd": 1.1079620669,
+      "valueUsd": 29295270.316790503,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529",
-      "marketCapUsd": 617340197.565182,
-      "fdvUsd": 540384222.90289,
-      "liquidityUsd": 336486.21832318034,
-      "volume24hUsd": 733843.946391541,
-      "priceChange24h": 1.265,
+      "marketCapUsd": 616952717.790938,
+      "fdvUsd": 540045045.318924,
+      "liquidityUsd": 334861.1691149743,
+      "volume24hUsd": 736426.319368533,
+      "priceChange24h": 1.66,
       "coingeckoCoinId": "render-token",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -226,11 +232,11 @@
           "id": "solana_FZ8MJvdTPbp8juhtFCCzb7LsKunhexgzShGQ59SUJkNL",
           "address": "FZ8MJvdTPbp8juhtFCCzb7LsKunhexgzShGQ59SUJkNL",
           "name": "RENDER / SOL 0.25%",
-          "reserveUsd": 236141.0445,
-          "volume24hUsd": 517146.795517699,
-          "tokenBalance": 120748.13772367,
+          "reserveUsd": 237192.8011,
+          "volume24hUsd": 516418.960671088,
+          "tokenBalance": 119941.82732359,
           "tokenSide": "base",
-          "priceChange24h": 1.265
+          "priceChange24h": 1.66
         }
       ],
       "tokenAccountCount": 1,
@@ -243,15 +249,16 @@
       "name": "Pudgy Penguins",
       "decimals": 6,
       "amount": 5700000000,
-      "priceUsd": 0.003346034555,
-      "valueUsd": 19072396.9635,
+      "priceUsd": 0.003365908255,
+      "valueUsd": 19185677.0535,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
-      "marketCapUsd": 210333057.463797,
-      "fdvUsd": 256717031.70117,
-      "liquidityUsd": 2270675.4874406382,
-      "volume24hUsd": 564423.398533953,
-      "priceChange24h": -0.238,
+      "marketCapUsd": 211582326.083167,
+      "fdvUsd": 258241796.926518,
+      "liquidityUsd": 2273872.414764999,
+      "volume24hUsd": 563746.786397884,
+      "priceChange24h": 0.582,
       "coingeckoCoinId": "pudgy-penguins",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -259,11 +266,11 @@
           "id": "solana_FAqh648xeeaTqL7du49sztp9nfj5PjRQrfvaMccyd9cz",
           "address": "FAqh648xeeaTqL7du49sztp9nfj5PjRQrfvaMccyd9cz",
           "name": "PENGU / SOL",
-          "reserveUsd": 1848966.0768,
-          "volume24hUsd": 182273.40777184,
-          "tokenBalance": 399844293.307609,
+          "reserveUsd": 1850807.3134,
+          "volume24hUsd": 182018.173104884,
+          "tokenBalance": 399699075.159359,
           "tokenSide": "base",
-          "priceChange24h": -0.238
+          "priceChange24h": 0.582
         }
       ],
       "tokenAccountCount": 1
@@ -275,15 +282,16 @@
       "name": "Raydium",
       "decimals": 6,
       "amount": 16000000,
-      "priceUsd": 1.182013067,
-      "valueUsd": 18912209.072,
+      "priceUsd": 1.1850476488,
+      "valueUsd": 18960762.380799998,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg?1696513668",
-      "marketCapUsd": 319100380.34311,
-      "fdvUsd": 656013993.455832,
-      "liquidityUsd": 6813522.851021725,
-      "volume24hUsd": 2199123.92282177,
-      "priceChange24h": -2.035,
+      "marketCapUsd": 319919606.632236,
+      "fdvUsd": 657698177.940025,
+      "liquidityUsd": 6764208.912219001,
+      "volume24hUsd": 2192400.81370773,
+      "priceChange24h": -1.459,
       "coingeckoCoinId": "raydium",
+      "coverageStatus": "full",
       "assetClass": "major",
       "verified": true,
       "pools": [
@@ -291,11 +299,11 @@
           "id": "solana_6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
           "address": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
           "name": "RAY / USDC",
-          "reserveUsd": 5311105.5184,
-          "volume24hUsd": 435158.260353795,
-          "tokenBalance": 2248030.747016,
+          "reserveUsd": 5309295.7719,
+          "volume24hUsd": 432057.224963797,
+          "tokenBalance": 2246414.044941,
           "tokenSide": "base",
-          "priceChange24h": -2.035
+          "priceChange24h": -1.459
         }
       ],
       "tokenAccountCount": 1
@@ -307,15 +315,16 @@
       "name": "Bonk",
       "decimals": 5,
       "amount": 8346946754592.07,
-      "priceUsd": 0.000001887699386,
-      "valueUsd": 15756526.263618143,
+      "priceUsd": 0.000001889120961,
+      "valueUsd": 15768392.074450802,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
-      "marketCapUsd": 166106699.65774,
-      "fdvUsd": 166106699.65774,
-      "liquidityUsd": 1313923.7617797733,
-      "volume24hUsd": 497928.462968183,
-      "priceChange24h": -1.178,
+      "marketCapUsd": 166231790.083316,
+      "fdvUsd": 166231790.083316,
+      "liquidityUsd": 1311578.2337617925,
+      "volume24hUsd": 500834.838926153,
+      "priceChange24h": -1.908,
       "coingeckoCoinId": "bonk",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -323,11 +332,11 @@
           "id": "solana_31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
           "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
           "name": "Bonk / USDC",
-          "reserveUsd": 190309.2983,
-          "volume24hUsd": 205277.319996235,
-          "tokenBalance": 71485047363.5193,
+          "reserveUsd": 191432.6538,
+          "volume24hUsd": 208561.547438408,
+          "tokenBalance": 69754682821.6076,
           "tokenSide": "base",
-          "priceChange24h": -1.178
+          "priceChange24h": -1.908
         }
       ],
       "tokenAccountCount": 1
@@ -344,6 +353,7 @@
       "imageUrl": "https://assets.geckoterminal.com/56c1h6a5ewu8j8tinymvqil5j55c",
       "liquidityUsd": 101262360.9110007,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -356,15 +366,16 @@
       "name": "dogwifhat",
       "decimals": 6,
       "amount": 109101533.702538,
-      "priceUsd": 0.1190986739,
-      "valueUsd": 12993847.984428432,
+      "priceUsd": 0.119638891,
+      "valueUsd": 13052786.49857077,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428",
-      "marketCapUsd": 118970808.624367,
-      "fdvUsd": 118960070.11249,
-      "liquidityUsd": 2386463.664583238,
-      "volume24hUsd": 553775.995570051,
-      "priceChange24h": 2.539,
+      "marketCapUsd": 119510445.776874,
+      "fdvUsd": 119499658.55641,
+      "liquidityUsd": 2392210.9117823094,
+      "volume24hUsd": 555061.274660452,
+      "priceChange24h": 3.554,
       "coingeckoCoinId": "dogwifcoin",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -372,11 +383,11 @@
           "id": "solana_EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
           "address": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
           "name": "$WIF / SOL",
-          "reserveUsd": 3385410.828,
-          "volume24hUsd": 428722.381991408,
-          "tokenBalance": 14230925.422309,
+          "reserveUsd": 3396464.385,
+          "volume24hUsd": 429853.036868777,
+          "tokenBalance": 14212722.03401,
           "tokenSide": "base",
-          "priceChange24h": 2.539
+          "priceChange24h": 3.554
         }
       ],
       "tokenAccountCount": 1
@@ -393,10 +404,11 @@
       "imageUrl": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
       "marketCapUsd": 677504526.367244,
       "fdvUsd": 1400473127.69845,
-      "liquidityUsd": 3145326.6792747886,
-      "volume24hUsd": 3319389.61751375,
-      "priceChange24h": -1.188,
+      "liquidityUsd": 3137679.941260597,
+      "volume24hUsd": 3271817.28875796,
+      "priceChange24h": -0.782,
       "coingeckoCoinId": "jupiter-exchange-solana",
+      "coverageStatus": "full",
       "assetClass": "major",
       "verified": true,
       "pools": [
@@ -404,11 +416,11 @@
           "id": "solana_C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
           "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
           "name": "JUP / SOL",
-          "reserveUsd": 1388982.6633,
-          "volume24hUsd": 1007794.44856877,
+          "reserveUsd": 1394986.787,
+          "volume24hUsd": 982001.105659207,
           "tokenBalance": 3398942.878134,
           "tokenSide": "base",
-          "priceChange24h": -1.188
+          "priceChange24h": -0.782
         }
       ],
       "tokenAccountCount": 1
@@ -420,15 +432,16 @@
       "name": "Pyth Network",
       "decimals": 6,
       "amount": 240000000,
-      "priceUsd": 0.04369107732,
-      "valueUsd": 10485858.5568,
+      "priceUsd": 0.04344421842,
+      "valueUsd": 10426612.4208,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/31924/large/pyth.png?1701245725",
-      "marketCapUsd": 344065387.142201,
-      "fdvUsd": 436908926.451368,
-      "liquidityUsd": 610230.6592499119,
-      "volume24hUsd": 451560.250382993,
-      "priceChange24h": 3.372,
+      "marketCapUsd": 342121383.69796,
+      "fdvUsd": 434440347.833519,
+      "liquidityUsd": 611401.7129829738,
+      "volume24hUsd": 452918.256971359,
+      "priceChange24h": 2.638,
       "coingeckoCoinId": "pyth-network",
+      "coverageStatus": "full",
       "assetClass": "major",
       "verified": true,
       "pools": [
@@ -436,11 +449,11 @@
           "id": "solana_9n3dSLrERZQp95dHXywft7xV8D8xnGFLaUHtEhQVaXaC",
           "address": "9n3dSLrERZQp95dHXywft7xV8D8xnGFLaUHtEhQVaXaC",
           "name": "PYTH / SOL 0.25%",
-          "reserveUsd": 261076.6364,
-          "volume24hUsd": 179870.432045577,
-          "tokenBalance": 2164265.900941,
+          "reserveUsd": 261003.2321,
+          "volume24hUsd": 182443.606340557,
+          "tokenBalance": 2192807.883292,
           "tokenSide": "base",
-          "priceChange24h": 3.372
+          "priceChange24h": 2.638
         }
       ],
       "tokenAccountCount": 1
@@ -452,15 +465,16 @@
       "name": "BOOK OF MEME",
       "decimals": 6,
       "amount": 19925937877.022842,
-      "priceUsd": 0.0004083439946,
-      "valueUsd": 8136637.068854951,
+      "priceUsd": 0.0004077455414,
+      "valueUsd": 8124712.327569446,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/36071/large/bome.png?1710407255",
-      "marketCapUsd": 28175596.6113862,
-      "fdvUsd": 28121339.6758935,
-      "liquidityUsd": 4154081.107747554,
-      "volume24hUsd": 464992.755507699,
-      "priceChange24h": -2.125,
+      "marketCapUsd": 28134303.5467126,
+      "fdvUsd": 28080126.1280861,
+      "liquidityUsd": 4145111.3275989555,
+      "volume24hUsd": 462564.172012427,
+      "priceChange24h": -1.978,
       "coingeckoCoinId": "book-of-meme",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -468,11 +482,11 @@
           "id": "solana_DSUvc5qf5LJHHV5e2tD184ixotSnCnwj7i4jJa4Xsrmt",
           "address": "DSUvc5qf5LJHHV5e2tD184ixotSnCnwj7i4jJa4Xsrmt",
           "name": "BOME / SOL",
-          "reserveUsd": 8209231.1293,
-          "volume24hUsd": 463066.716229049,
-          "tokenBalance": 10064814825.0247,
+          "reserveUsd": 8217472.0955,
+          "volume24hUsd": 460640.170654254,
+          "tokenBalance": 10059948764.2391,
           "tokenSide": "base",
-          "priceChange24h": -2.125
+          "priceChange24h": -1.978
         }
       ],
       "tokenAccountCount": 1
@@ -484,15 +498,16 @@
       "name": "IO",
       "decimals": 8,
       "amount": 97000000,
-      "priceUsd": 0.07346671095,
-      "valueUsd": 7126270.96215,
+      "priceUsd": 0.07372809275,
+      "valueUsd": 7151624.99675,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/37754/large/io_blackbg.png?1715446363",
-      "marketCapUsd": 32471390.7624786,
-      "fdvUsd": 58527050.6056082,
-      "liquidityUsd": 181087.8933927766,
-      "volume24hUsd": 52368.7921623554,
-      "priceChange24h": 2.466,
+      "marketCapUsd": 32586918.3317529,
+      "fdvUsd": 58735279.6877168,
+      "liquidityUsd": 181166.25154579428,
+      "volume24hUsd": 51696.3122687509,
+      "priceChange24h": 2.904,
       "coingeckoCoinId": "io",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -500,43 +515,11 @@
           "id": "solana_DeC8TwoqTD8q5iQ9eG8L5syAvzadA4yMXpSgxywA6uxe",
           "address": "DeC8TwoqTD8q5iQ9eG8L5syAvzadA4yMXpSgxywA6uxe",
           "name": "IO / USDC",
-          "reserveUsd": 50845.2839,
-          "volume24hUsd": 41750.2166493258,
-          "tokenBalance": 342005.19990466,
+          "reserveUsd": 51062.4654,
+          "volume24hUsd": 41264.0732678899,
+          "tokenBalance": 341772.54088464,
           "tokenSide": "base",
-          "priceChange24h": 2.466
-        }
-      ],
-      "tokenAccountCount": 1
-    },
-    {
-      "id": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
-      "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
-      "symbol": "Pnut",
-      "name": "Peanut the Squirrel",
-      "decimals": 6,
-      "amount": 200000000,
-      "priceUsd": 0.02283324986,
-      "valueUsd": 4566649.972,
-      "imageUrl": "https://coin-images.coingecko.com/coins/images/51301/large/Peanut_the_Squirrel.png?1734941241",
-      "marketCapUsd": 22829608.4995564,
-      "fdvUsd": 22829608.4995564,
-      "liquidityUsd": 1758410.4239987414,
-      "volume24hUsd": 113660.671390408,
-      "priceChange24h": -5.081,
-      "coingeckoCoinId": "peanut-the-squirrel",
-      "assetClass": "long-tail",
-      "verified": true,
-      "pools": [
-        {
-          "id": "solana_4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
-          "address": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
-          "name": "Pnut / SOL",
-          "reserveUsd": 1724421.9135,
-          "volume24hUsd": 117247.432939505,
-          "tokenBalance": 37810043.864878,
-          "tokenSide": "base",
-          "priceChange24h": -5.081
+          "priceChange24h": 2.904
         }
       ],
       "tokenAccountCount": 1
@@ -548,15 +531,16 @@
       "name": "Wormhole Token",
       "decimals": 6,
       "amount": 627075141.033,
-      "priceUsd": 0.007270037,
-      "valueUsd": 4558859.477090128,
+      "priceUsd": 0.007288904659,
+      "valueUsd": 4570690.917018516,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/35087/large/W_Token_%283%29.png?1758122686",
-      "marketCapUsd": 50063799.468846,
-      "fdvUsd": 72700048.3703781,
-      "liquidityUsd": 465379.14328720025,
-      "volume24hUsd": 24440.6640068912,
-      "priceChange24h": -1.208,
+      "marketCapUsd": 50193728.2031993,
+      "fdvUsd": 72888724.1275601,
+      "liquidityUsd": 465305.9638764789,
+      "volume24hUsd": 24390.0011656591,
+      "priceChange24h": -0.511,
       "coingeckoCoinId": "wormhole",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -564,11 +548,44 @@
           "id": "solana_4gBdoceUxqqcyzgAqkN3wC5FivB34FwFJvTvgdUf6vLz",
           "address": "4gBdoceUxqqcyzgAqkN3wC5FivB34FwFJvTvgdUf6vLz",
           "name": "W / USDC",
-          "reserveUsd": 93517.1816,
-          "volume24hUsd": 7987.7709012567,
-          "tokenBalance": 6448163.4622,
+          "reserveUsd": 93627.4504,
+          "volume24hUsd": 7957.6281117542,
+          "tokenBalance": 6441015.448288,
           "tokenSide": "base",
-          "priceChange24h": -1.208
+          "priceChange24h": -0.511
+        }
+      ],
+      "tokenAccountCount": 1
+    },
+    {
+      "id": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+      "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+      "symbol": "Pnut",
+      "name": "Peanut the Squirrel",
+      "decimals": 6,
+      "amount": 200000000,
+      "priceUsd": 0.02280543279,
+      "valueUsd": 4561086.558,
+      "imageUrl": "https://coin-images.coingecko.com/coins/images/51301/large/Peanut_the_Squirrel.png?1734941241",
+      "marketCapUsd": 22801795.8631474,
+      "fdvUsd": 22801795.8631474,
+      "liquidityUsd": 1750721.6400345885,
+      "volume24hUsd": 117364.739856677,
+      "priceChange24h": -4.58,
+      "coingeckoCoinId": "peanut-the-squirrel",
+      "coverageStatus": "full",
+      "assetClass": "long-tail",
+      "verified": true,
+      "pools": [
+        {
+          "id": "solana_4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
+          "address": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
+          "name": "Pnut / SOL",
+          "reserveUsd": 1727388.7191,
+          "volume24hUsd": 117282.056698237,
+          "tokenBalance": 37825443.633449,
+          "tokenSide": "base",
+          "priceChange24h": -4.58
         }
       ],
       "tokenAccountCount": 1
@@ -580,15 +597,16 @@
       "name": "Act I : The AI Prophecy",
       "decimals": 6,
       "amount": 389389372.797,
-      "priceUsd": 0.01163125891,
-      "valueUsd": 4529088.611804417,
+      "priceUsd": 0.01160548093,
+      "valueUsd": 4519050.940340244,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/50984/large/ai_prophecy.jpg?1729653897",
-      "marketCapUsd": 11029026.7701138,
-      "fdvUsd": 11029026.5682304,
-      "liquidityUsd": 726663.561912993,
-      "volume24hUsd": 274431.680922711,
-      "priceChange24h": -0.336,
+      "marketCapUsd": 11004583.4949454,
+      "fdvUsd": 11004583.2935094,
+      "liquidityUsd": 726975.8048430507,
+      "volume24hUsd": 273397.336734178,
+      "priceChange24h": -0.106,
       "coingeckoCoinId": "act-i-the-ai-prophecy",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -596,11 +614,11 @@
           "id": "solana_B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
           "address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
           "name": "ACT / SOL",
-          "reserveUsd": 1209617.1307,
-          "volume24hUsd": 273106.582041215,
-          "tokenBalance": 51931445.650857,
+          "reserveUsd": 1209550.3667,
+          "volume24hUsd": 271974.960623702,
+          "tokenBalance": 52037808.441688,
           "tokenSide": "base",
-          "priceChange24h": -0.336
+          "priceChange24h": -0.106
         }
       ],
       "tokenAccountCount": 1
@@ -612,15 +630,16 @@
       "name": "JITO",
       "decimals": 9,
       "amount": 17000013.898066092,
-      "priceUsd": 0.1627186577,
-      "valueUsd": 2766219.4423746592,
+      "priceUsd": 0.1626986747,
+      "valueUsd": 2765879.731096934,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png?1701137022",
-      "marketCapUsd": 89870303.1153154,
-      "fdvUsd": 160414607.674382,
-      "liquidityUsd": 625241.2665121966,
-      "volume24hUsd": 101496.751205437,
-      "priceChange24h": 4.752,
+      "marketCapUsd": 89859264.8179207,
+      "fdvUsd": 160394907.578445,
+      "liquidityUsd": 627833.7844370786,
+      "volume24hUsd": 101909.363044829,
+      "priceChange24h": 4.725,
       "coingeckoCoinId": "jito-governance-token",
+      "coverageStatus": "full",
       "assetClass": "major",
       "verified": true,
       "pools": [
@@ -628,11 +647,11 @@
           "id": "solana_G2FiE1yn9N9ZJx5e1E2LxxMnHvb1H3hCuHLPfKJ98smA",
           "address": "G2FiE1yn9N9ZJx5e1E2LxxMnHvb1H3hCuHLPfKJ98smA",
           "name": "JTO / JitoSOL",
-          "reserveUsd": 485546.0056,
-          "volume24hUsd": 83283.9645529615,
-          "tokenBalance": 2028317.5551815,
+          "reserveUsd": 487184.3937,
+          "volume24hUsd": 84143.2253806249,
+          "tokenBalance": 2035099.4417268,
           "tokenSide": "base",
-          "priceChange24h": 4.752
+          "priceChange24h": 4.725
         }
       ],
       "tokenAccountCount": 1
@@ -644,15 +663,16 @@
       "name": "Meteora",
       "decimals": 6,
       "amount": 10000000,
-      "priceUsd": 0.171998327,
-      "valueUsd": 1719983.27,
+      "priceUsd": 0.1723298147,
+      "valueUsd": 1723298.147,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/69110/large/meteora.png?1757517561",
-      "marketCapUsd": 98475297.3309407,
-      "fdvUsd": 171606656.008786,
-      "liquidityUsd": 2877287.7999431044,
-      "volume24hUsd": 1323982.45136698,
-      "priceChange24h": 3.45,
+      "marketCapUsd": 98665086.088042,
+      "fdvUsd": 171937388.840643,
+      "liquidityUsd": 2870397.5993687157,
+      "volume24hUsd": 1322366.09275664,
+      "priceChange24h": 3.105,
       "coingeckoCoinId": "meteora",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -660,11 +680,11 @@
           "id": "solana_BnztueWcXv93mgW7yJe8WYpnCxpz34nujPhfjQT6SLu1",
           "address": "BnztueWcXv93mgW7yJe8WYpnCxpz34nujPhfjQT6SLu1",
           "name": "MET / USDC",
-          "reserveUsd": 2098436.0399,
-          "volume24hUsd": 132317.722545685,
-          "tokenBalance": 7225889.534855,
+          "reserveUsd": 2127728.6308,
+          "volume24hUsd": 130730.917217073,
+          "tokenBalance": 7216642.843444,
           "tokenSide": "base",
-          "priceChange24h": 3.45
+          "priceChange24h": 3.105
         }
       ],
       "tokenAccountCount": 1
@@ -676,15 +696,16 @@
       "name": "Kamino",
       "decimals": 6,
       "amount": 70000000,
-      "priceUsd": 0.01888546682,
-      "valueUsd": 1321982.6774,
+      "priceUsd": 0.01895942537,
+      "valueUsd": 1327159.7759,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/35801/large/Kamino_200x200.png?1767944671",
-      "marketCapUsd": 116857067.256482,
-      "fdvUsd": 188853803.786945,
-      "liquidityUsd": 1840864.6198003192,
-      "volume24hUsd": 1904973.9812002,
-      "priceChange24h": -0.639,
+      "marketCapUsd": 117314698.51013,
+      "fdvUsd": 189593385.953537,
+      "liquidityUsd": 1828672.9351865435,
+      "volume24hUsd": 1945465.81312939,
+      "priceChange24h": -0.657,
       "coingeckoCoinId": "kamino",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -692,11 +713,11 @@
           "id": "solana_3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
           "address": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
           "name": "KMNO / USDC",
-          "reserveUsd": 1190956.6816,
-          "volume24hUsd": 1736399.89729756,
-          "tokenBalance": 58743934.117297,
+          "reserveUsd": 1191591.8375,
+          "volume24hUsd": 1733015.148767,
+          "tokenBalance": 58672678.856895,
           "tokenSide": "base",
-          "priceChange24h": -0.639
+          "priceChange24h": -0.657
         }
       ],
       "tokenAccountCount": 1
@@ -708,15 +729,16 @@
       "name": "DoubleZero",
       "decimals": 8,
       "amount": 80000000,
-      "priceUsd": 0.0135820862,
-      "valueUsd": 1086566.896,
+      "priceUsd": 0.01358374696,
+      "valueUsd": 1086699.7568,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/68339/large/Coingecko_-_PFP.png?1755694420",
-      "marketCapUsd": 73694530.1482744,
-      "fdvUsd": 135751082.569545,
-      "liquidityUsd": 715895.1395963292,
-      "volume24hUsd": 467436.615269009,
-      "priceChange24h": -1.354,
+      "marketCapUsd": 73703541.1920448,
+      "fdvUsd": 135767681.616238,
+      "liquidityUsd": 714073.3868224219,
+      "volume24hUsd": 471965.157458425,
+      "priceChange24h": -1.584,
       "coingeckoCoinId": "doublezero",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -724,11 +746,11 @@
           "id": "solana_5Guq7ooZFtNju48kVNRzCVJmE9erW4DPcTQyrAk3z4UE",
           "address": "5Guq7ooZFtNju48kVNRzCVJmE9erW4DPcTQyrAk3z4UE",
           "name": "2Z / USDC",
-          "reserveUsd": 465251.2847,
-          "volume24hUsd": 226236.576647228,
-          "tokenBalance": 17003449.7824445,
+          "reserveUsd": 465446.6969,
+          "volume24hUsd": 225957.6605301,
+          "tokenBalance": 17007015.2133474,
           "tokenSide": "base",
-          "priceChange24h": -1.354
+          "priceChange24h": -1.584
         }
       ],
       "tokenAccountCount": 1
@@ -745,10 +767,11 @@
       "imageUrl": "https://coin-images.coingecko.com/coins/images/53022/large/bio.jpg?1735011002",
       "marketCapUsd": 26229956.7939372,
       "fdvUsd": 2583750.30687034,
-      "liquidityUsd": 196634.05287056766,
-      "volume24hUsd": 49797.1059111505,
+      "liquidityUsd": 194754.96252376825,
+      "volume24hUsd": 49763.6072084345,
       "priceChange24h": -0.509,
       "coingeckoCoinId": "bio-protocol",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -756,7 +779,7 @@
           "id": "solana_4LuGwek6Jv4xpGvsQwZXonmLuRhrpHtmKVs95bN9EkTm",
           "address": "4LuGwek6Jv4xpGvsQwZXonmLuRhrpHtmKVs95bN9EkTm",
           "name": "BIO / SOL",
-          "reserveUsd": 190138.4487,
+          "reserveUsd": 190385.4483,
           "volume24hUsd": 48214.1120663613,
           "tokenBalance": 9959104.75923436,
           "tokenSide": "base",
@@ -772,15 +795,16 @@
       "name": "Orca",
       "decimals": 6,
       "amount": 500000,
-      "priceUsd": 1.0146128533,
-      "valueUsd": 507306.42665000004,
+      "priceUsd": 1.019081269,
+      "valueUsd": 509540.6345,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/17547/large/Orca_Logo.png?1696517083",
-      "marketCapUsd": 61687170.0058866,
-      "fdvUsd": 76095452.0871097,
-      "liquidityUsd": 1280111.1018536869,
-      "volume24hUsd": 349604.516596381,
-      "priceChange24h": -3.245,
+      "marketCapUsd": 61958843.9968441,
+      "fdvUsd": 76430581.0152199,
+      "liquidityUsd": 1280751.622532062,
+      "volume24hUsd": 351379.776215643,
+      "priceChange24h": -2.735,
       "coingeckoCoinId": "orca",
+      "coverageStatus": "full",
       "assetClass": "major",
       "verified": true,
       "pools": [
@@ -788,11 +812,11 @@
           "id": "solana_Hxw77h9fEx598afiiZunwHaX3vYu9UskDk9EpPNZp1mG",
           "address": "Hxw77h9fEx598afiiZunwHaX3vYu9UskDk9EpPNZp1mG",
           "name": "ORCA / SOL",
-          "reserveUsd": 350179.1018,
-          "volume24hUsd": 264340.380245366,
-          "tokenBalance": 224514.858542,
+          "reserveUsd": 351456.351,
+          "volume24hUsd": 266275.471800783,
+          "tokenBalance": 224650.724307,
           "tokenSide": "base",
-          "priceChange24h": -3.245
+          "priceChange24h": -2.735
         }
       ],
       "tokenAccountCount": 1
@@ -813,6 +837,7 @@
       "volume24hUsd": 2.5677726975,
       "priceChange24h": 0,
       "coingeckoCoinId": "conan-meme",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -836,15 +861,16 @@
       "name": "cat in a dogs world",
       "decimals": 5,
       "amount": 80000000,
-      "priceUsd": 0.000259765413,
-      "valueUsd": 20781.23304,
+      "priceUsd": 0.0002584975221,
+      "valueUsd": 20679.801768,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/36440/large/MEW.png?1711442286",
-      "marketCapUsd": 23090258.9376952,
-      "fdvUsd": 23089344.8956898,
-      "liquidityUsd": 3036834.769778265,
-      "volume24hUsd": 138222.59717224,
-      "priceChange24h": -2.006,
+      "marketCapUsd": 22977557.5224923,
+      "fdvUsd": 22976647.9418414,
+      "liquidityUsd": 3020835.421281994,
+      "volume24hUsd": 139327.20488449,
+      "priceChange24h": -1.275,
       "coingeckoCoinId": "cat-in-a-dogs-world",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -852,11 +878,11 @@
           "id": "solana_879F697iuDJGMevRkRcnW21fcXiAeLJK1ffsw2ATebce",
           "address": "879F697iuDJGMevRkRcnW21fcXiAeLJK1ffsw2ATebce",
           "name": "MEW / SOL",
-          "reserveUsd": 5298474.9942,
-          "volume24hUsd": 139481.519186022,
-          "tokenBalance": 10318029376.0972,
+          "reserveUsd": 5327076.9299,
+          "volume24hUsd": 139313.018360232,
+          "tokenBalance": 10316822601.8704,
           "tokenSide": "base",
-          "priceChange24h": -2.006
+          "priceChange24h": -1.275
         }
       ],
       "tokenAccountCount": 1
@@ -868,15 +894,16 @@
       "name": "SPX6900 (Wormhole)",
       "decimals": 8,
       "amount": 64707.345,
-      "priceUsd": 0.2548627899,
-      "valueUsd": 16491.494473721814,
+      "priceUsd": 0.2566525279,
+      "valueUsd": 16607.303667947424,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/31401/large/centeredcoin_%281%29.png?1737048493",
-      "marketCapUsd": 237273989.56823,
-      "fdvUsd": 19694485.7355042,
-      "liquidityUsd": 2162576.2003493095,
-      "volume24hUsd": 262055.12821349,
-      "priceChange24h": -1.401,
+      "marketCapUsd": 238940212.707566,
+      "fdvUsd": 19832787.4849271,
+      "liquidityUsd": 2152013.2962539815,
+      "volume24hUsd": 270138.419077063,
+      "priceChange24h": -1.24,
       "coingeckoCoinId": "spx6900",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -884,11 +911,11 @@
           "id": "solana_9t1H1uDJ558iMPNkEPSN1fqkpC4XSPQ6cqSf6uEsTfTR",
           "address": "9t1H1uDJ558iMPNkEPSN1fqkpC4XSPQ6cqSf6uEsTfTR",
           "name": "SPX / SOL",
-          "reserveUsd": 1345053.6679,
-          "volume24hUsd": 78129.0155216506,
-          "tokenBalance": 2628342.09521878,
+          "reserveUsd": 1344089.4722,
+          "volume24hUsd": 78085.3876917368,
+          "tokenBalance": 2628275.0799515,
           "tokenSide": "base",
-          "priceChange24h": -1.401
+          "priceChange24h": -1.24
         }
       ],
       "tokenAccountCount": 1
@@ -905,10 +932,11 @@
       "imageUrl": "https://coin-images.coingecko.com/coins/images/50390/large/wc-token1.png?1727569464",
       "marketCapUsd": 12457095.8993917,
       "fdvUsd": 342587.132739519,
-      "liquidityUsd": 18209.373733745277,
-      "volume24hUsd": 1348.2734973152,
-      "priceChange24h": -1.582,
+      "liquidityUsd": 18218.55416333118,
+      "volume24hUsd": 1340.6066079964,
+      "priceChange24h": -1.296,
       "coingeckoCoinId": "connect-token-wct",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -916,11 +944,11 @@
           "id": "solana_BCuKbW9ZcaAxrYgeXdeTjE7Zc17ZeKhgvNiFAuAgn8ny",
           "address": "BCuKbW9ZcaAxrYgeXdeTjE7Zc17ZeKhgvNiFAuAgn8ny",
           "name": "WCT / USDC",
-          "reserveUsd": 26910.7547,
-          "volume24hUsd": 1296.9985892023,
+          "reserveUsd": 26941.1438,
+          "volume24hUsd": 1289.3316998835,
           "tokenBalance": 544320.6460099,
           "tokenSide": "base",
-          "priceChange24h": -1.582
+          "priceChange24h": -1.296
         }
       ],
       "tokenAccountCount": 1
@@ -937,9 +965,10 @@
       "imageUrl": "https://assets.geckoterminal.com/ioia4dpj77y8b55k86uqn1qa0pxn",
       "marketCapUsd": 1533599.2789542,
       "fdvUsd": 1115026.35300531,
-      "liquidityUsd": 9753.106716923121,
-      "volume24hUsd": 66.3881874425,
+      "liquidityUsd": 9753.931309832515,
+      "volume24hUsd": 64.6194489401,
       "priceChange24h": -5.327,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -968,6 +997,7 @@
       "imageUrl": "https://assets.geckoterminal.com/0annij732hfqzfd3be1jrmz8fykr",
       "liquidityUsd": 9707.614017791364,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -985,6 +1015,7 @@
       "imageUrl": "https://assets.geckoterminal.com/w4129wu10jgtures4f8vrika0edg",
       "liquidityUsd": 3042.875751651593,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -997,13 +1028,14 @@
       "name": "business cat",
       "decimals": 6,
       "amount": 35716877.826709,
-      "priceUsd": 0.00006852995286,
-      "valueUsd": 2447.675953770747,
+      "priceUsd": 0.00007109073078,
+      "valueUsd": 2539.138945880721,
       "imageUrl": "https://assets.geckoterminal.com/sstafytr9o6i6k0fskwb28wg9u8e",
-      "fdvUsd": 68529.9528575644,
-      "liquidityUsd": 10912.379028115995,
-      "volume24hUsd": 623.06685264296,
-      "priceChange24h": -10.257,
+      "fdvUsd": 71090.7307754863,
+      "liquidityUsd": 10935.163662411462,
+      "volume24hUsd": 713.98144689846,
+      "priceChange24h": -6.903,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1011,11 +1043,11 @@
           "id": "solana_5naXDwF6VHW8z13UfSWevvudHNFDSaYb1ctHG5Bimapa",
           "address": "5naXDwF6VHW8z13UfSWevvudHNFDSaYb1ctHG5Bimapa",
           "name": "BIZCAT / SOL",
-          "reserveUsd": 17034.3021,
-          "volume24hUsd": 589.5769476127,
-          "tokenBalance": 130269698.072482,
+          "reserveUsd": 16979.2816,
+          "volume24hUsd": 680.4915418682,
+          "tokenBalance": 129001690.251791,
           "tokenSide": "base",
-          "priceChange24h": -10.257
+          "priceChange24h": -6.903
         }
       ],
       "tokenAccountCount": 1
@@ -1032,6 +1064,7 @@
       "imageUrl": "https://assets.geckoterminal.com/cxqnjuiw6ii9795epkxvgdz0vuu5",
       "liquidityUsd": 5229.645197530989,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -1044,15 +1077,16 @@
       "name": "Turbo (Wormhole)",
       "decimals": 8,
       "amount": 4423149.022,
-      "priceUsd": 0.000509910682,
-      "valueUsd": 2255.410934395653,
+      "priceUsd": 0.0005114614533,
+      "valueUsd": 2262.270226954594,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/30117/large/TurboMark-QL_200.png?1708079597",
-      "marketCapUsd": 35183837.0606834,
-      "fdvUsd": 78961.0554466153,
-      "liquidityUsd": 17381.92623779475,
-      "volume24hUsd": 563.8580000847,
-      "priceChange24h": -1.183,
+      "marketCapUsd": 35290840.2775539,
+      "fdvUsd": 79201.1965922698,
+      "liquidityUsd": 17397.226552412354,
+      "volume24hUsd": 565.7393646783,
+      "priceChange24h": -0.801,
       "coingeckoCoinId": "turbo",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1060,11 +1094,11 @@
           "id": "solana_Cv8iUHVG15a9juFbmJqZNXHLvWYKnvXQygEoCiL88Z74",
           "address": "Cv8iUHVG15a9juFbmJqZNXHLvWYKnvXQygEoCiL88Z74",
           "name": "TURBO / SOL",
-          "reserveUsd": 12667.138,
-          "volume24hUsd": 554.6755024286,
-          "tokenBalance": 12446155.645416,
+          "reserveUsd": 12727.3834,
+          "volume24hUsd": 556.5568670222,
+          "tokenBalance": 12444326.1075084,
           "tokenSide": "base",
-          "priceChange24h": -1.183
+          "priceChange24h": -0.801
         }
       ],
       "tokenAccountCount": 1
@@ -1081,8 +1115,9 @@
       "imageUrl": "https://assets.geckoterminal.com/424ix3wkhjigykrcrwh5h7jbl68c",
       "fdvUsd": 29232.8358590871,
       "liquidityUsd": 10422.925587527072,
-      "volume24hUsd": 3728.0218731221,
-      "priceChange24h": -10.25,
+      "volume24hUsd": 3624.2422308358,
+      "priceChange24h": -5.059,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1090,11 +1125,11 @@
           "id": "solana_2teJ7gsf35mWUcDQM3rGV1886xaiJjzza64Xqen1odro",
           "address": "2teJ7gsf35mWUcDQM3rGV1886xaiJjzza64Xqen1odro",
           "name": "WSB / SOL",
-          "reserveUsd": 11103.6708,
-          "volume24hUsd": 3664.3738331859,
+          "reserveUsd": 11081.4799,
+          "volume24hUsd": 3560.5941908996,
           "tokenBalance": 197789709.264295,
           "tokenSide": "base",
-          "priceChange24h": -10.25
+          "priceChange24h": -5.059
         }
       ],
       "tokenAccountCount": 1
@@ -1106,15 +1141,16 @@
       "name": "USD Coin",
       "decimals": 6,
       "amount": 1195.494477,
-      "priceUsd": 0.9989289806,
-      "valueUsd": 1194.21407922254,
+      "priceUsd": 1.0003437632,
+      "valueUsd": 1195.9054440069958,
       "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-      "marketCapUsd": 69772915470.7363,
-      "fdvUsd": 8188827924.55639,
-      "liquidityUsd": 295484848.3620418,
-      "volume24hUsd": 574331264.777523,
+      "marketCapUsd": 69871734815.2739,
+      "fdvUsd": 8200425757.36267,
+      "liquidityUsd": 295825696.1155114,
+      "volume24hUsd": 575212122.493137,
       "priceChange24h": -0.4,
       "coingeckoCoinId": "usd-coin",
+      "coverageStatus": "full",
       "assetClass": "stablecoin",
       "verified": true,
       "pools": [
@@ -1122,9 +1158,9 @@
           "id": "solana_6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
           "address": "6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
           "name": "MONERO / USDC",
-          "reserveUsd": 5909048424.2365,
+          "reserveUsd": 5929837409.3086,
           "volume24hUsd": 1273576.3849133,
-          "tokenBalance": 20184.604433,
+          "tokenBalance": 20198.454433,
           "tokenSide": "quote",
           "priceChange24h": -0.4
         }
@@ -1143,6 +1179,7 @@
       "imageUrl": "https://assets.geckoterminal.com/ocaiiyhszsik3i01u1upjjuqk7g3",
       "liquidityUsd": 3755.4491033989166,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -1160,6 +1197,7 @@
       "imageUrl": "https://assets.geckoterminal.com/99hmd3tvinmr2wk7v5zjleovd5q9",
       "liquidityUsd": 34498.2246755681,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -1179,6 +1217,7 @@
       "liquidityUsd": 39984.32210517353,
       "volume24hUsd": 1.8263769151,
       "priceChange24h": -2.993,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1186,7 +1225,7 @@
           "id": "solana_7qwn3YvXFuxGCEVdDVsdjsngU8Yx9S7WxaKTpThAZPiF",
           "address": "7qwn3YvXFuxGCEVdDVsdjsngU8Yx9S7WxaKTpThAZPiF",
           "name": "SEAL / SOL",
-          "reserveUsd": 7069.7766,
+          "reserveUsd": 7085.6329,
           "volume24hUsd": 1.8263769151,
           "tokenBalance": 218109756.318339,
           "tokenSide": "base",
@@ -1207,6 +1246,7 @@
       "imageUrl": "https://assets.geckoterminal.com/crnvd5i0wl12hqyrk7iulaalexdj",
       "liquidityUsd": 3786.932293900849,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -1226,6 +1266,7 @@
       "liquidityUsd": 5156.460551844373,
       "volume24hUsd": 0,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1233,7 +1274,7 @@
           "id": "solana_Fc49oR8YC6Yfm56bQKpJnqznaCHZfE23CMyJVfYu4Ahp",
           "address": "Fc49oR8YC6Yfm56bQKpJnqznaCHZfE23CMyJVfYu4Ahp",
           "name": "Stag / SOL",
-          "reserveUsd": 10242.8073,
+          "reserveUsd": 10238.7504,
           "volume24hUsd": 0,
           "tokenBalance": 227941641.769556,
           "tokenSide": "base",
@@ -1254,6 +1295,7 @@
       "imageUrl": "https://assets.geckoterminal.com/r7qv10rhgbboh5z3o9x5mswp4xct",
       "liquidityUsd": 3269.0988672354397,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -1273,6 +1315,7 @@
       "liquidityUsd": 3212.365414662107,
       "volume24hUsd": 0,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1305,6 +1348,7 @@
       "volume24hUsd": 7.7835076932,
       "priceChange24h": 0,
       "coingeckoCoinId": "cat-terminal",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1333,6 +1377,7 @@
       "imageUrl": "https://assets.geckoterminal.com/gmtvpi7bxvn9ihnuefaiarcv2xqr",
       "liquidityUsd": 2478.6207060744314,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -1352,6 +1397,7 @@
       "liquidityUsd": 22107.185872954567,
       "volume24hUsd": 1223.6524218481,
       "priceChange24h": 4.811,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1382,6 +1428,7 @@
       "liquidityUsd": 465.03507884631836,
       "volume24hUsd": 0,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1412,6 +1459,7 @@
       "liquidityUsd": 617.0439952551184,
       "volume24hUsd": 0,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1419,7 +1467,7 @@
           "id": "solana_BxdPRKmG1dhyYfmPqdmqxreqC4Q94qUfKKXxjfW7WH9f",
           "address": "BxdPRKmG1dhyYfmPqdmqxreqC4Q94qUfKKXxjfW7WH9f",
           "name": "🚬 / WSB",
-          "reserveUsd": 913.2192,
+          "reserveUsd": 912.4221,
           "volume24hUsd": 0,
           "tokenBalance": 476428611.697905,
           "tokenSide": "base",
@@ -1442,6 +1490,7 @@
       "liquidityUsd": 3051.2479738501283,
       "volume24hUsd": 9.9256831093,
       "priceChange24h": -4.506,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1449,7 +1498,7 @@
           "id": "solana_GekJ9s28Zpv1kgXctKYwbCEuQpeWFngcxCaKZvyCvFs9",
           "address": "GekJ9s28Zpv1kgXctKYwbCEuQpeWFngcxCaKZvyCvFs9",
           "name": "LQX / SOL",
-          "reserveUsd": 5075.9329,
+          "reserveUsd": 5081.4024,
           "volume24hUsd": 9.9256831093,
           "tokenBalance": 363151544.667494,
           "tokenSide": "base",
@@ -1472,6 +1521,7 @@
       "liquidityUsd": 2876.011876032839,
       "volume24hUsd": 0.4123598428,
       "priceChange24h": -2.933,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1502,6 +1552,7 @@
       "liquidityUsd": 3335.806267162681,
       "volume24hUsd": 0,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1532,6 +1583,7 @@
       "liquidityUsd": 1574.0172523961883,
       "volume24hUsd": 0,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1560,6 +1612,7 @@
       "imageUrl": "https://assets.geckoterminal.com/08pclazi075gzts5x1t0cn3d1hph",
       "liquidityUsd": 2137.5149062905525,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -1577,6 +1630,7 @@
       "imageUrl": "https://assets.geckoterminal.com/9jqklqbb3l2zdjjpqs3k1ow0cz7n",
       "liquidityUsd": 2123.6324047839,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -1594,6 +1648,7 @@
       "imageUrl": "https://assets.geckoterminal.com/sfcpogaphenzs2kl1w6otgqidq7f",
       "liquidityUsd": 4365.811448224897,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -1613,6 +1668,7 @@
       "liquidityUsd": 913.8954975977907,
       "volume24hUsd": 0,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1642,6 +1698,7 @@
       "liquidityUsd": 2047.4896368174745,
       "volume24hUsd": 0,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1670,6 +1727,7 @@
       "imageUrl": "https://assets.geckoterminal.com/yo704t0g9nvhzqdx5aslonhj9eg7",
       "liquidityUsd": 5128.363162067338,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -1687,6 +1745,7 @@
       "imageUrl": "https://assets.geckoterminal.com/a4xyqu2aw13nh4i1rq2fcfh89o5s",
       "liquidityUsd": 2533.422799411067,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -1706,6 +1765,7 @@
       "liquidityUsd": 4894.839667877931,
       "volume24hUsd": 15.3963260989,
       "priceChange24h": -3.564,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1713,7 +1773,7 @@
           "id": "solana_EP4QNWsS6cv1cAu2xVnHZx2StvDFrP3DZAq4MZYz4dPA",
           "address": "EP4QNWsS6cv1cAu2xVnHZx2StvDFrP3DZAq4MZYz4dPA",
           "name": "🏈GOATTB / SOL",
-          "reserveUsd": 9516.8759,
+          "reserveUsd": 9546.9791,
           "volume24hUsd": 7.6244890553,
           "tokenBalance": 22923.0126,
           "tokenSide": "base",
@@ -1738,6 +1798,7 @@
       "volume24hUsd": 0,
       "priceChange24h": 0.9,
       "coingeckoCoinId": "x-community",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1770,6 +1831,7 @@
       "volume24hUsd": 3673.5242947126,
       "priceChange24h": -8.988,
       "coingeckoCoinId": "tung-tung-tung-sahur",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1800,6 +1862,7 @@
       "liquidityUsd": 202.0138105790408,
       "volume24hUsd": 122.1087435224,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1830,6 +1893,7 @@
       "liquidityUsd": 1154.8239751444612,
       "volume24hUsd": 0,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1860,6 +1924,7 @@
       "liquidityUsd": 1137.7288106858362,
       "volume24hUsd": 0,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1867,7 +1932,7 @@
           "id": "solana_6aUzDZfCmQZeftUq8b5nMUFNPM5Q3VL3bFXEjGDQRnv6",
           "address": "6aUzDZfCmQZeftUq8b5nMUFNPM5Q3VL3bFXEjGDQRnv6",
           "name": "WNL / WSB",
-          "reserveUsd": 1388.7987,
+          "reserveUsd": 1386.7742,
           "volume24hUsd": 0,
           "tokenBalance": 625572242.498403,
           "tokenSide": "base",
@@ -1889,6 +1954,7 @@
       "liquidityUsd": 4596.109443921696,
       "volume24hUsd": 6.6439129245,
       "priceChange24h": -1.959,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1896,7 +1962,7 @@
           "id": "solana_2zYu5jZRaUayoU3qTEfnS2iWN4BHKgznUYkeopRgCEAP",
           "address": "2zYu5jZRaUayoU3qTEfnS2iWN4BHKgznUYkeopRgCEAP",
           "name": "King / SOL",
-          "reserveUsd": 9083.8104,
+          "reserveUsd": 9082.35,
           "volume24hUsd": 6.6439129245,
           "tokenBalance": 257511010.064491,
           "tokenSide": "base",
@@ -1917,6 +1983,7 @@
       "imageUrl": "https://assets.geckoterminal.com/r8ndbh7hz2ximioi3bnl6exxlhta",
       "liquidityUsd": 1324.2778834790017,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -1936,6 +2003,7 @@
       "liquidityUsd": 1882.2824888039172,
       "volume24hUsd": 0,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1968,6 +2036,7 @@
       "volume24hUsd": 28.2985627407,
       "priceChange24h": -81.467,
       "coingeckoCoinId": "khaokheowzoo",
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -1996,6 +2065,7 @@
       "imageUrl": "https://assets.geckoterminal.com/y6t569dibn590s3alfcqdfeq3ikc",
       "liquidityUsd": 2650.002913941849,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2013,6 +2083,7 @@
       "imageUrl": "https://assets.geckoterminal.com/i4u1v7vyd0u8c6b0mg70nhof867s",
       "liquidityUsd": 5655.954113445599,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2030,6 +2101,7 @@
       "imageUrl": "https://assets.geckoterminal.com/wzq3e0gmh3mcqo0zmtvaojwplkzt",
       "liquidityUsd": 2765.991677838043,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2047,6 +2119,7 @@
       "imageUrl": "https://assets.geckoterminal.com/m9zn6csqktpb7iabcdm6jtgvs07p",
       "liquidityUsd": 2819.246806274472,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2064,6 +2137,7 @@
       "imageUrl": "https://assets.geckoterminal.com/f5qorotykbok321f4a1r1ou265lf",
       "liquidityUsd": 2567.700512215519,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2081,6 +2155,7 @@
       "imageUrl": "https://assets.geckoterminal.com/nsjwzv8gu01qhjmxq2vl5axaywos",
       "liquidityUsd": 3379.986751467985,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2100,6 +2175,7 @@
       "liquidityUsd": 819.6441055322134,
       "volume24hUsd": 0,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -2130,6 +2206,7 @@
       "liquidityUsd": 354.5490383996231,
       "volume24hUsd": 8.7688964352,
       "priceChange24h": -2.33,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -2137,7 +2214,7 @@
           "id": "solana_3mYgoABAhwn8dEdJtVCDTVC8ZiQM71jS76psmNvPNcbj",
           "address": "3mYgoABAhwn8dEdJtVCDTVC8ZiQM71jS76psmNvPNcbj",
           "name": "BORSX / SOL",
-          "reserveUsd": 376.5468,
+          "reserveUsd": 378.2723,
           "volume24hUsd": 3.4503501981,
           "tokenBalance": 1372918181.6094,
           "tokenSide": "base",
@@ -2158,6 +2235,7 @@
       "imageUrl": "https://assets.geckoterminal.com/jekzj7h3kq9vydccb3qoupknw9gs",
       "liquidityUsd": 3842.881905103525,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2175,6 +2253,7 @@
       "imageUrl": "https://assets.geckoterminal.com/temkpg86a1xu6iht7is6kkkmmiwa",
       "liquidityUsd": 2291.2948754856357,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2192,6 +2271,7 @@
       "imageUrl": "https://assets.geckoterminal.com/dli6vdifdnre3iomwyshg1eesabp",
       "liquidityUsd": 1983.4627002512218,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2211,6 +2291,7 @@
       "liquidityUsd": 4690.9493043563925,
       "volume24hUsd": 29.8721605904,
       "priceChange24h": -3.907,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -2218,7 +2299,7 @@
           "id": "solana_AySKtmhQoR2YppsZTEXb8suuAzGyJpDuiZEchaQGYPRU",
           "address": "AySKtmhQoR2YppsZTEXb8suuAzGyJpDuiZEchaQGYPRU",
           "name": "REXXY / SOL",
-          "reserveUsd": 8914.9578,
+          "reserveUsd": 8902.4718,
           "volume24hUsd": 29.8721605904,
           "tokenBalance": 237358174.501285,
           "tokenSide": "base",
@@ -2241,6 +2322,7 @@
       "liquidityUsd": 1391.4722169604256,
       "volume24hUsd": 0,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -2269,6 +2351,7 @@
       "imageUrl": "https://assets.geckoterminal.com/0kz31x8h6uopuxsxjyvzzyo3s41x",
       "liquidityUsd": 1813.4344701280588,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2288,6 +2371,7 @@
       "liquidityUsd": 321.7733626356843,
       "volume24hUsd": 39.1207116014,
       "priceChange24h": -3.694,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -2295,7 +2379,7 @@
           "id": "solana_u6nFK5kpexgWztvs5zzw39kCmPNTuSHakVwDX6JHMAW",
           "address": "u6nFK5kpexgWztvs5zzw39kCmPNTuSHakVwDX6JHMAW",
           "name": "LAZARUS / WSB",
-          "reserveUsd": 403.3699,
+          "reserveUsd": 402.7819,
           "volume24hUsd": 39.1207116014,
           "tokenBalance": 596656708.279983,
           "tokenSide": "base",
@@ -2316,6 +2400,7 @@
       "imageUrl": "https://assets.geckoterminal.com/ryawqmy706n1tyahp9i6ow68ygeo",
       "liquidityUsd": 1769.3413231765137,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2333,6 +2418,7 @@
       "imageUrl": "https://assets.geckoterminal.com/iwomx3pb8vrk9geml2d2spq74lvh",
       "liquidityUsd": 1508.721618811196,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2350,6 +2436,7 @@
       "imageUrl": "https://assets.geckoterminal.com/zjmwoui6kxc5j8rgqcldl3qjpner",
       "liquidityUsd": 1811.8613546882675,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2366,6 +2453,7 @@
       "valueUsd": 95.14122328999703,
       "liquidityUsd": 3188.8650081874844,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2383,6 +2471,7 @@
       "imageUrl": "https://assets.geckoterminal.com/pmjjya9k4bxl4wx3t9cwnnclhdl5",
       "liquidityUsd": 1359.7700343718766,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2402,6 +2491,7 @@
       "liquidityUsd": 444.6768523434351,
       "volume24hUsd": 0,
       "priceChange24h": 0,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -2429,6 +2519,7 @@
       "valueUsd": 85.87793126531615,
       "liquidityUsd": 1246.2270348739626,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2448,6 +2539,7 @@
       "liquidityUsd": 138.8441206136182,
       "volume24hUsd": 40.5582805025,
       "priceChange24h": -4.66,
+      "coverageStatus": "full",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [
@@ -2455,7 +2547,7 @@
           "id": "solana_8RUfSoB9o26uHsb7kHRYLtmGxoJG7haFD7FDHwWwTkqu",
           "address": "8RUfSoB9o26uHsb7kHRYLtmGxoJG7haFD7FDHwWwTkqu",
           "name": "TRUMP / WOOF",
-          "reserveUsd": 795.1786,
+          "reserveUsd": 796.8195,
           "volume24hUsd": 39.7048293339,
           "tokenBalance": 9155714067.50767,
           "tokenSide": "quote",
@@ -2476,6 +2568,7 @@
       "imageUrl": "https://assets.geckoterminal.com/3pnkpxlxhz5jbp6c53q4cqsocf3z",
       "liquidityUsd": 967.7205494243136,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2493,6 +2586,7 @@
       "imageUrl": "https://assets.geckoterminal.com/nfpdu0wgx99a6x27hdc94f7v8ccu",
       "liquidityUsd": 2730.2602307039147,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2510,6 +2604,7 @@
       "imageUrl": "https://assets.geckoterminal.com/f2sddnl47de95i26ibztc0uidsch",
       "liquidityUsd": 2348.851167008432,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2527,6 +2622,7 @@
       "imageUrl": "https://assets.geckoterminal.com/ypu783krix7ux0nbe2r7cscod692",
       "liquidityUsd": 2880.310352368562,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2544,6 +2640,7 @@
       "imageUrl": "https://assets.geckoterminal.com/4553sylfn6ni1x75fpogxweu3weg",
       "liquidityUsd": 1323.1442194107096,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2561,6 +2658,7 @@
       "imageUrl": "https://assets.geckoterminal.com/7vxl5ptgtp8j0w1tq3h5dleohojy",
       "liquidityUsd": 2168.0511252240985,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2578,6 +2676,7 @@
       "imageUrl": "https://assets.geckoterminal.com/kz3c1pie0nm2sbb3o4h1gr32eq29",
       "liquidityUsd": 2342.7634443458214,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2595,6 +2694,7 @@
       "imageUrl": "https://assets.geckoterminal.com/brkpag4tfwuulnf88pzj7pt4yuun",
       "liquidityUsd": 1312.606173046835,
       "volume24hUsd": 0,
+      "coverageStatus": "partial",
       "assetClass": "long-tail",
       "verified": true,
       "pools": [],
@@ -2605,10 +2705,10 @@
     {
       "assetId": "So11111111111111111111111111111111111111112",
       "score": 5,
-      "exitImpactPct": 0.9851678676888422,
-      "poolExitImpactPct": 99.96663455422727,
+      "exitImpactPct": 0.9851422589237604,
+      "poolExitImpactPct": 99.96663444319034,
       "exitImpactSource": "jupiter",
-      "liquidityCoverage": 29.760913424107287,
+      "liquidityCoverage": 29.740587908767466,
       "dominantPoolShare": 1,
       "reasons": [
         "more than 80% of visible liquidity is concentrated in one pool"
@@ -2617,10 +2717,10 @@
     {
       "assetId": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
       "score": 70,
-      "exitImpactPct": 98.36257161135215,
-      "poolExitImpactPct": 98.36257161135215,
+      "exitImpactPct": 98.36259761001999,
+      "poolExitImpactPct": 98.36259761001999,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.0469944207644263,
+      "liquidityCoverage": 0.04692091978925218,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 98.4%",
@@ -2632,10 +2732,10 @@
     {
       "assetId": "BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85",
       "score": 49,
-      "exitImpactPct": 0.9996620304596096,
-      "poolExitImpactPct": 99.99990570339546,
+      "exitImpactPct": 0.9996617776794762,
+      "poolExitImpactPct": 99.99990929074127,
       "exitImpactSource": "jupiter",
-      "liquidityCoverage": 0.0006500428301839556,
+      "liquidityCoverage": 0.0006502065588023988,
       "dominantPoolShare": 1,
       "reasons": [
         "position size exceeds observable pool liquidity",
@@ -2646,10 +2746,10 @@
     {
       "assetId": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
       "score": 49,
-      "exitImpactPct": 0.9947798997667144,
-      "poolExitImpactPct": 94.53237575675425,
+      "exitImpactPct": 0.994767885977842,
+      "poolExitImpactPct": 94.53234510286073,
       "exitImpactSource": "jupiter",
-      "liquidityCoverage": 0.09975205283709025,
+      "liquidityCoverage": 0.09957463918642384,
       "dominantPoolShare": 1,
       "reasons": [
         "position size exceeds observable pool liquidity",
@@ -2660,10 +2760,10 @@
     {
       "assetId": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "score": 43,
-      "exitImpactPct": 0.7671125397123866,
-      "poolExitImpactPct": 78.3223335087712,
+      "exitImpactPct": 0.7669262001753079,
+      "poolExitImpactPct": 78.36753256991155,
       "exitImpactSource": "jupiter",
-      "liquidityCoverage": 0.43322477523663155,
+      "liquidityCoverage": 0.4314132503489389,
       "dominantPoolShare": 1,
       "reasons": [
         "position size exceeds observable pool liquidity",
@@ -2673,10 +2773,10 @@
     {
       "assetId": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
       "score": 84,
-      "exitImpactPct": 99.54540042915745,
-      "poolExitImpactPct": 99.54540042915745,
+      "exitImpactPct": 99.54842236488498,
+      "poolExitImpactPct": 99.54842236488498,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.011478816058945837,
+      "liquidityCoverage": 0.011430553993661208,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 99.5%",
@@ -2688,10 +2788,10 @@
     {
       "assetId": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
       "score": 78,
-      "exitImpactPct": 93.44500819887658,
-      "poolExitImpactPct": 93.44500819887658,
+      "exitImpactPct": 93.44723288420722,
+      "poolExitImpactPct": 93.44723288420722,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.11905559074646817,
+      "liquidityCoverage": 0.11851926874533633,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 93.4%",
@@ -2703,10 +2803,10 @@
     {
       "assetId": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
       "score": 64,
-      "exitImpactPct": 87.68069399826274,
-      "poolExitImpactPct": 87.68069399826274,
+      "exitImpactPct": 87.68846284312046,
+      "poolExitImpactPct": 87.68846284312046,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.36027112565656416,
+      "liquidityCoverage": 0.3567477286181572,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 87.7%",
@@ -2718,10 +2818,10 @@
     {
       "assetId": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "score": 78,
-      "exitImpactPct": 99.15085078735314,
-      "poolExitImpactPct": 99.15085078735314,
+      "exitImpactPct": 99.17123491500442,
+      "poolExitImpactPct": 99.17123491500442,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.08338917727149203,
+      "liquidityCoverage": 0.0831776776965684,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 99.2%",
@@ -2743,10 +2843,10 @@
     {
       "assetId": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
       "score": 78,
-      "exitImpactPct": 88.46133003161535,
-      "poolExitImpactPct": 88.46133003161535,
+      "exitImpactPct": 88.4743885051097,
+      "poolExitImpactPct": 88.4743885051097,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.1836610423211914,
+      "liquidityCoverage": 0.18327204785309614,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 88.5%",
@@ -2761,7 +2861,7 @@
       "exitImpactPct": 94.63880196761723,
       "poolExitImpactPct": 94.63880196761723,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.25683716514432814,
+      "liquidityCoverage": 0.25621275734366716,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 94.6%",
@@ -2772,10 +2872,10 @@
     {
       "assetId": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
       "score": 64,
-      "exitImpactPct": 99.10628188973747,
-      "poolExitImpactPct": 99.10628188973747,
+      "exitImpactPct": 99.09460239449032,
+      "poolExitImpactPct": 99.09460239449032,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.05819558369440163,
+      "liquidityCoverage": 0.058638576779097625,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 99.1%",
@@ -2787,13 +2887,13 @@
     {
       "assetId": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
       "score": 78,
-      "exitImpactPct": 66.44027268999638,
-      "poolExitImpactPct": 66.44027268999638,
+      "exitImpactPct": 66.45105450910313,
+      "poolExitImpactPct": 66.45105450910313,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.5105402972498745,
+      "liquidityCoverage": 0.5101856115610913,
       "dominantPoolShare": 1,
       "reasons": [
-        "estimated exit impact is 66.4%",
+        "estimated exit impact is 66.5%",
         "position size exceeds observable pool liquidity",
         "24h traded volume is low relative to the position",
         "more than 80% of visible liquidity is concentrated in one pool"
@@ -2802,10 +2902,10 @@
     {
       "assetId": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K",
       "score": 78,
-      "exitImpactPct": 99.6486560974347,
-      "poolExitImpactPct": 99.6486560974347,
+      "exitImpactPct": 99.64889427019517,
+      "poolExitImpactPct": 99.64889427019517,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.02541131180032232,
+      "liquidityCoverage": 0.025332179977015555,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 99.6%",
@@ -2815,27 +2915,12 @@
       ]
     },
     {
-      "assetId": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
-      "score": 78,
-      "exitImpactPct": 84.10073718906447,
-      "poolExitImpactPct": 84.10073718906447,
-      "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.3850547851883274,
-      "dominantPoolShare": 1,
-      "reasons": [
-        "estimated exit impact is 84.1%",
-        "position size exceeds observable pool liquidity",
-        "24h traded volume is low relative to the position",
-        "more than 80% of visible liquidity is concentrated in one pool"
-      ]
-    },
-    {
       "assetId": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
       "score": 78,
-      "exitImpactPct": 98.98217422840695,
-      "poolExitImpactPct": 98.98217422840695,
+      "exitImpactPct": 98.98329105226566,
+      "poolExitImpactPct": 98.98329105226566,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.1020823619648498,
+      "liquidityCoverage": 0.10180210657954536,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 99.0%",
@@ -2845,12 +2930,27 @@
       ]
     },
     {
+      "assetId": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+      "score": 78,
+      "exitImpactPct": 84.09529146437845,
+      "poolExitImpactPct": 84.09529146437845,
+      "exitImpactSource": "coingecko-pool",
+      "liquidityCoverage": 0.3838387230261786,
+      "dominantPoolShare": 1,
+      "reasons": [
+        "estimated exit impact is 84.1%",
+        "position size exceeds observable pool liquidity",
+        "24h traded volume is low relative to the position",
+        "more than 80% of visible liquidity is concentrated in one pool"
+      ]
+    },
+    {
       "assetId": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
       "score": 78,
-      "exitImpactPct": 88.23272243682,
-      "poolExitImpactPct": 88.23272243682,
+      "exitImpactPct": 88.21146258015538,
+      "poolExitImpactPct": 88.21146258015538,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.1604436618923836,
+      "liquidityCoverage": 0.1608691325768317,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 88.2%",
@@ -2862,10 +2962,10 @@
     {
       "assetId": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
       "score": 64,
-      "exitImpactPct": 89.34053907897783,
-      "poolExitImpactPct": 89.34053907897783,
+      "exitImpactPct": 89.30870856716979,
+      "poolExitImpactPct": 89.30870856716979,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.2260273559408789,
+      "liquidityCoverage": 0.2269924383834589,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 89.3%",
@@ -2877,10 +2977,10 @@
     {
       "assetId": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
       "score": 64,
-      "exitImpactPct": 58.052154460679205,
-      "poolExitImpactPct": 58.052154460679205,
+      "exitImpactPct": 58.083333033814675,
+      "poolExitImpactPct": 58.083333033814675,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 1.672858015614945,
+      "liquidityCoverage": 1.6656418997290987,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 58.1%",
@@ -2891,10 +2991,10 @@
     {
       "assetId": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
       "score": 58,
-      "exitImpactPct": 54.371493678470216,
-      "poolExitImpactPct": 54.371493678470216,
+      "exitImpactPct": 54.40160306124614,
+      "poolExitImpactPct": 54.40160306124614,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 1.392502830234377,
+      "liquidityCoverage": 1.3778845383906,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 54.4%",
@@ -2905,10 +3005,10 @@
     {
       "assetId": "J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd",
       "score": 72,
-      "exitImpactPct": 82.47129373173927,
-      "poolExitImpactPct": 82.47129373173927,
+      "exitImpactPct": 82.46826255199802,
+      "poolExitImpactPct": 82.46826255199802,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.6588597004305653,
+      "liquidityCoverage": 0.6571027391458618,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 82.5%",
@@ -2919,10 +3019,10 @@
     {
       "assetId": "bioJ9JTqW62MLz7UKHU69gtKhPpGi1BQhccj2kmSvUJ",
       "score": 78,
-      "exitImpactPct": 85.76439079157916,
-      "poolExitImpactPct": 85.76439079157916,
+      "exitImpactPct": 85.76439079157915,
+      "poolExitImpactPct": 85.76439079157915,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 0.26800511782285963,
+      "liquidityCoverage": 0.26544398549383585,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 85.8%",
@@ -2934,10 +3034,10 @@
     {
       "assetId": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
       "score": 50,
-      "exitImpactPct": 69.01169715224206,
-      "poolExitImpactPct": 69.01169715224206,
+      "exitImpactPct": 68.99875805384194,
+      "poolExitImpactPct": 68.99875805384194,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 2.5233488767467533,
+      "liquidityCoverage": 2.5135416801229855,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 69.0%",
@@ -2963,10 +3063,10 @@
     {
       "assetId": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
       "score": 19,
-      "exitImpactPct": 0.7693765530601647,
-      "poolExitImpactPct": 0.7693765530601647,
+      "exitImpactPct": 0.7694658557087232,
+      "poolExitImpactPct": 0.7694658557087232,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 146.13352171802916,
+      "liquidityCoverage": 146.07661403971701,
       "dominantPoolShare": 1,
       "reasons": [
         "more than 80% of visible liquidity is concentrated in one pool"
@@ -2975,10 +3075,10 @@
     {
       "assetId": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
       "score": 20,
-      "exitImpactPct": 2.40275369748664,
-      "poolExitImpactPct": 2.40275369748664,
+      "exitImpactPct": 2.4028134903689673,
+      "poolExitImpactPct": 2.4028134903689673,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 131.13282145503806,
+      "liquidityCoverage": 129.5823415577948,
       "dominantPoolShare": 1,
       "reasons": [
         "more than 80% of visible liquidity is concentrated in one pool"
@@ -2990,7 +3090,7 @@
       "exitImpactPct": 52.432856305802346,
       "poolExitImpactPct": 52.432856305802346,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 1.2320431351045233,
+      "liquidityCoverage": 1.2326642814115851,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 52.4%",
@@ -3005,7 +3105,7 @@
       "exitImpactPct": 98.68284826373001,
       "poolExitImpactPct": 98.68284826373001,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 1.072387393321426,
+      "liquidityCoverage": 1.072478060128047,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 98.7%",
@@ -3037,14 +3137,14 @@
     },
     {
       "assetId": "6Psyw62PeV3HmtPXKBoK7k1q4aEsMucLTfE9QG9gpump",
-      "score": 47,
-      "exitImpactPct": 21.517931575623926,
-      "poolExitImpactPct": 21.517931575623926,
+      "score": 48,
+      "exitImpactPct": 21.683577172482092,
+      "poolExitImpactPct": 21.683577172482092,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 4.458261319806251,
+      "liquidityCoverage": 4.306642486088334,
       "dominantPoolShare": 1,
       "reasons": [
-        "estimated exit impact is 21.5%",
+        "estimated exit impact is 21.7%",
         "more than 80% of visible liquidity is concentrated in one pool"
       ]
     },
@@ -3062,10 +3162,10 @@
     {
       "assetId": "2Dyzu65QA9zdX1UeE7Gx71k7fiwyUK6sZdrvJ7auq5wm",
       "score": 52,
-      "exitImpactPct": 26.220102779598015,
-      "poolExitImpactPct": 26.220102779598015,
+      "exitImpactPct": 26.22294675426572,
+      "poolExitImpactPct": 26.22294675426572,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 7.706766856857644,
+      "liquidityCoverage": 7.690162892623143,
       "dominantPoolShare": 1,
       "reasons": [
         "estimated exit impact is 26.2%",
@@ -3087,10 +3187,10 @@
     {
       "assetId": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "score": 0,
-      "exitImpactPct": 5.591622761112848,
-      "poolExitImpactPct": 5.591622761112848,
+      "exitImpactPct": 5.588002860197538,
+      "poolExitImpactPct": 5.588002860197538,
       "exitImpactSource": "coingecko-pool",
-      "liquidityCoverage": 247430.3841354885,
+      "liquidityCoverage": 247365.45652331764,
       "dominantPoolShare": 1,
       "reasons": [
         "more than 80% of visible liquidity is concentrated in one pool"
@@ -3837,7 +3937,7 @@
       "agent": "liquidity-auditor",
       "severity": "critical",
       "title": "RENDER has elevated exit risk",
-      "detail": "RENDER contributes $29.31m of exposure. estimated exit impact is 99.5%",
+      "detail": "RENDER contributes $29.30m of exposure. estimated exit impact is 99.5%",
       "evidenceIds": [
         "coingecko-wallet-balances",
         "coingecko-token-batch"
@@ -3848,8 +3948,21 @@
       "agent": "stress-tester",
       "severity": "critical",
       "title": "Stress scenario implies 46.7% drawdown",
-      "detail": "Under the default scenario (30% market drop, 50% liquidity contraction), estimated value falls from $1547.22m to $824.28m.",
+      "detail": "Under the default scenario (30% market drop, 50% liquidity contraction), estimated value falls from $1548.05m to $824.70m.",
       "evidenceIds": [
+        "riskgo-engine"
+      ]
+    },
+    {
+      "id": "committee-cross-check",
+      "agent": "market-data-verifier",
+      "severity": "info",
+      "title": "Committee cross-check completed",
+      "detail": "2 draft findings were checked for evidence linkage and contradictory severity. Numeric outputs remain deterministic; this review layer is adversarial about evidence quality rather than a second source of invented numbers.",
+      "evidenceIds": [
+        "coingecko-wallet-balances",
+        "coingecko-token-batch",
+        "jupiter-execution-quotes",
         "riskgo-engine"
       ]
     }
@@ -3860,90 +3973,90 @@
       "liquidityShockPct": 50,
       "stablecoinDepegPct": 3
     },
-    "currentValueUsd": 1547220141.8504913,
-    "stressedValueUsd": 824279159.2983769,
-    "lossUsd": 722940982.5521144,
-    "lossPct": 46.72515326018633,
+    "currentValueUsd": 1548045247.8917768,
+    "stressedValueUsd": 824698633.9496151,
+    "lossUsd": 723346613.9421617,
+    "lossPct": 46.726451628417166,
     "assets": [
       {
         "assetId": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
         "symbol": "USD1",
-        "currentValueUsd": 498189526.15000004,
-        "stressedValueUsd": 189472258.74364638,
-        "lossUsd": 308717267.40635365,
-        "lossPct": 61.96783577368945
+        "currentValueUsd": 498446132.85,
+        "stressedValueUsd": 189569809.7086659,
+        "lossUsd": 308876323.1413341,
+        "lossPct": 61.9678442232565
       },
       {
         "assetId": "So11111111111111111111111111111111111111112",
         "symbol": "SOL",
-        "currentValueUsd": 539479791.4977218,
-        "stressedValueUsd": 375908550.0418894,
-        "lossUsd": 163571241.4558324,
-        "lossPct": 30.320179556998873
+        "currentValueUsd": 539848486.4546355,
+        "stressedValueUsd": 376165500.95662177,
+        "lossUsd": 163682985.49801376,
+        "lossPct": 30.320171234150223
       },
       {
         "assetId": "BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85",
         "symbol": "BNSOL",
-        "currentValueUsd": 262117226.16939998,
-        "stressedValueUsd": 155108156.4955674,
-        "lossUsd": 107009069.67383257,
-        "lossPct": 40.824890159899375
+        "currentValueUsd": 262036472.4473,
+        "stressedValueUsd": 155060370.60708702,
+        "lossUsd": 106976101.84021296,
+        "lossPct": 40.82489007774583
       },
       {
         "assetId": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
         "symbol": "RENDER",
-        "currentValueUsd": 29313669.33621565,
-        "stressedValueUsd": 7958000.160653431,
-        "lossUsd": 21355669.175562218,
-        "lossPct": 72.85225513947617
+        "currentValueUsd": 29295270.316790503,
+        "stressedValueUsd": 7952717.524424996,
+        "lossUsd": 21342552.792365506,
+        "lossPct": 72.85323726858762
       },
       {
         "assetId": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
         "symbol": "TRUMP",
-        "currentValueUsd": 43335058.875599995,
-        "stressedValueUsd": 25644256.28302687,
-        "lossUsd": 17690802.592573125,
-        "lossPct": 40.82330346742418
+        "currentValueUsd": 43333839.799499996,
+        "stressedValueUsd": 25643536.56602438,
+        "lossUsd": 17690303.233475614,
+        "lossPct": 40.8232995629428
       },
       {
         "assetId": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
         "symbol": "PENGU",
-        "currentValueUsd": 19072396.9635,
-        "stressedValueUsd": 5555860.248746419,
-        "lossUsd": 13516536.714753581,
-        "lossPct": 70.86962766463489
+        "currentValueUsd": 19185677.0535,
+        "stressedValueUsd": 5588720.443938784,
+        "lossUsd": 13596956.609561216,
+        "lossPct": 70.87035068736735
       },
       {
         "assetId": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
         "symbol": "PUMP",
-        "currentValueUsd": 32877681.772000004,
-        "stressedValueUsd": 19480252.787957087,
-        "lossUsd": 13397428.984042918,
-        "lossPct": 40.74931157540652
+        "currentValueUsd": 32984173.014000002,
+        "stressedValueUsd": 19543369.55728446,
+        "lossUsd": 13440803.456715545,
+        "lossPct": 40.74925101505698
       },
       {
         "assetId": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
         "symbol": "Bonk",
-        "currentValueUsd": 15756526.263618143,
-        "stressedValueUsd": 4297745.927257001,
-        "lossUsd": 11458780.336361142,
-        "lossPct": 72.72402650588977
+        "currentValueUsd": 15768392.074450802,
+        "stressedValueUsd": 4299937.81169465,
+        "lossUsd": 11468454.262756152,
+        "lossPct": 72.73065134737644
       },
       {
         "assetId": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
         "symbol": "RAY",
-        "currentValueUsd": 18912209.072,
-        "stressedValueUsd": 7849280.596862096,
-        "lossUsd": 11062928.475137904,
-        "lossPct": 58.496225549435394
+        "currentValueUsd": 18960762.380799998,
+        "stressedValueUsd": 7868953.317165444,
+        "lossUsd": 11091809.063634554,
+        "lossPct": 58.49875042401415
       },
       {
         "assetId": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
         "symbol": "$WIF",
-        "currentValueUsd": 12993847.984428432,
-        "stressedValueUsd": 3995617.057208635,
-        "lossUsd": 8998230.927219797,
-        "lossPct": 69.24993226027499
+        "currentValueUsd": 13052786.49857077,
+        "stressedValueUsd": 4013186.7294660043,
+        "lossUsd": 9039599.769104766,
+        "lossPct": 69.25417626416066
       },
       {
         "assetId": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
@@ -3964,98 +4077,98 @@
       {
         "assetId": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
         "symbol": "PYTH",
-        "currentValueUsd": 10485858.5568,
-        "stressedValueUsd": 3962654.014305057,
-        "lossUsd": 6523204.542494943,
-        "lossPct": 62.20954161416468
+        "currentValueUsd": 10426612.4208,
+        "stressedValueUsd": 3940660.4050379517,
+        "lossUsd": 6485952.015762049,
+        "lossPct": 62.205745778209355
       },
       {
         "assetId": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K",
         "symbol": "IO",
-        "currentValueUsd": 7126270.96215,
-        "stressedValueUsd": 1932230.4182948833,
-        "lossUsd": 5194040.543855117,
-        "lossPct": 72.88581323166628
+        "currentValueUsd": 7151624.99675,
+        "stressedValueUsd": 1939099.4227922661,
+        "lossUsd": 5212525.573957734,
+        "lossPct": 72.88589063781343
       },
       {
         "assetId": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
         "symbol": "BOME",
-        "currentValueUsd": 8136637.068854951,
-        "stressedValueUsd": 3084347.802657364,
-        "lossUsd": 5052289.266197587,
-        "lossPct": 62.09308862424882
+        "currentValueUsd": 8124712.327569446,
+        "stressedValueUsd": 3079542.8042159975,
+        "lossUsd": 5045169.523353448,
+        "lossPct": 62.09659271545851
       },
       {
         "assetId": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
         "symbol": "W",
-        "currentValueUsd": 4558859.477090128,
-        "stressedValueUsd": 1245972.4639751082,
-        "lossUsd": 3312887.0131150195,
-        "lossPct": 72.66920662423226
+        "currentValueUsd": 4570690.917018516,
+        "stressedValueUsd": 1249189.5002411464,
+        "lossUsd": 3321501.4167773696,
+        "lossPct": 72.66956959198635
       },
       {
         "assetId": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
         "symbol": "ACT",
-        "currentValueUsd": 4529088.611804417,
-        "stressedValueUsd": 1396062.8142980481,
-        "lossUsd": 3133025.797506369,
-        "lossPct": 69.1756347919665
+        "currentValueUsd": 4519050.940340244,
+        "stressedValueUsd": 1393281.0075071175,
+        "lossUsd": 3125769.9328331267,
+        "lossPct": 69.1687253385505
       },
       {
         "assetId": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
         "symbol": "Pnut",
-        "currentValueUsd": 4566649.972,
-        "stressedValueUsd": 1468966.188668733,
-        "lossUsd": 3097683.783331267,
-        "lossPct": 67.83273958644595
+        "currentValueUsd": 4561086.558,
+        "stressedValueUsd": 1467257.315669877,
+        "lossUsd": 3093829.242330123,
+        "lossPct": 67.830969725923
       },
       {
         "assetId": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
         "symbol": "JTO",
-        "currentValueUsd": 2766219.4423746592,
-        "stressedValueUsd": 1133163.1170366316,
-        "lossUsd": 1633056.3253380277,
-        "lossPct": 59.0356752006678
+        "currentValueUsd": 2765879.731096934,
+        "stressedValueUsd": 1133310.0845496254,
+        "lossUsd": 1632569.6465473087,
+        "lossPct": 59.02533028433018
       },
       {
         "assetId": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
         "symbol": "MET",
-        "currentValueUsd": 1719983.27,
-        "stressedValueUsd": 698881.6586555718,
-        "lossUsd": 1021101.6113444283,
-        "lossPct": 59.36695019972074
+        "currentValueUsd": 1723298.147,
+        "stressedValueUsd": 700053.9718515407,
+        "lossUsd": 1023244.1751484594,
+        "lossPct": 59.37708323598977
       },
       {
         "assetId": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
         "symbol": "KMNO",
-        "currentValueUsd": 1321982.6774,
-        "stressedValueUsd": 552975.631494271,
-        "lossUsd": 769007.0459057289,
-        "lossPct": 58.17073544550282
+        "currentValueUsd": 1327159.7759,
+        "stressedValueUsd": 555011.3038465665,
+        "lossUsd": 772148.4720534335,
+        "lossPct": 58.180520994904995
       },
       {
         "assetId": "J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd",
         "symbol": "2Z",
-        "currentValueUsd": 1086566.896,
-        "stressedValueUsd": 355272.92579259933,
-        "lossUsd": 731293.9702074006,
-        "lossPct": 67.30317046281526
+        "currentValueUsd": 1086699.7568,
+        "stressedValueUsd": 355327.07250433194,
+        "lossUsd": 731372.6842956682,
+        "lossPct": 67.30218532939935
       },
       {
         "assetId": "bioJ9JTqW62MLz7UKHU69gtKhPpGi1BQhccj2kmSvUJ",
         "symbol": "BIO",
         "currentValueUsd": 733695.1416,
-        "stressedValueUsd": 232042.62950228737,
-        "lossUsd": 501652.5120977126,
-        "lossPct": 68.37342700726323
+        "stressedValueUsd": 232042.62950228748,
+        "lossUsd": 501652.5120977125,
+        "lossPct": 68.37342700726322
       },
       {
         "assetId": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
         "symbol": "ORCA",
-        "currentValueUsd": 507306.42665000004,
-        "stressedValueUsd": 241331.74684709334,
-        "lossUsd": 265974.6798029067,
-        "lossPct": 52.42880157447867
+        "currentValueUsd": 509540.6345,
+        "stressedValueUsd": 242416.0135349835,
+        "lossUsd": 267124.6209650165,
+        "lossPct": 52.42459636749863
       },
       {
         "assetId": "CQvadZTR8vikRqqwyhvYV8YpdfCRjUCGyQwCuY4rxBQt",
@@ -4076,18 +4189,18 @@
       {
         "assetId": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
         "symbol": "MEW",
-        "currentValueUsd": 20781.23304,
-        "stressedValueUsd": 12312.87073010487,
-        "lossUsd": 8468.362309895128,
-        "lossPct": 40.75004737974455
+        "currentValueUsd": 20679.801768,
+        "stressedValueUsd": 12252.766747529273,
+        "lossUsd": 8427.035020470728,
+        "lossPct": 40.75007640310533
       },
       {
         "assetId": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
         "symbol": "SPX",
-        "currentValueUsd": 16491.494473721814,
-        "stressedValueUsd": 9683.657964062078,
-        "lossUsd": 6807.836509659735,
-        "lossPct": 41.28089495168316
+        "currentValueUsd": 16607.303667947424,
+        "stressedValueUsd": 9751.656859229723,
+        "lossUsd": 6855.646808717701,
+        "lossPct": 41.280914384369915
       },
       {
         "assetId": "iotEVVZLEywoTn1QdwNPddxPWszn3zFhEot3MfL9fns",
@@ -4114,6 +4227,14 @@
         "lossPct": 48.625
       },
       {
+        "assetId": "6Psyw62PeV3HmtPXKBoK7k1q4aEsMucLTfE9QG9gpump",
+        "symbol": "BIZCAT",
+        "currentValueUsd": 2539.138945880721,
+        "stressedValueUsd": 1331.8504231238858,
+        "lossUsd": 1207.2885227568354,
+        "lossPct": 47.54716258105668
+      },
+      {
         "assetId": "5YVXJDVQRmWLJ3t7J9qBsA1ZwjMTQCyyK2dyqaHYpump",
         "symbol": "CEXCAT",
         "currentValueUsd": 2415.890809200195,
@@ -4122,20 +4243,12 @@
         "lossPct": 48.625
       },
       {
-        "assetId": "6Psyw62PeV3HmtPXKBoK7k1q4aEsMucLTfE9QG9gpump",
-        "symbol": "BIZCAT",
-        "currentValueUsd": 2447.675953770747,
-        "stressedValueUsd": 1285.1931904928429,
-        "lossUsd": 1162.4827632779043,
-        "lossPct": 47.493327762077776
-      },
-      {
         "assetId": "2Dyzu65QA9zdX1UeE7Gx71k7fiwyUK6sZdrvJ7auq5wm",
         "symbol": "TURBO",
-        "currentValueUsd": 2255.410934395653,
-        "stressedValueUsd": 1149.7739098076431,
-        "lossUsd": 1105.6370245880098,
-        "lossPct": 49.021533403369354
+        "currentValueUsd": 2262.270226954594,
+        "stressedValueUsd": 1153.2497619961127,
+        "lossUsd": 1109.0204649584812,
+        "lossPct": 49.02245769513636
       },
       {
         "assetId": "B82PFKmT4aM38EUUqVoZs6sZdAfxDHHrB6DSXxCKpump",
@@ -4508,10 +4621,10 @@
       {
         "assetId": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
         "symbol": "USDC",
-        "currentValueUsd": 1194.21407922254,
-        "stressedValueUsd": 1136.6854743080416,
-        "lossUsd": 57.52860491449828,
-        "lossPct": 4.817277397361676
+        "currentValueUsd": 1195.9054440069958,
+        "stressedValueUsd": 1138.309430801466,
+        "lossUsd": 57.59601320552979,
+        "lossPct": 4.816100929564199
       },
       {
         "assetId": "HQgJTLhYiVktimTTxihZ1UNk2CcQDczPvV2eSqLWpump",
@@ -4673,8 +4786,8 @@
       "source": "coingecko",
       "subject": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
       "endpoint": "/onchain/wallets/{address}/balances?networks=solana&per_page=100",
-      "observedAt": "2026-12-10T13:35:31.251Z",
-      "digest": "ed930eb2a5955652cc449e0135f106aeae8a49b86186b2e5fbdb3fe78dc882ee",
+      "observedAt": "2026-12-10T13:49:20.875Z",
+      "digest": "fb1876c4b16c00a887f12b36b32ab2ea3243bd6788677a147138e67ed7c84a2f",
       "note": "500 Solana holdings observed through CoinGecko wallet balances across 5 page(s); upstream reports 3153 total holdings"
     },
     {
@@ -4682,25 +4795,25 @@
       "source": "coingecko",
       "subject": "So11111111111111111111111111111111111111112,USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB,BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85,6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN,pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn,rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
       "endpoint": "/onchain/networks/solana/tokens/multi/{addresses}?include=top_pools&include_composition=true",
-      "observedAt": "2026-12-10T13:35:31.251Z",
-      "digest": "7af1234ea248f726c429dcd479ffbf15b96b45c85b591128150173a6b4ff40b6",
-      "note": "100/100 selected mints matched CoinGecko token records with top-pool metadata"
+      "observedAt": "2026-12-10T13:49:20.875Z",
+      "digest": "ff52478582168a6444d8ece90a3bc7931732c397ef331c4e0eda0a793c27dc12",
+      "note": "100/100 selected mints matched CoinGecko token records with top-pool metadata across 2 bounded batch(es)"
     },
     {
       "id": "jupiter-execution-quotes",
       "source": "jupiter",
       "subject": "SOL,USD1,BNSOL,TRUMP,PUMP,RENDER",
       "endpoint": "/swap/v1/quote exact-in full-position quotes to USDC",
-      "observedAt": "2026-12-10T13:35:31.251Z",
-      "digest": "509e1336b1a76b5482b7497533adf533e2dd0fb1ad1702c8406a1e152b10a609",
+      "observedAt": "2026-12-10T13:49:20.875Z",
+      "digest": "c8fa30b622ff8cdb9b6d72e73c087a47c4fe5364d7993cb36451d043381a23e9",
       "note": "4/6 top positions returned executable Jupiter routes; 2 explicitly had no tradable route"
     },
     {
       "id": "riskgo-engine",
       "source": "riskgo",
       "subject": "stress",
-      "endpoint": "deterministic risk engine v0.1",
-      "observedAt": "2026-12-10T13:35:31.251Z",
+      "endpoint": "deterministic risk engine v0.2",
+      "observedAt": "2026-12-10T13:49:20.875Z",
       "note": "Risk score, exit-impact estimate, concentration and stress outputs are reproducible from the evidence payload"
     }
   ],

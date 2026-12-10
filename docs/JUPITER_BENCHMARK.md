@@ -1,140 +1,216 @@
 # Jupiter executable-quote benchmark
 
-Generated: 2026-12-10T13:26:57.547Z
-Source analysis: `/tmp/riskgo-live.json`
+Generated: 2026-12-10T13:42:04.339Z
+Source analysis: `validation/results/exchange-cold-wallet.json`
 Quote endpoint: `https://lite-api.jup.ag/swap/v1/quote`
 
 This benchmark compares RiskGo's pool-derived exit-impact estimate with Jupiter's executable-route `priceImpactPct` for the same full asset amount. It is a validation aid, not a trading recommendation.
 
 | Asset | Value USD | RiskGo impact % | Jupiter impact % | Abs error pp | Model/Jupiter ratio | Routes | Status |
 |---|---:|---:|---:|---:|---:|---:|---|
-| RAY | 14.2167 | 0.0005 | 0.0001 | 0.0004 | 5.55 | 3 | quoted |
-| compassSOL | 8.7225 | 2.8061 | 0.0000 | 2.8061 | — | 2 | quoted |
-| GRUG | 3.7624 | — | — | — | — | — | HTTP 400: {"error":"The token B1NmAMNoMnqUWRRbDsH85RSSW7HCsQBGgY7111G1mr6H is not tradable","errorCode":"TOKEN_NOT_TRADABLE"} |
-| SOL | 3.7580 | 0.0021 | 0.0001 | 0.0020 | 34.87 | 1 | quoted |
-| ADTv1 | 1.4914 | 0.5408 | — | — | — | — | HTTP 400: {"error":"The token ADTv1dri1ymmQjndQPMsmWUwcWbfvPS7siyj7V7EFuP5 is not tradable","errorCode":"TOKEN_NOT_TRADABLE"} |
-| DWH | 0.1903 | — | — | — | — | — | HTTP 400: {"error":"The token DEVwHJ57QMPPArD2CyjboMbdWvjEMjXRigYpaUNDTD7o is not tradable","errorCode":"TOKEN_NOT_TRADABLE"} |
-| MIXOOR | 0.0859 | — | 0.0198 | — | — | 1 | quoted |
-| UP | 0.0269 | — | 1.0000 | — | — | 2 | quoted |
-| DREAM | 0.0000 | — | 1.0000 | — | — | 2 | quoted |
+| SOL | 539479791.4977 | 99.9666 | 0.9851 | 98.9815 | 101.48 | 3 | quoted |
+| USD1 | 498189526.1500 | 98.3626 | — | — | — | — | HTTP 400: {"error":"No routes found","errorCode":"NO_ROUTES_FOUND"} |
+| BNSOL | 262117226.1694 | 99.9999 | 0.9997 | 99.0002 | 100.03 | 3 | quoted |
+| TRUMP | 43335058.8756 | 94.5324 | 0.9948 | 93.5376 | 95.03 | 1 | quoted |
+| PUMP | 32877681.7720 | 78.3223 | 0.7674 | 77.5549 | 102.06 | 3 | quoted |
+| RENDER | 29313669.3362 | 99.5454 | — | — | — | — | HTTP 400: {"error":"No routes found","errorCode":"NO_ROUTES_FOUND"} |
+| PENGU | 19072396.9635 | 93.4450 | 0.9582 | 92.4868 | 97.52 | 4 | quoted |
+| RAY | 18912209.0720 | 87.6807 | 0.7977 | 86.8830 | 109.92 | 5 | quoted |
+| Bonk | 15756526.2636 | 99.1509 | 0.9944 | 98.1565 | 99.71 | 4 | quoted |
+| ETH | 15273166.3576 | — | — | — | — | — | HTTP 400: {"error":"No routes found","errorCode":"NO_ROUTES_FOUND"} |
+| $WIF | 12993847.9844 | 88.4613 | 0.8859 | 87.5754 | 99.86 | 4 | quoted |
+| JUP | 12246384.5040 | 94.6388 | 0.9981 | 93.6407 | 94.82 | 4 | quoted |
 
-Quoted assets: 6/9
-Comparable assets: 3/9
-Mean absolute error: 0.9362 percentage points
-Median model/Jupiter ratio: 34.87
+Quoted assets: 9/12
+Comparable assets: 9/12
+Mean absolute error: 91.9796 percentage points
+Median model/Jupiter ratio: 99.86
 
 Caveats: Jupiter may route across multiple venues and use liquidity absent from CoinGecko's returned top pools. Jupiter price impact is route-specific and time-varying. Unsupported or illiquid assets may not return a route. Full-position liquidation can exceed block/transaction limits in practice.
 
 ```json
 {
-  "generatedAt": "2026-12-10T13:26:57.550Z",
+  "generatedAt": "2026-12-10T13:42:04.349Z",
   "rows": [
-    {
-      "symbol": "RAY",
-      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-      "valueUsd": 14.216732111712846,
-      "amount": 11.971988,
-      "modelImpactPct": 0.0005332752558752027,
-      "jupiterImpactPct": 0.00009607798431655533,
-      "absErrorPct": 0.0004371972715586474,
-      "ratio": 5.550441754878837,
-      "routePlanCount": 3,
-      "routeLabels": [
-        "Raydium CLMM",
-        "Whirlpool",
-        "Meteora DLMM"
-      ],
-      "status": "quoted"
-    },
-    {
-      "symbol": "compassSOL",
-      "mint": "Comp4ssDzXcLeu2MnLuGNNFC4cmLPMng8qWHPvzAMU1h",
-      "valueUsd": 8.72251352816579,
-      "amount": 0.118540126,
-      "modelImpactPct": 2.806074464995888,
-      "jupiterImpactPct": 0,
-      "absErrorPct": 2.806074464995888,
-      "routePlanCount": 2,
-      "routeLabels": [
-        "Sanctum Infinity",
-        "BisonFi"
-      ],
-      "status": "quoted"
-    },
-    {
-      "symbol": "GRUG",
-      "mint": "B1NmAMNoMnqUWRRbDsH85RSSW7HCsQBGgY7111G1mr6H",
-      "valueUsd": 3.7624416966964302,
-      "status": "HTTP 400: {\"error\":\"The token B1NmAMNoMnqUWRRbDsH85RSSW7HCsQBGgY7111G1mr6H is not tradable\",\"errorCode\":\"TOKEN_NOT_TRADABLE\"}"
-    },
     {
       "symbol": "SOL",
       "mint": "So11111111111111111111111111111111111111112",
-      "valueUsd": 3.758005665154164,
-      "amount": 0.062527099,
-      "modelImpactPct": 0.0020807307410275156,
-      "jupiterImpactPct": 0.00005967474087017057,
-      "absErrorPct": 0.002021056000157345,
-      "ratio": 34.86786386813795,
-      "routePlanCount": 1,
-      "routeLabels": [
-        "BisonFi"
-      ],
-      "status": "quoted"
-    },
-    {
-      "symbol": "ADTv1",
-      "mint": "ADTv1dri1ymmQjndQPMsmWUwcWbfvPS7siyj7V7EFuP5",
-      "valueUsd": 1.491400919453517,
-      "modelImpactPct": 0.540846956641852,
-      "status": "HTTP 400: {\"error\":\"The token ADTv1dri1ymmQjndQPMsmWUwcWbfvPS7siyj7V7EFuP5 is not tradable\",\"errorCode\":\"TOKEN_NOT_TRADABLE\"}"
-    },
-    {
-      "symbol": "DWH",
-      "mint": "DEVwHJ57QMPPArD2CyjboMbdWvjEMjXRigYpaUNDTD7o",
-      "valueUsd": 0.19027135958870123,
-      "status": "HTTP 400: {\"error\":\"The token DEVwHJ57QMPPArD2CyjboMbdWvjEMjXRigYpaUNDTD7o is not tradable\",\"errorCode\":\"TOKEN_NOT_TRADABLE\"}"
-    },
-    {
-      "symbol": "MIXOOR",
-      "mint": "CdqUsAfihtKntBsXPrFaovYyr642zKmZmLxzwWQfsoar",
-      "valueUsd": 0.0858932418595881,
-      "amount": 448.99461,
-      "jupiterImpactPct": 0.019812214147227298,
-      "routePlanCount": 1,
-      "routeLabels": [
-        "Meteora DAMM v2"
-      ],
-      "status": "quoted"
-    },
-    {
-      "symbol": "UP",
-      "mint": "FpHDetML58XDejfQH84dSLaUxATqwRXAo4PugXChDnQG",
-      "valueUsd": 0.02688333140408605,
-      "amount": 4110.236134803,
-      "jupiterImpactPct": 1,
-      "routePlanCount": 2,
-      "routeLabels": [
-        "Meteora",
-        "BisonFi"
-      ],
-      "status": "quoted"
-    },
-    {
-      "symbol": "DREAM",
-      "mint": "8hrZax9eVqdLB1duN2fJ3ji4FwbddPsb96uauEMroBm8",
-      "valueUsd": 0.000001575937676663073,
-      "amount": 0.3,
-      "jupiterImpactPct": 1,
-      "routePlanCount": 2,
+      "valueUsd": 539479791.4977218,
+      "amount": 9000003.432443311,
+      "modelImpactPct": 99.96663455422727,
+      "jupiterImpactPct": 0.9851314266472911,
+      "absErrorPct": 98.98150312757998,
+      "ratio": 101.47542942005701,
+      "routePlanCount": 3,
       "routeLabels": [
         "Raydium",
+        "Pump.fun Amm",
+        "StepN"
+      ],
+      "status": "quoted"
+    },
+    {
+      "symbol": "USD1",
+      "mint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+      "valueUsd": 498189526.15000004,
+      "modelImpactPct": 98.36257161135215,
+      "status": "HTTP 400: {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+    },
+    {
+      "symbol": "BNSOL",
+      "mint": "BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85",
+      "valueUsd": 262117226.16939998,
+      "amount": 3800000,
+      "modelImpactPct": 99.99990570339546,
+      "jupiterImpactPct": 0.9996616081902895,
+      "absErrorPct": 99.00024409520516,
+      "ratio": 100.0337563072244,
+      "routePlanCount": 3,
+      "routeLabels": [
+        "Sanctum Infinity",
+        "Saber",
+        "BisonFi"
+      ],
+      "status": "quoted"
+    },
+    {
+      "symbol": "TRUMP",
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "valueUsd": 43335058.875599995,
+      "amount": 57000000,
+      "modelImpactPct": 94.53237575675425,
+      "jupiterImpactPct": 0.9947646322186499,
+      "absErrorPct": 93.5376111245356,
+      "ratio": 95.02989219260459,
+      "routePlanCount": 1,
+      "routeLabels": [
+        "Raydium CLMM"
+      ],
+      "status": "quoted"
+    },
+    {
+      "symbol": "PUMP",
+      "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "valueUsd": 32877681.772000004,
+      "amount": 13000000000.000002,
+      "modelImpactPct": 78.3223335087712,
+      "jupiterImpactPct": 0.7674045283918324,
+      "absErrorPct": 77.55492898037936,
+      "ratio": 102.06133872170774,
+      "routePlanCount": 3,
+      "routeLabels": [
+        "Pump.fun Amm",
+        "Whirlpool",
+        "BisonFi"
+      ],
+      "status": "quoted"
+    },
+    {
+      "symbol": "RENDER",
+      "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+      "valueUsd": 29313669.33621565,
+      "modelImpactPct": 99.54540042915745,
+      "status": "HTTP 400: {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+    },
+    {
+      "symbol": "PENGU",
+      "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+      "valueUsd": 19072396.9635,
+      "amount": 5700000000,
+      "modelImpactPct": 93.44500819887658,
+      "jupiterImpactPct": 0.9582499785614816,
+      "absErrorPct": 92.4867582203151,
+      "ratio": 97.51631650350318,
+      "routePlanCount": 4,
+      "routeLabels": [
+        "Pump.fun Amm",
+        "Whirlpool",
+        "BisonFi",
+        "Whirlpool"
+      ],
+      "status": "quoted"
+    },
+    {
+      "symbol": "RAY",
+      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "valueUsd": 18912209.072,
+      "amount": 16000000,
+      "modelImpactPct": 87.68069399826274,
+      "jupiterImpactPct": 0.7976520423538265,
+      "absErrorPct": 86.88304195590891,
+      "ratio": 109.92348711290443,
+      "routePlanCount": 5,
+      "routeLabels": [
+        "Raydium",
+        "Raydium",
+        "BisonFi",
+        "Raydium",
+        "Raydium CLMM"
+      ],
+      "status": "quoted"
+    },
+    {
+      "symbol": "Bonk",
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "valueUsd": 15756526.263618143,
+      "amount": 8346946754592.07,
+      "modelImpactPct": 99.15085078735314,
+      "jupiterImpactPct": 0.9943659648630526,
+      "absErrorPct": 98.15648482249009,
+      "ratio": 99.71263527810761,
+      "routePlanCount": 4,
+      "routeLabels": [
+        "Bonkswap",
+        "BisonFi",
+        "Bonkswap",
         "Raydium"
+      ],
+      "status": "quoted"
+    },
+    {
+      "symbol": "ETH",
+      "mint": "HVsTZQBmomA6PvRbHfqFs897ApeLTdjKDE41CDNx6Pxk",
+      "valueUsd": 15273166.357588092,
+      "status": "HTTP 400: {\"error\":\"No routes found\",\"errorCode\":\"NO_ROUTES_FOUND\"}"
+    },
+    {
+      "symbol": "$WIF",
+      "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "valueUsd": 12993847.984428432,
+      "amount": 109101533.702538,
+      "modelImpactPct": 88.46133003161535,
+      "jupiterImpactPct": 0.8858828879521955,
+      "absErrorPct": 87.57544714366315,
+      "ratio": 99.85668674118124,
+      "routePlanCount": 4,
+      "routeLabels": [
+        "Raydium",
+        "BisonFi",
+        "GoonFi V2",
+        "WhaleStreet"
+      ],
+      "status": "quoted"
+    },
+    {
+      "symbol": "JUP",
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "valueUsd": 12246384.503999999,
+      "amount": 60000000,
+      "modelImpactPct": 94.63880196761723,
+      "jupiterImpactPct": 0.9981301165349881,
+      "absErrorPct": 93.64067185108223,
+      "ratio": 94.81609701965124,
+      "routePlanCount": 4,
+      "routeLabels": [
+        "Meteora",
+        "Meteora",
+        "Raydium",
+        "BisonFi"
       ],
       "status": "quoted"
     }
   ],
-  "meanAbsError": 0.936177572755868,
-  "medianRatio": 34.86786386813795
+  "meanAbsError": 91.97963236901774,
+  "medianRatio": 99.85668674118124
 }
 ```

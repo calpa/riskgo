@@ -135,13 +135,36 @@ node scripts/benchmark-jupiter.mjs /tmp/riskgo-live.json docs/JUPITER_BENCHMARK.
 node scripts/run-validation-matrix.mjs https://riskgo.calpa.workers.dev docs/WALLET_VALIDATION.md
 ```
 
+
+## Deployment
+
+Cloudflare deployment uses the pinned local Wrangler version:
+
+```bash
+npm run build
+npx wrangler deploy --secrets-file .dev.vars
+```
+
+`.dev.vars` is used only as the local secret-upload source and is ignored by git. Never commit real secrets. Production smoke checks:
+
+```bash
+curl https://riskgo.calpa.workers.dev/api/health
+curl https://riskgo.calpa.workers.dev/api/demo
+curl -X POST https://riskgo.calpa.workers.dev/api/analyze \
+  -H 'content-type: application/json' \
+  -d '{"address":"4kg8oh3jdNtn7j2wcS7TrUua31AgbLzDVkBZgTAe44aF"}'
+```
+
 ## Documentation
 
 - [Deep analysis and PDCA operating model](docs/DEEP_ANALYSIS.md)
 - [Risk methodology](docs/RISK_METHODOLOGY.md)
 - [Jupiter executable-quote benchmark](docs/JUPITER_BENCHMARK.md)
+- [Risk-model calibration log](docs/CALIBRATION_LOG.md)
+- [Report schema](docs/REPORT_SCHEMA.md)
 - [Solana wallet validation matrix](docs/WALLET_VALIDATION.md)
 - [CoinGecko constraints and licensing notes](docs/DATA_CONSTRAINTS.md)
+- [CoinGecko Solana coverage matrix](docs/COVERAGE_MATRIX.md)
 - [Competitive positioning](docs/COMPETITIVE_POSITIONING.md)
 - [Demo rubric and three-minute script](docs/DEMO_RUBRIC.md)
 - [Post-hackathon product wedge](docs/PRODUCT_WEDGE.md)
