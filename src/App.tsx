@@ -80,10 +80,13 @@ function AssetRow({ asset, total, risk }: { asset: AssetPosition; total: number;
         <div className="detail-grid">
           <div><span>Risk score</span><strong>{risk ? `${risk.score}/100` : "—"}</strong></div>
           <div><span>Exit impact</span><strong>{risk?.exitImpactPct !== undefined ? percent(risk.exitImpactPct) : "—"}</strong></div>
+          <div><span>Impact source</span><strong>{risk?.exitImpactSource ?? "—"}</strong></div>
           <div><span>Liquidity coverage</span><strong>{risk?.liquidityCoverage !== undefined ? `${risk.liquidityCoverage.toFixed(2)}×` : "—"}</strong></div>
           <div><span>Dominant pool</span><strong>{risk?.dominantPoolShare !== undefined ? percent(risk.dominantPoolShare * 100) : "—"}</strong></div>
         </div>
         {risk?.reasons.length ? <ul className="reason-list">{risk.reasons.map((reason) => <li key={reason}>{reason}</li>)}</ul> : null}
+        {asset.executionRouteLabels?.length ? <p className="method-note">Executable route venues: {asset.executionRouteLabels.join(" → ")}. Jupiter quote measures route price impact for the full position at observation time.</p> : null}
+        {asset.executionTradable === false ? <p className="method-note warning-text">Jupiter returned no executable route for this asset; RiskGo falls back to CoinGecko pool evidence where available and treats missing compositional evidence as risk.</p> : null}
         {asset.pools.length > 0 ? (
           <div className="pool-table">
             {asset.pools.slice(0, 4).map((pool) => (

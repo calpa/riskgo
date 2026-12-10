@@ -22,7 +22,7 @@ describe("recorded CoinGecko fixture regression", () => {
       throw new Error(`Unexpected upstream call in fixture test: ${url}`);
     }));
 
-    const analysis = await analyzeWallet({ COINGECKO_API_KEY: "fixture-key" }, WALLET);
+    const analysis = await analyzeWallet({ COINGECKO_API_KEY: "fixture-key", JUPITER_QUOTE_ENABLED: "false" }, WALLET);
 
     expect(upstreamCalls).toHaveLength(2);
     expect(analysis.summary.wallet).toBe(WALLET);
@@ -47,7 +47,7 @@ describe("recorded CoinGecko fixture regression", () => {
     }));
 
     const hostile = { marketDropPct: 10_000, liquidityShockPct: -50, stablecoinDepegPct: Number.NaN } as never;
-    const analysis = await analyzeWallet({ COINGECKO_API_KEY: "fixture-key" }, WALLET, hostile);
+    const analysis = await analyzeWallet({ COINGECKO_API_KEY: "fixture-key", JUPITER_QUOTE_ENABLED: "false" }, WALLET, hostile);
     expect(analysis.stress.input.marketDropPct).toBeLessThanOrEqual(95);
     expect(analysis.stress.input.liquidityShockPct).toBeGreaterThanOrEqual(0);
     expect(Number.isFinite(analysis.stress.input.stablecoinDepegPct)).toBe(true);

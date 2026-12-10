@@ -60,7 +60,8 @@ export function scoreAsset(asset: AssetPosition): AssetRisk {
   const value = finite(asset.valueUsd) ?? 0;
   const liquidity = finite(asset.liquidityUsd) ?? 0;
   const volume = finite(asset.volume24hUsd) ?? 0;
-  const exitImpact = estimateExitImpact(asset);
+  const poolExitImpact = estimateExitImpact(asset);
+  const exitImpact = asset.executionImpactPct !== undefined ? asset.executionImpactPct / 100 : poolExitImpact;
   const poolShare = dominantPoolShare(asset);
   const liquidityCoverage = value > 0 && liquidity > 0 ? liquidity / value : undefined;
 
@@ -71,10 +72,15 @@ export function scoreAsset(asset: AssetPosition): AssetRisk {
 
   if (exitImpact !== undefined) {
     score += Math.min(30, pct(exitImpact) * 0.9);
-    if (exitImpact >= 0.2) reasons.push(`estimated exit impact is ${pct(exitImpact).toFixed(1)}%`);
+    if (exitImpact >= 0.2) reasons.push(`${asset.executionImpactPct !== undefined ? "executable-route" : "estimated"} exit impact is ${pct(exitImpact).toFixed(1)}%`);
   } else if (asset.verified) {
     score += 16;
     reasons.push("pool composition is unavailable, so exit cost cannot be verified");
+  }
+
+  if (asset.executionTradable === false) {
+    score += asset.pools.length ? 6 : 14;
+    reasons.push("Jupiter did not return an executable route for this asset");
   }
 
   if (liquidityCoverage !== undefined) {
@@ -129,6 +135,8 @@ export function scoreAsset(asset: AssetPosition): AssetRisk {
     assetId: asset.id,
     score: Math.round(clamp(score)),
     exitImpactPct: exitImpact === undefined ? undefined : pct(exitImpact),
+    poolExitImpactPct: poolExitImpact === undefined ? undefined : pct(poolExitImpact),
+    exitImpactSource: exitImpact === undefined ? "unavailable" : asset.executionImpactPct !== undefined ? "jupiter" : "coingecko-pool",
     liquidityCoverage,
     dominantPoolShare: poolShare,
     reasons: reasons.slice(0, 4),

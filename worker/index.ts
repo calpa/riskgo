@@ -6,6 +6,7 @@ interface Env {
   COINGECKO_API_KEY?: string;
   COINGECKO_BASE_URL?: string;
   SOLANA_RPC_URL?: string;
+  JUPITER_QUOTE_ENABLED?: string;
 }
 
 const TOKEN_PROGRAM = "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA";
@@ -16,6 +17,7 @@ const USDT_MINT = "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB";
 const MAX_TOKENS = 100;
 const DEFAULT_RPC_URLS = ["https://solana-mainnet.g.alchemy.com/v2/demo", "https://api.mainnet.solana.com"];
 const BASE58_PATTERN = /^[1-9A-HJ-NP-Za-km-z]{32,44}$/;
+const JUPITER_QUOTE_URL = "https://lite-api.jup.ag/swap/v1/quote";
 
 type RpcResponse = {
   id: string;
@@ -331,6 +333,94 @@ function sanitizeStress(value: unknown): StressInput | undefined {
   };
 }
 
+function decimalToRawAmount(amount: number, decimals: number): string | undefined {
+  if (!Number.isFinite(amount) || amount <= 0 || decimals < 0 || decimals > 30) return undefined;
+  let text = amount.toString().toLowerCase();
+  if (text.includes("e")) {
+    const [coefficient, exponentText] = text.split("e");
+    const exponent = Number(exponentText);
+    const [integer, fraction = ""] = coefficient.split(".");
+    const digits = `${integer}${fraction}`.replace(/^0+/, "") || "0";
+    const decimalIndex = integer.length + exponent;
+    if (decimalIndex <= 0) text = `0.${"0".repeat(-decimalIndex)}${digits}`;
+    else if (decimalIndex >= digits.length) text = `${digits}${"0".repeat(decimalIndex - digits.length)}`;
+    else text = `${digits.slice(0, decimalIndex)}.${digits.slice(decimalIndex)}`;
+  }
+  const [integer, fraction = ""] = text.split(".");
+  if (fraction.length > decimals) return undefined;
+  const raw = `${integer}${fraction.padEnd(decimals, "0")}`.replace(/^0+/, "") || "0";
+  return raw !== "0" ? raw : undefined;
+}
+
+type JupiterExecution = {
+  executionImpactPct?: number;
+  executionTradable?: boolean;
+  executionRouteLabels?: string[];
+  status: string;
+};
+
+async function fetchJupiterQuote(asset: AssetPosition): Promise<JupiterExecution> {
+  const amount = decimalToRawAmount(asset.amount, asset.decimals);
+  if (!amount) return { status: "unsafe raw amount" };
+  const params = new URLSearchParams({ inputMint: asset.mint, outputMint: USDC_MINT, amount, slippageBps: "50" });
+  const endpoint = `${JUPITER_QUOTE_URL}?${params}`;
+  try {
+    const response = await fetch(endpoint, { headers: { accept: "application/json" }, signal: AbortSignal.timeout(7_000) });
+    if (!response.ok) {
+      const body = await response.text().catch(() => "");
+      return { executionTradable: response.status === 400 ? false : undefined, status: `HTTP ${response.status}${body.includes("TOKEN_NOT_TRADABLE") ? " token-not-tradable" : ""}` };
+    }
+    const payload = (await response.json()) as any;
+    const impact = parseNumber(payload?.priceImpactPct);
+    return {
+      executionImpactPct: impact,
+      executionTradable: true,
+      executionRouteLabels: Array.isArray(payload?.routePlan) ? payload.routePlan.map((route: any) => route?.swapInfo?.label).filter(Boolean).slice(0, 4) : [],
+      status: "quoted",
+    };
+  } catch (cause) {
+    return { status: cause instanceof Error ? cause.message.slice(0, 100) : "quote failure" };
+  }
+}
+
+async function enrichWithJupiterExecution(env: Env, assets: AssetPosition[], observedAt: string): Promise<{ assets: AssetPosition[]; evidence?: EvidenceRecord }> {
+  if ((env.JUPITER_QUOTE_ENABLED ?? "true").toLowerCase() === "false") return { assets };
+  const candidates = assets
+    .filter((asset) => asset.verified && asset.priceUsd !== undefined && (asset.valueUsd ?? 0) >= 0.01)
+    .filter((asset) => asset.mint !== USDC_MINT && asset.mint !== USDT_MINT)
+    .sort((a, b) => (b.valueUsd ?? 0) - (a.valueUsd ?? 0))
+    .slice(0, 6);
+  if (!candidates.length) return { assets };
+
+  const executions = new Map<string, JupiterExecution>();
+  await Promise.all(candidates.map(async (asset) => executions.set(asset.id, await fetchJupiterQuote(asset))));
+  const enriched = assets.map((asset) => {
+    const execution = executions.get(asset.id);
+    if (!execution) return asset;
+    return {
+      ...asset,
+      executionImpactPct: execution.executionImpactPct,
+      executionTradable: execution.executionTradable,
+      executionRouteLabels: execution.executionRouteLabels,
+    };
+  });
+  const summary = [...executions.entries()].map(([mint, execution]) => ({ mint, ...execution }));
+  const quoted = summary.filter((execution) => execution.status === "quoted").length;
+  const untradable = summary.filter((execution) => execution.executionTradable === false).length;
+  return {
+    assets: enriched,
+    evidence: {
+      id: "jupiter-execution-quotes",
+      source: "jupiter",
+      subject: candidates.map((asset) => asset.symbol).join(","),
+      endpoint: "/swap/v1/quote exact-in full-position quotes to USDC",
+      observedAt,
+      digest: await sha256(JSON.stringify(summary)),
+      note: `${quoted}/${candidates.length} top positions returned executable Jupiter routes; ${untradable} explicitly had no tradable route`,
+    },
+  };
+}
+
 export async function analyzeWallet(env: Env, wallet: string, stressInput?: StressInput) {
   if (!env.COINGECKO_API_KEY) throw new Error("COINGECKO_API_KEY is not configured. Add your hackathon Analyst API key to .dev.vars locally or as a Worker secret in production.");
   const observedAt = new Date().toISOString();
@@ -416,7 +506,7 @@ export async function analyzeWallet(env: Env, wallet: string, stressInput?: Stre
   const included = Array.isArray(payload?.included) ? payload.included : [];
   const tokensByAddress = new Map(tokenItems.map((item: any) => [item?.attributes?.address, item]));
 
-  const assets: AssetPosition[] = selected.map(([mint, holding]) => {
+  const baseAssets: AssetPosition[] = selected.map(([mint, holding]) => {
     const item = tokensByAddress.get(mint) as any;
     const attributes = item?.attributes ?? {};
     const pools = item ? normalizePools(item, included) : [];
@@ -454,6 +544,9 @@ export async function analyzeWallet(env: Env, wallet: string, stressInput?: Stre
     };
   });
 
+  const executionEnrichment = await enrichWithJupiterExecution(env, baseAssets, observedAt);
+  const assets = executionEnrichment.assets;
+
   const evidence: EvidenceRecord[] = [
     acquisitionEvidence,
     {
@@ -465,6 +558,7 @@ export async function analyzeWallet(env: Env, wallet: string, stressInput?: Stre
       digest: await sha256(JSON.stringify(payload)),
       note: `${tokenItems.length}/${mints.length} selected mints matched CoinGecko token records with top-pool metadata`,
     },
+    ...(executionEnrichment.evidence ? [executionEnrichment.evidence] : []),
     {
       id: "riskgo-engine",
       source: "riskgo",

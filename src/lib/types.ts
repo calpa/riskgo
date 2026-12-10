@@ -27,6 +27,9 @@ export interface AssetPosition {
   liquidityUsd?: number;
   volume24hUsd?: number;
   priceChange24h?: number;
+  executionImpactPct?: number;
+  executionTradable?: boolean;
+  executionRouteLabels?: string[];
   lastTradeTimestamp?: number;
   coingeckoCoinId?: string;
   assetClass: AssetClass;
@@ -39,6 +42,8 @@ export interface AssetRisk {
   assetId: string;
   score: number;
   exitImpactPct?: number;
+  poolExitImpactPct?: number;
+  exitImpactSource?: "jupiter" | "coingecko-pool" | "unavailable";
   liquidityCoverage?: number;
   dominantPoolShare?: number;
   reasons: string[];
@@ -46,7 +51,7 @@ export interface AssetRisk {
 
 export interface EvidenceRecord {
   id: string;
-  source: "solana-rpc" | "coingecko" | "riskgo";
+  source: "solana-rpc" | "coingecko" | "jupiter" | "riskgo";
   subject: string;
   endpoint: string;
   observedAt: string;
